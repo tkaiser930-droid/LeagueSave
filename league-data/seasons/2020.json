@@ -51,7 +51,7 @@
         "location": "Silverstone",
         "country": "GB",
         "region": "GB-ENG",
-        "eventType": "Sprint",
+        "eventType": "Grand Prix",
         "eventTypeDetail": ""
       },
       {
@@ -305,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796326962582
+    "kaiserFantasySchedule": 1796326976762
   },
-  "savedAt": 1796326962610
+  "savedAt": 1796326976818
 }
