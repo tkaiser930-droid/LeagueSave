@@ -146,19 +146,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "4a0c4140-b499-4428-a144-95f29a9f4052",
-        "name": "Netherlands",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 13,
-        "date": "2020-09-03",
-        "endDate": "2020-09-05",
-        "location": "Zandvoort",
-        "country": "NL",
-        "region": "NL-NH"
-      },
-      {
         "id": "58897abf-42f7-4924-96ab-0f082cfde055",
         "name": "Emilia Romagna",
         "series": "F1",
@@ -266,7 +253,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327537498
+    "kaiserFantasySchedule": 1796327545004
   },
-  "savedAt": 1796327537529
+  "savedAt": 1796327545030
 }
