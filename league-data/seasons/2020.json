@@ -380,6 +380,23 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "444d63c2-a7c5-4e26-8840-9d3629d519e8",
+        "name": "Jack Aitken",
+        "number": "89",
+        "class": "F1",
+        "primarySeries": "F1",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Williams",
+        "manufacturer": "Mercedes",
+        "nationality": "GB",
+        "nationalityRegion": "GB-ENG",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -618,8 +635,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328325936,
+    "kaiserFantasyAthletes": 1796328406383,
     "kaiserFantasyTeams": 1796328325936
   },
-  "savedAt": 1796328328030
+  "savedAt": 1796328406430
 }
