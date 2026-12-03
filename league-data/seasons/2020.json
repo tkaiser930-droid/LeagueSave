@@ -313,12 +313,25 @@
         "location": "Silverstone",
         "country": "GB",
         "region": "GB-ENG"
+      },
+      {
+        "id": "14561c3b-7e1e-4cc3-8feb-36a4db1cedb5",
+        "name": "Tuscany",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 9,
+        "date": "2020-09-11",
+        "endDate": "2020-09-13",
+        "location": "Mugello",
+        "country": "IT",
+        "region": "IT-TOS"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327171038
+    "kaiserFantasySchedule": 1796327238816
   },
-  "savedAt": 1796327171071
+  "savedAt": 1796327238852
 }
