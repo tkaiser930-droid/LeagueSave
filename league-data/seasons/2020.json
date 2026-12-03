@@ -98,8 +98,8 @@
         "name": "Bahrain",
         "series": "F1",
         "round": 15,
-        "date": "2020-11-13",
-        "endDate": "2020-11-15",
+        "date": "2020-11-27",
+        "endDate": "2020-11-29",
         "location": "Bahrain",
         "country": "BH",
         "region": "BH-14",
@@ -214,7 +214,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327584589
+    "kaiserFantasySchedule": 1796327605262
   },
-  "savedAt": 1796327584621
+  "savedAt": 1796327605291
 }
