@@ -414,6 +414,23 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "ee4107ce-3193-47e7-a963-ca86e00272d5",
+        "name": "Pietro Fittipaldi",
+        "number": "51",
+        "class": "F1",
+        "primarySeries": "F1",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Haas",
+        "manufacturer": "Ferrari",
+        "nationality": "BR",
+        "nationalityRegion": "BR-SP",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -652,8 +669,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328512520,
+    "kaiserFantasyAthletes": 1796328624629,
     "kaiserFantasyTeams": 1796328512520
   },
-  "savedAt": 1796328515456
+  "savedAt": 1796328624677
 }
