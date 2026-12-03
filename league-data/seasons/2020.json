@@ -255,9 +255,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 9,
-        "date": "2020-07-02",
-        "endDate": "2020-07-04",
+        "round": 1,
+        "date": "2020-07-03",
+        "endDate": "2020-07-05",
         "location": "Spielberg",
         "country": "AT",
         "region": "AT-6"
@@ -305,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796326881707
+    "kaiserFantasySchedule": 1796326896888
   },
-  "savedAt": 1796326881736
+  "savedAt": 1796326896915
 }
