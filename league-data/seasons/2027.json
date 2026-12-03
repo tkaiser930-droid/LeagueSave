@@ -4005,19 +4005,6 @@
         "region": "CA-AB"
       },
       {
-        "id": "3e5ec7cc-6e5e-4042-807d-385972fb5232",
-        "name": "Columbus",
-        "series": "SMX",
-        "eventType": "SMX",
-        "eventTypeDetail": "",
-        "round": 29,
-        "date": "2026-09-12",
-        "endDate": "2026-09-12",
-        "location": "Historic Crew Stadium",
-        "country": "US",
-        "region": "US-OH"
-      },
-      {
         "id": "2521f26c-2156-42a8-b28d-83a1792a3083",
         "name": "Washougal National",
         "series": "SMX",
@@ -4052,10 +4039,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319215681,
+    "kaiserFantasySchedule": 1796319219326,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319215744
+  "savedAt": 1796319219374
 }
