@@ -274,12 +274,25 @@
         "location": "Portimao",
         "country": "PT",
         "region": "PT-08"
+      },
+      {
+        "id": "06cecf32-2da9-458f-9e8b-d3c1d0434fcd",
+        "name": "Austria",
+        "series": "F1",
+        "eventType": "",
+        "eventTypeDetail": "",
+        "round": 9,
+        "date": "2021-07-02",
+        "endDate": "2021-07-04",
+        "location": "Spielberg",
+        "country": "AT",
+        "region": "AT-6"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309512419
+    "kaiserFantasySchedule": 1796309567187
   },
-  "savedAt": 1796309512451
+  "savedAt": 1796309567222
 }
