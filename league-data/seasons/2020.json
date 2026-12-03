@@ -58,9 +58,9 @@
         "id": "e9ee62ba-6765-48b6-a4af-646745b5b602",
         "name": "Steiermark",
         "series": "F1",
-        "round": 8,
-        "date": "2020-06-25",
-        "endDate": "2020-06-27",
+        "round": 2,
+        "date": "2020-07-10",
+        "endDate": "2020-07-12",
         "location": "Spielberg",
         "country": "AT",
         "region": "AT-6",
@@ -304,7 +304,8 @@
     ]
   },
   "keyUpdatedAt": {
-    "kaiserFantasyDraftSettings": 1795399719748
+    "kaiserFantasyDraftSettings": 1795399719748,
+    "kaiserFantasySchedule": 1796326881707
   },
-  "savedAt": 1796326747911
+  "savedAt": 1796326881736
 }
