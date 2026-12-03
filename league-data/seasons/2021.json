@@ -29,19 +29,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "99547407-19ec-4ac9-a6a0-f1b07724bafe",
-        "name": "Canada",
-        "series": "F1",
-        "round": 9,
-        "date": "2021-06-17",
-        "endDate": "2021-06-19",
-        "location": "Montreal",
-        "country": "CA",
-        "region": "CA-QC",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "d73d1b20-800a-4b8c-85fc-7877b3670c6e",
         "name": "Monaco",
         "series": "F1",
@@ -292,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309409893
+    "kaiserFantasySchedule": 1796309431369
   },
-  "savedAt": 1796309409923
+  "savedAt": 1796309431409
 }
