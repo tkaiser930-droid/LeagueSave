@@ -216,9 +216,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 15,
-        "date": "2021-09-02",
-        "endDate": "2021-09-04",
+        "round": 13,
+        "date": "2021-09-03",
+        "endDate": "2021-09-05",
         "location": "Zandvoort",
         "country": "NL",
         "region": "NL-NH"
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309724221
+    "kaiserFantasySchedule": 1796309749857
   },
-  "savedAt": 1796309724234
+  "savedAt": 1796309749870
 }
