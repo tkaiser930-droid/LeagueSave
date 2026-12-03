@@ -3990,19 +3990,6 @@
         "region": "CA-ON",
         "eventType": "Stage 3",
         "eventTypeDetail": ""
-      },
-      {
-        "id": "703f664d-6f0b-4c50-948c-d3e7c6625496",
-        "name": "Wild Rose MX",
-        "series": "Triple Crown Series",
-        "eventType": "Stage 1",
-        "eventTypeDetail": "",
-        "round": 1,
-        "date": "2026-06-07",
-        "endDate": "2026-06-07",
-        "location": "Calgary",
-        "country": "CA",
-        "region": "CA-AB"
       }
     ]
   },
@@ -4013,10 +4000,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319225494,
+    "kaiserFantasySchedule": 1796319229420,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319225553
+  "savedAt": 1796319229482
 }
