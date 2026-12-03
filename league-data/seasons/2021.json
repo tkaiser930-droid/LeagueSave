@@ -203,9 +203,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 2,
-        "date": "2021-03-25",
-        "endDate": "2021-03-27",
+        "round": 21,
+        "date": "2021-12-03",
+        "endDate": "2021-12-05",
         "location": "Jeddah",
         "country": "SA",
         "region": "SA-02"
@@ -305,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796310147245
+    "kaiserFantasySchedule": 1796310188709
   },
-  "savedAt": 1796310147256
+  "savedAt": 1796310188719
 }
