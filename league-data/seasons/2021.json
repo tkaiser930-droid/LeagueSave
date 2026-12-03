@@ -163,8 +163,8 @@
         "name": "Bahrain",
         "series": "F1",
         "round": 1,
-        "date": "2021-03-18",
-        "endDate": "2021-03-20",
+        "date": "2021-03-26",
+        "endDate": "2021-03-28",
         "location": "Bahrain",
         "country": "BH",
         "region": "BH-14",
@@ -304,7 +304,8 @@
     ]
   },
   "keyUpdatedAt": {
-    "kaiserFantasyDraftSettings": 1795399713491
+    "kaiserFantasyDraftSettings": 1795399713491,
+    "kaiserFantasySchedule": 1796309119531
   },
-  "savedAt": 1796309097915
+  "savedAt": 1796309119567
 }
