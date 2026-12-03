@@ -175,9 +175,9 @@
         "id": "7faca2d7-05b2-401c-9163-8d767df07995",
         "name": "Abu Dhabi",
         "series": "F1",
-        "round": 22,
-        "date": "2020-12-10",
-        "endDate": "2020-12-12",
+        "round": 17,
+        "date": "2020-12-11",
+        "endDate": "2020-12-13",
         "location": "Yas Island",
         "country": "AE",
         "region": "AE-AZ",
@@ -331,7 +331,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327462275
+    "kaiserFantasySchedule": 1796327506563
   },
-  "savedAt": 1796327462308
+  "savedAt": 1796327506590
 }
