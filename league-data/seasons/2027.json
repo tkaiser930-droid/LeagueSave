@@ -4003,19 +4003,6 @@
         "location": "Calgary",
         "country": "CA",
         "region": "CA-AB"
-      },
-      {
-        "id": "62132787-fdf3-49d5-91a9-f28b21a07cfe",
-        "name": "Great Britain",
-        "series": "MXGP",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 13,
-        "date": "2026-07-18",
-        "endDate": "2026-07-19",
-        "location": "Foxhills",
-        "country": "GB",
-        "region": "GB-ENG"
       }
     ]
   },
@@ -4026,10 +4013,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319222478,
+    "kaiserFantasySchedule": 1796319225494,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319222547
+  "savedAt": 1796319225553
 }
