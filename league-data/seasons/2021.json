@@ -146,19 +146,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "aebc021e-29a1-4046-90c6-e676b9322a0b",
-        "name": "Singapore",
-        "series": "F1",
-        "round": 17,
-        "date": "2021-09-30",
-        "endDate": "2021-10-02",
-        "location": "Singapore",
-        "country": "SG",
-        "region": "SG-01",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "9fc46343-c0a2-487e-9195-a1576aa70a9b",
         "name": "United States",
         "series": "F1",
@@ -292,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309826178
+    "kaiserFantasySchedule": 1796309834026
   },
-  "savedAt": 1796309826201
+  "savedAt": 1796309834069
 }
