@@ -16,19 +16,6 @@
     },
     "kaiserFantasySchedule": [
       {
-        "id": "f01605d1-2c43-4141-9223-59d9a3f5feba",
-        "name": "Monaco",
-        "series": "F1",
-        "round": 5,
-        "date": "2020-05-21",
-        "endDate": "2020-05-23",
-        "location": "Monaco",
-        "country": "MC",
-        "region": "MC-MC",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "1384dafa-b3e0-4cc4-a8f8-144654645f7c",
         "name": "Spain",
         "series": "F1",
@@ -227,7 +214,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327551924
+    "kaiserFantasySchedule": 1796327554837
   },
-  "savedAt": 1796327551962
+  "savedAt": 1796327554867
 }
