@@ -45,9 +45,9 @@
         "id": "d73d1b20-800a-4b8c-85fc-7877b3670c6e",
         "name": "Monaco",
         "series": "F1",
-        "round": 7,
-        "date": "2021-05-27",
-        "endDate": "2021-05-29",
+        "round": 5,
+        "date": "2021-05-21",
+        "endDate": "2021-05-23",
         "location": "Monaco",
         "country": "MC",
         "region": "MC-MC",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309350628
+    "kaiserFantasySchedule": 1796309381220
   },
-  "savedAt": 1796309350670
+  "savedAt": 1796309381259
 }
