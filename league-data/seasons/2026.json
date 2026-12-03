@@ -3156,7 +3156,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -29442,10 +29443,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1795839822266,
+    "kaiserFantasyAthletes": 1796312221957,
     "kaiserFantasyTeams": 1795839822266,
     "kaiserFantasySchedule": 1795740253153,
     "kaiserFantasyScores": 1795839744967
   },
-  "savedAt": 1795839826181
+  "savedAt": 1796312222001
 }
