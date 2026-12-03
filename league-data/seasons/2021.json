@@ -136,9 +136,9 @@
         "id": "66f966bb-4bf2-4cd2-ae35-e46f781eb70b",
         "name": "Azerbaijan",
         "series": "F1",
-        "round": 8,
-        "date": "2021-06-10",
-        "endDate": "2021-06-12",
+        "round": 6,
+        "date": "2021-06-04",
+        "endDate": "2021-06-06",
         "location": "Baku",
         "country": "AZ",
         "region": "AZ-BAK",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309381220
+    "kaiserFantasySchedule": 1796309409893
   },
-  "savedAt": 1796309381259
+  "savedAt": 1796309409923
 }
