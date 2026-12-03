@@ -237,19 +237,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "69ec6838-79c3-425c-9bbf-8d58fb2e319c",
-        "name": "Australia",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 3,
-        "date": "2021-04-08",
-        "endDate": "2021-04-10",
-        "location": "Melbourne",
-        "country": "AU",
-        "region": "AU-VIC"
-      },
-      {
         "id": "67111a96-042c-4385-9647-f2f2a04c175f",
         "name": "Netherlands",
         "series": "F1",
@@ -305,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309119531
+    "kaiserFantasySchedule": 1796309127089
   },
-  "savedAt": 1796309119567
+  "savedAt": 1796309127147
 }
