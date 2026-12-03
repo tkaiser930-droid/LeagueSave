@@ -162,9 +162,9 @@
         "id": "d240c0bc-a561-4a11-9f9c-b1688952740f",
         "name": "Brazil",
         "series": "F1",
-        "round": 21,
-        "date": "2021-11-11",
-        "endDate": "2021-11-13",
+        "round": 19,
+        "date": "2021-11-12",
+        "endDate": "2021-11-14",
         "location": "Sao Paulo",
         "country": "BR",
         "region": "BR-SP",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796310063241
+    "kaiserFantasySchedule": 1796310087089
   },
-  "savedAt": 1796310063262
+  "savedAt": 1796310087112
 }
