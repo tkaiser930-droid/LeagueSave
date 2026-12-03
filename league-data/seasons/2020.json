@@ -32,9 +32,9 @@
         "id": "1384dafa-b3e0-4cc4-a8f8-144654645f7c",
         "name": "Spain",
         "series": "F1",
-        "round": 4,
-        "date": "2020-05-07",
-        "endDate": "2020-05-09",
+        "round": 6,
+        "date": "2020-08-14",
+        "endDate": "2020-08-16",
         "location": "Barcelona",
         "country": "ES",
         "region": "ES-CT",
@@ -318,7 +318,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327052333
+    "kaiserFantasySchedule": 1796327083213
   },
-  "savedAt": 1796327052389
+  "savedAt": 1796327083243
 }
