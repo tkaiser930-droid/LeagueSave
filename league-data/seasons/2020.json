@@ -146,19 +146,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "341d98c3-395e-45f8-950a-be33ce13fd46",
-        "name": "Mexico",
-        "series": "F1",
-        "round": 18,
-        "date": "2020-11-05",
-        "endDate": "2020-11-07",
-        "location": "Mexico City",
-        "country": "MX",
-        "region": "MX-CMX",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "7faca2d7-05b2-401c-9163-8d767df07995",
         "name": "Abu Dhabi",
         "series": "F1",
@@ -292,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327530310
+    "kaiserFantasySchedule": 1796327533816
   },
-  "savedAt": 1796327530338
+  "savedAt": 1796327533848
 }
