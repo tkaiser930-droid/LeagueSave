@@ -58,9 +58,9 @@
         "id": "934c60a6-ff0b-4c6e-bd13-31bdb881e2e0",
         "name": "Spain",
         "series": "F1",
-        "round": 6,
-        "date": "2021-05-20",
-        "endDate": "2021-05-22",
+        "round": 4,
+        "date": "2021-05-07",
+        "endDate": "2021-05-09",
         "location": "Barcelona",
         "country": "ES",
         "region": "ES-CT",
@@ -279,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309227066
+    "kaiserFantasySchedule": 1796309255215
   },
-  "savedAt": 1796309227094
+  "savedAt": 1796309255261
 }
