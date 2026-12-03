@@ -397,6 +397,23 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "49092948-e6b8-48ee-b8ed-bb6c368825e0",
+        "name": "Nico Hulkenberg",
+        "number": "27",
+        "class": "F1",
+        "primarySeries": "F1",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "BWT Racing Point",
+        "manufacturer": "Mercedes",
+        "nationality": "DE",
+        "nationalityRegion": "DE-NW",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -635,8 +652,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328406383,
+    "kaiserFantasyAthletes": 1796328466288,
     "kaiserFantasyTeams": 1796328325936
   },
-  "savedAt": 1796328406430
+  "savedAt": 1796328466335
 }
