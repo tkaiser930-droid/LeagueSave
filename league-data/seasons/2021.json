@@ -84,9 +84,9 @@
         "id": "12e22dcb-0ae1-4ba2-809b-3c65914170d8",
         "name": "Belgium",
         "series": "F1",
-        "round": 14,
-        "date": "2021-08-26",
-        "endDate": "2021-08-28",
+        "round": 12,
+        "date": "2021-08-27",
+        "endDate": "2021-08-29",
         "location": "Spa-Francorchamps",
         "country": "BE",
         "region": "BE-WLG",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309646555
+    "kaiserFantasySchedule": 1796309715853
   },
-  "savedAt": 1796309646566
+  "savedAt": 1796309715865
 }
