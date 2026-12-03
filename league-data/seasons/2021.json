@@ -424,8 +424,8 @@
         "raceTeam": "Alfa Romeo",
         "manufacturer": "Ferrari",
         "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "FI",
+        "nationalityRegion": "FI-18",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -772,8 +772,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796310619312,
+    "kaiserFantasyAthletes": 1796310637337,
     "kaiserFantasyTeams": 1796310505654
   },
-  "savedAt": 1796310619324
+  "savedAt": 1796310637374
 }
