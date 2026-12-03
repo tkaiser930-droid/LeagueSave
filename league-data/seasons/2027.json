@@ -4057,19 +4057,6 @@
         "region": "FR-PDL"
       },
       {
-        "id": "27b69bd1-aab5-42f1-b6b6-37850c3b88f0",
-        "name": "Australia",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 1,
-        "date": "2026-03-06",
-        "endDate": "2026-03-08",
-        "location": "Melbourne",
-        "country": "AU",
-        "region": "AU-VIC"
-      },
-      {
         "id": "cc4b6643-5a0e-4c9f-a62f-32dcd2a5bf65",
         "name": "China",
         "series": "F1",
@@ -4104,10 +4091,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319201343,
+    "kaiserFantasySchedule": 1796319204697,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319201410
+  "savedAt": 1796319204761
 }
