@@ -4044,19 +4044,6 @@
         "region": "GB-ENG"
       },
       {
-        "id": "2a1a664c-f799-46b8-964b-4aa03dd1a11c",
-        "name": "MXON",
-        "series": "MXON",
-        "eventType": "",
-        "eventTypeDetail": "",
-        "round": 1,
-        "date": "2026-10-03",
-        "endDate": "2026-10-04",
-        "location": "Ernee",
-        "country": "FR",
-        "region": "FR-PDL"
-      },
-      {
         "id": "4a508d29-1a70-4358-bf89-164bec4a50ba",
         "name": "Austria",
         "series": "MotoGP",
@@ -4078,10 +4065,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319207025,
+    "kaiserFantasySchedule": 1796319211479,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319207467
+  "savedAt": 1796319211544
 }
