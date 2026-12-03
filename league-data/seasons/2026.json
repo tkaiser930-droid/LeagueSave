@@ -3208,8 +3208,8 @@
         "raceTeam": "The Dirt Legal DBDRacing WMR KTM Team",
         "manufacturer": "KTM",
         "hometown": "South Africa",
-        "nationality": "ZA",
-        "nationalityRegion": "",
+        "nationality": "US",
+        "nationalityRegion": "US-GA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -32176,10 +32176,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796333420756,
+    "kaiserFantasyAthletes": 1796333486124,
     "kaiserFantasyTeams": 1796333420756,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796332806729
   },
-  "savedAt": 1796333425581
+  "savedAt": 1796333486663
 }
