@@ -374,8 +374,8 @@
         "raceTeam": "Haas",
         "manufacturer": "Ferrari",
         "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "DK",
+        "nationalityRegion": "DK-85",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -669,8 +669,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328690880,
+    "kaiserFantasyAthletes": 1796328742786,
     "kaiserFantasyTeams": 1796328690880
   },
-  "savedAt": 1796328693566
+  "savedAt": 1796328742832
 }
