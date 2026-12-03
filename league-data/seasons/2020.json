@@ -242,9 +242,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 11,
-        "date": "2020-09-25",
-        "endDate": "2020-09-27",
+        "round": 12,
+        "date": "2020-10-23",
+        "endDate": "2020-10-25",
         "location": "Portimao",
         "country": "PT",
         "region": "PT-08"
@@ -331,7 +331,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327334294
+    "kaiserFantasySchedule": 1796327361818
   },
-  "savedAt": 1796327334326
+  "savedAt": 1796327361848
 }
