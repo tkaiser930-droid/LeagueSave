@@ -268,9 +268,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 15,
-        "date": "2020-09-24",
-        "endDate": "2020-09-26",
+        "round": 10,
+        "date": "2020-09-25",
+        "endDate": "2020-09-27",
         "location": "Sochi",
         "country": "RU",
         "region": ""
@@ -331,7 +331,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327238816
+    "kaiserFantasySchedule": 1796327297391
   },
-  "savedAt": 1796327238852
+  "savedAt": 1796327297423
 }
