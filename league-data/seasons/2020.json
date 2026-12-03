@@ -159,19 +159,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "c3341e43-25b6-441f-acf0-efd409859bca",
-        "name": "Brazil",
-        "series": "F1",
-        "round": 19,
-        "date": "2020-11-12",
-        "endDate": "2020-11-14",
-        "location": "Sao Paulo",
-        "country": "BR",
-        "region": "BR-SP",
-        "eventType": "Sprint",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "7faca2d7-05b2-401c-9163-8d767df07995",
         "name": "Abu Dhabi",
         "series": "F1",
@@ -305,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327522224
+    "kaiserFantasySchedule": 1796327530310
   },
-  "savedAt": 1796327522260
+  "savedAt": 1796327530338
 }
