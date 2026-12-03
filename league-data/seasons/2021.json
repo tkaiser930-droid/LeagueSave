@@ -110,13 +110,13 @@
         "id": "61d2e3fe-7efe-45a5-9cf4-2543eee4aa40",
         "name": "Italy",
         "series": "F1",
-        "round": 16,
-        "date": "2021-09-09",
-        "endDate": "2021-09-11",
+        "round": 14,
+        "date": "2021-09-10",
+        "endDate": "2021-09-12",
         "location": "Monza",
         "country": "IT",
         "region": "IT-LOM",
-        "eventType": "Grand Prix",
+        "eventType": "Sprint",
         "eventTypeDetail": ""
       },
       {
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309749857
+    "kaiserFantasySchedule": 1796309826178
   },
-  "savedAt": 1796309749870
+  "savedAt": 1796309826201
 }
