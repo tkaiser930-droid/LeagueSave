@@ -274,12 +274,25 @@
         "location": "Paul Ricard",
         "country": "FR",
         "region": "FR-PAC"
+      },
+      {
+        "id": "738f8534-4683-40a9-918c-68a0181c5fae",
+        "name": "Portugal",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 3,
+        "date": "2021-04-30",
+        "endDate": "2021-05-02",
+        "location": "Portimao",
+        "country": "PT",
+        "region": "PT-08"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309255215
+    "kaiserFantasySchedule": 1796309350628
   },
-  "savedAt": 1796309255261
+  "savedAt": 1796309350670
 }
