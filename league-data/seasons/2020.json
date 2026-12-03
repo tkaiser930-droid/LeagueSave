@@ -198,19 +198,6 @@
         "region": "NL-NH"
       },
       {
-        "id": "6c3a0c87-27b5-4d9e-85c8-61df000b45a5",
-        "name": "Saudi Arabia",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 21,
-        "date": "2020-12-03",
-        "endDate": "2020-12-05",
-        "location": "Jeddah",
-        "country": "SA",
-        "region": "SA-02"
-      },
-      {
         "id": "58897abf-42f7-4924-96ab-0f082cfde055",
         "name": "Emilia Romagna",
         "series": "F1",
@@ -331,7 +318,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327506563
+    "kaiserFantasySchedule": 1796327516190
   },
-  "savedAt": 1796327506590
+  "savedAt": 1796327516224
 }
