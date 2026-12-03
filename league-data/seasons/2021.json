@@ -266,23 +266,6 @@
         "seriesArchived": false
       },
       {
-        "id": "77aadd20-4631-4dc3-b558-9f570d58d45f",
-        "name": "Zhou Guanyu",
-        "number": "24",
-        "class": "F1",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "raceTeam": "Alfa Romeo",
-        "manufacturer": "Ferrari",
-        "nationality": "CN",
-        "nationalityRegion": "CN-SH",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "c32bf306-6006-44e8-ab0f-d1f426f3d93c",
         "name": "Esteban Ocon",
         "number": "31",
@@ -9153,9 +9136,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796311475001,
+    "kaiserFantasyAthletes": 1796311568474,
     "kaiserFantasyTeams": 1796310726144,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311475130
+  "savedAt": 1796311568620
 }
