@@ -3196,6 +3196,60 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "b6b5edbf-4e07-440c-a040-b06225bc01ef",
+        "name": "Marcus Phelps",
+        "number": "105",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "The Dirt Legal DBDRacing WMR KTM Team",
+        "manufacturer": "KTM",
+        "hometown": "South Africa",
+        "nationality": "ZA",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "2624b2a7-ddef-48d3-b64c-efb671d02566",
+        "name": "Ryder Floyd",
+        "number": "296",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Ti Lube Honda",
+        "manufacturer": "Honda",
+        "hometown": "Paris, TX",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "21c30595-e7af-4888-abfc-f3bd2f770af3",
+        "name": "Jace Kessler",
+        "number": "511",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "The Dirt Legal DBD Racing WMR KTM",
+        "manufacturer": "KTM",
+        "hometown": "Eagle, MI",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -32122,10 +32176,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796332715751,
+    "kaiserFantasyAthletes": 1796333420756,
     "kaiserFantasyTeams": 1796331028122,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796332806729
   },
-  "savedAt": 1796332807595
+  "savedAt": 1796333421376
 }
