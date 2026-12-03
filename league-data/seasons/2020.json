@@ -276,19 +276,6 @@
         "region": "TR-34"
       },
       {
-        "id": "fdc89f5f-cd78-46d8-9042-d36380ab058a",
-        "name": "Qatar",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 20,
-        "date": "2020-11-19",
-        "endDate": "2020-11-21",
-        "location": "Lusail",
-        "country": "QA",
-        "region": "QA-ZA"
-      },
-      {
         "id": "800a03c5-d166-4a8d-90b2-a9a825918d60",
         "name": "70th Anniversary",
         "series": "F1",
@@ -318,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327516190
+    "kaiserFantasySchedule": 1796327522224
   },
-  "savedAt": 1796327516224
+  "savedAt": 1796327522260
 }
