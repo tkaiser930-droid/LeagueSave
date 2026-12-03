@@ -4005,19 +4005,6 @@
         "region": "CA-AB"
       },
       {
-        "id": "1695a25a-be72-4d4f-acf5-34b78cd71e00",
-        "name": "Anaheim 1",
-        "series": "SMX",
-        "eventType": "Supercross",
-        "eventTypeDetail": "West",
-        "round": 1,
-        "date": "2026-01-10",
-        "endDate": "2026-01-10",
-        "location": "Angel Stadium",
-        "country": "US",
-        "region": "US-CA"
-      },
-      {
         "id": "2df8fe5a-0f06-47d0-836b-0401d4292c7d",
         "name": "Houston",
         "series": "SMX",
@@ -4130,10 +4117,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1794795063427,
+    "kaiserFantasySchedule": 1796319198823,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1795494748986
+  "savedAt": 1796319198884
 }
