@@ -3158,6 +3158,42 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "423d550a-ffe7-4dff-983f-2093261101cd",
+        "name": "Luca Marsalisi",
+        "number": "174",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Horsepower Solutions Triumph of Harrisburg",
+        "manufacturer": "Triumph",
+        "hometown": "Danbury, CT",
+        "nationality": "US",
+        "nationalityRegion": "US-CT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "9a741e14-4110-49e6-a6a6-a99319d0cab2",
+        "name": "CJ Benard",
+        "number": "775",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Gizmo Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "Peoria, AZ",
+        "nationality": "US",
+        "nationalityRegion": "US-AZ",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -30802,10 +30838,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796312221957,
+    "kaiserFantasyAthletes": 1796331028122,
     "kaiserFantasyTeams": 1795839822266,
     "kaiserFantasySchedule": 1795740253153,
     "kaiserFantasyScores": 1796313108922
   },
-  "savedAt": 1796313109771
+  "savedAt": 1796331028681
 }
