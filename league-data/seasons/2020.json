@@ -310,25 +310,6 @@
         "seriesArchived": false
       },
       {
-        "id": "78394c3b-b223-4f24-ba09-91ba349d1bd6",
-        "name": "Mick Schumacher",
-        "number": "47",
-        "class": "F1",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "raceTeam": "Haas",
-        "manufacturer": "Ferrari",
-        "nationality": "DE",
-        "nationalityRegion": "DE-NW",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "secondaryNumbers": {},
-        "hometown": "",
-        "seriesArchived": false
-      },
-      {
         "id": "76079303-5de5-4942-95ae-cf860c139855",
         "name": "Kimi Räikkönen",
         "number": "7",
@@ -693,8 +674,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328203390,
+    "kaiserFantasyAthletes": 1796328209927,
     "kaiserFantasyTeams": 1796328203391
   },
-  "savedAt": 1796328205357
+  "savedAt": 1796328209976
 }
