@@ -30713,19 +30713,6 @@
         "eventTypeDetail": "West"
       },
       {
-        "id": "80c601be-9228-46ac-ab19-64aae246dd74",
-        "name": "Foxborough",
-        "series": "SMX",
-        "round": 12,
-        "date": "2026-04-03",
-        "endDate": "2026-04-03",
-        "location": "Gilette Stadium",
-        "country": "US",
-        "region": "US-MA",
-        "eventType": "Supercross",
-        "eventTypeDetail": "East"
-      },
-      {
         "id": "8604b8d1-ca06-48a4-9d5c-df1174c84d3c",
         "name": "Denver",
         "series": "SMX",
@@ -31485,8 +31472,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796331028122,
     "kaiserFantasyTeams": 1796331028122,
-    "kaiserFantasySchedule": 1795740253153,
+    "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796331095869
   },
-  "savedAt": 1796331096494
+  "savedAt": 1796331160642
 }
