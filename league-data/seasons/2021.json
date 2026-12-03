@@ -232,23 +232,6 @@
         "hometown": ""
       },
       {
-        "id": "d9e29118-b482-4b26-bcb2-c36beb7650d1",
-        "name": "Kevin Magnussen",
-        "number": "20",
-        "class": "F1",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "raceTeam": "Haas",
-        "manufacturer": "Ferrari",
-        "nationality": "DK",
-        "nationalityRegion": "DK-85",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "c32bf306-6006-44e8-ab0f-d1f426f3d93c",
         "name": "Esteban Ocon",
         "number": "31",
@@ -9119,9 +9102,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796311572069,
+    "kaiserFantasyAthletes": 1796311576916,
     "kaiserFantasyTeams": 1796311572070,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311578199
+  "savedAt": 1796311582268
 }
