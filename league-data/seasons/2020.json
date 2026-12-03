@@ -29,7 +29,7 @@
         "name": "George Russell",
         "number": "63",
         "class": "F1",
-        "raceTeam": "Mercedes AMG Petronas",
+        "raceTeam": "Williams",
         "manufacturer": "Mercedes",
         "nationality": "GB",
         "pointsLeader": false,
@@ -10977,9 +10977,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796329515081,
+    "kaiserFantasyAthletes": 1796329594136,
     "kaiserFantasyTeams": 1796329515081,
     "kaiserFantasyScores": 1796329571495
   },
-  "savedAt": 1796329571665
+  "savedAt": 1796329594251
 }
