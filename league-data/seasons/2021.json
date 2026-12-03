@@ -69,15 +69,15 @@
       },
       {
         "id": "68c436e3-badb-477f-a8be-2ca85cbda851",
-        "name": "Austria",
+        "name": "Steiermark",
         "series": "F1",
-        "round": 11,
-        "date": "2021-07-08",
-        "endDate": "2021-07-10",
+        "round": 8,
+        "date": "2021-06-25",
+        "endDate": "2021-06-27",
         "location": "Spielberg",
         "country": "AT",
         "region": "AT-6",
-        "eventType": "Sprint",
+        "eventType": "Grand Prix",
         "eventTypeDetail": ""
       },
       {
@@ -279,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309452757
+    "kaiserFantasySchedule": 1796309512419
   },
-  "savedAt": 1796309452775
+  "savedAt": 1796309512451
 }
