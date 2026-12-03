@@ -222,12 +222,25 @@
         "location": "Bahrain",
         "country": "BH",
         "region": "BH-14"
+      },
+      {
+        "id": "ace2a9fc-b569-4773-81ce-3a016af8a05c",
+        "name": "Germany",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 11,
+        "date": "2020-10-09",
+        "endDate": "2020-10-11",
+        "location": "Nurburgring",
+        "country": "DE",
+        "region": "DE-RP"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327679377
+    "kaiserFantasySchedule": 1796327782798
   },
-  "savedAt": 1796327679407
+  "savedAt": 1796327782826
 }
