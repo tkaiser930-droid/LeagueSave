@@ -253,7 +253,7 @@
         "id": "824b2b3e-5947-4704-8cbf-98f3b11c6032",
         "name": "Emilia Romagna",
         "series": "F1",
-        "eventType": "Sprint",
+        "eventType": "Grand Prix",
         "eventTypeDetail": "",
         "round": 2,
         "date": "2021-04-16",
@@ -279,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309185837
+    "kaiserFantasySchedule": 1796309227066
   },
-  "savedAt": 1796309185879
+  "savedAt": 1796309227094
 }
