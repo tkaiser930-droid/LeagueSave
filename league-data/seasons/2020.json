@@ -159,19 +159,6 @@
         "region": "IT-EMR"
       },
       {
-        "id": "49a1a84e-83ad-44f1-af64-c41997c4280e",
-        "name": "France",
-        "series": "F1",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 7,
-        "date": "2020-06-18",
-        "endDate": "2020-06-20",
-        "location": "Paul Ricard",
-        "country": "FR",
-        "region": "FR-PAC"
-      },
-      {
         "id": "fcee0052-a53f-4000-af57-6a4447965714",
         "name": "Portugal",
         "series": "F1",
@@ -253,7 +240,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327545004
+    "kaiserFantasySchedule": 1796327549752
   },
-  "savedAt": 1796327545030
+  "savedAt": 1796327549779
 }
