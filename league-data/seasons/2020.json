@@ -281,9 +281,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 16,
-        "date": "2020-10-08",
-        "endDate": "2020-10-10",
+        "round": 14,
+        "date": "2020-11-13",
+        "endDate": "2020-11-15",
         "location": "Istanbul",
         "country": "TR",
         "region": "TR-34"
@@ -331,7 +331,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327428796
+    "kaiserFantasySchedule": 1796327462275
   },
-  "savedAt": 1796327428827
+  "savedAt": 1796327462308
 }
