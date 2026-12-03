@@ -274,12 +274,25 @@
         "location": "Sochi",
         "country": "RU",
         "region": ""
+      },
+      {
+        "id": "563a7b3c-aaeb-407b-a029-c7bafb88ff7c",
+        "name": "Turkiye",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 16,
+        "date": "2021-10-08",
+        "endDate": "2021-10-10",
+        "location": "Istanbul",
+        "country": "TR",
+        "region": "TR-34"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309899947
+    "kaiserFantasySchedule": 1796309989449
   },
-  "savedAt": 1796309899949
+  "savedAt": 1796309989457
 }
