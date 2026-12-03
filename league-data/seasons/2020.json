@@ -325,7 +325,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "86c83fa0-a8e5-4d4a-bf03-640f308abc6b",
@@ -343,7 +344,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "84c4dbce-6bbd-4877-8250-22599abdd5c6",
@@ -361,7 +363,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "d1692060-515f-46a4-b02b-b54f3e1a7469",
@@ -379,7 +382,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "444d63c2-a7c5-4e26-8840-9d3629d519e8",
@@ -396,7 +400,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "49092948-e6b8-48ee-b8ed-bb6c368825e0",
@@ -413,7 +418,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "ee4107ce-3193-47e7-a963-ca86e00272d5",
@@ -430,7 +436,8 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -1314,9 +1321,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328742786,
+    "kaiserFantasyAthletes": 1796328848281,
     "kaiserFantasyTeams": 1796328742786,
     "kaiserFantasyScores": 1796328767758
   },
-  "savedAt": 1796328767809
+  "savedAt": 1796328848321
 }
