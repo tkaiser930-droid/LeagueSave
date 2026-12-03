@@ -279,7 +279,7 @@
         "id": "06cecf32-2da9-458f-9e8b-d3c1d0434fcd",
         "name": "Austria",
         "series": "F1",
-        "eventType": "",
+        "eventType": "Grand Prix",
         "eventTypeDetail": "",
         "round": 9,
         "date": "2021-07-02",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309567187
+    "kaiserFantasySchedule": 1796309574617
   },
-  "savedAt": 1796309567222
+  "savedAt": 1796309574630
 }
