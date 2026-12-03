@@ -289,6 +289,23 @@
         "hometown": ""
       },
       {
+        "id": "e3bb0439-4300-4c03-9bae-98644b0e0d8f",
+        "name": "Nyck De Vries",
+        "number": "45",
+        "class": "F1",
+        "primarySeries": "F1",
+        "secondarySeries": [],
+        "raceTeam": "Williams",
+        "manufacturer": "Mercedes",
+        "nationality": "NL",
+        "nationalityRegion": "NL-FR",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "9922e0dd-e40c-409d-9c38-6a81ee958e85",
         "name": "Sebastian Vettel",
         "number": "5",
@@ -9085,9 +9102,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796311582124,
-    "kaiserFantasyTeams": 1796311572070,
+    "kaiserFantasyAthletes": 1796311576916,
+    "kaiserFantasyTeams": 1796311576916,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311582269
+  "savedAt": 1796311585163
 }
