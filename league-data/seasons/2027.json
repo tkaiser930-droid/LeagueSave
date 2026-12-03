@@ -4005,19 +4005,6 @@
         "region": "CA-AB"
       },
       {
-        "id": "2df8fe5a-0f06-47d0-836b-0401d4292c7d",
-        "name": "Houston",
-        "series": "SMX",
-        "eventType": "Supercross",
-        "eventTypeDetail": "West",
-        "round": 4,
-        "date": "2026-01-31",
-        "endDate": "2026-01-31",
-        "location": "NRG Stadium",
-        "country": "US",
-        "region": "US-TX"
-      },
-      {
         "id": "3e5ec7cc-6e5e-4042-807d-385972fb5232",
         "name": "Columbus",
         "series": "SMX",
@@ -4117,10 +4104,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319198823,
+    "kaiserFantasySchedule": 1796319201343,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319198884
+  "savedAt": 1796319201410
 }
