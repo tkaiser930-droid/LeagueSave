@@ -175,23 +175,6 @@
         "seriesArchived": false
       },
       {
-        "id": "df21f332-5695-402b-bf8a-df39449ec5d8",
-        "name": "Nico Hulkenberg",
-        "number": "27",
-        "class": "F1",
-        "raceTeam": "Aston Martin",
-        "manufacturer": "Mercedes",
-        "nationality": "DE",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "DE-NW",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "ab68214e-0c0e-4d31-aa6f-97438b850acd",
         "name": "Sergio Perez",
         "number": "11",
@@ -9136,9 +9119,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796311568474,
+    "kaiserFantasyAthletes": 1796311572069,
     "kaiserFantasyTeams": 1796311568474,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311572251
+  "savedAt": 1796311575027
 }
