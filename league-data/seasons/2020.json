@@ -367,25 +367,6 @@
         "seriesArchived": false
       },
       {
-        "id": "ff8447a0-c116-4857-b375-42571411bd4c",
-        "name": "Nikita Mazepin",
-        "number": "9",
-        "primarySeries": "F1",
-        "class": "F1",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Haas",
-        "manufacturer": "Ferrari",
-        "hometown": "",
-        "nationality": "RU",
-        "nationalityRegion": "",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "0473a9aa-8d5e-4761-9a3e-c59fb3c1446d",
         "name": "Robert Kubica",
         "number": "88",
@@ -712,8 +693,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328126944,
+    "kaiserFantasyAthletes": 1796328203390,
     "kaiserFantasyTeams": 1796328126945
   },
-  "savedAt": 1796328129669
+  "savedAt": 1796328203438
 }
