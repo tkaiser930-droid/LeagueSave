@@ -97,9 +97,9 @@
         "id": "989a8268-be4f-474e-84a7-6db830686fa6",
         "name": "Hungary",
         "series": "F1",
-        "round": 13,
-        "date": "2021-07-29",
-        "endDate": "2021-07-31",
+        "round": 11,
+        "date": "2021-07-30",
+        "endDate": "2021-08-01",
         "location": "Budapest",
         "country": "HU",
         "region": "HU-01",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309604373
+    "kaiserFantasySchedule": 1796309646555
   },
-  "savedAt": 1796309604401
+  "savedAt": 1796309646566
 }
