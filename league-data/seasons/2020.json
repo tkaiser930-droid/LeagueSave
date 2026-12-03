@@ -71,9 +71,9 @@
         "id": "dc2548d0-2315-4c55-a0f2-e3e743ed30ac",
         "name": "Belgium",
         "series": "F1",
-        "round": 12,
-        "date": "2020-08-27",
-        "endDate": "2020-08-29",
+        "round": 7,
+        "date": "2020-08-28",
+        "endDate": "2020-08-30",
         "location": "Spa-Francorchamps",
         "country": "BE",
         "region": "BE-WLG",
@@ -318,7 +318,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327083213
+    "kaiserFantasySchedule": 1796327111486
   },
-  "savedAt": 1796327083243
+  "savedAt": 1796327111516
 }
