@@ -158,23 +158,6 @@
         "hometown": ""
       },
       {
-        "id": "d89864ca-d3b6-4cec-9cab-b639046cd0dc",
-        "name": "Alex Albon",
-        "number": "23",
-        "class": "F1",
-        "raceTeam": "Williams",
-        "manufacturer": "Mercedes",
-        "nationality": "TH",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "TH-31",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "ab68214e-0c0e-4d31-aa6f-97438b850acd",
         "name": "Sergio Perez",
         "number": "11",
@@ -9085,9 +9068,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796311582124,
+    "kaiserFantasyAthletes": 1796311597496,
     "kaiserFantasyTeams": 1796311582124,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311594073
+  "savedAt": 1796311597686
 }
