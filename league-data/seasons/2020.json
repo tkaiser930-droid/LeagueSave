@@ -97,13 +97,13 @@
         "id": "e819e7b4-65f9-451a-ba2b-591fed498baa",
         "name": "Italy",
         "series": "F1",
-        "round": 14,
-        "date": "2020-09-10",
-        "endDate": "2020-09-12",
+        "round": 8,
+        "date": "2020-09-04",
+        "endDate": "2020-09-06",
         "location": "Monza",
         "country": "IT",
         "region": "IT-LOM",
-        "eventType": "Sprint",
+        "eventType": "Grand Prix",
         "eventTypeDetail": ""
       },
       {
@@ -318,7 +318,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327111486
+    "kaiserFantasySchedule": 1796327171038
   },
-  "savedAt": 1796327111516
+  "savedAt": 1796327171071
 }
