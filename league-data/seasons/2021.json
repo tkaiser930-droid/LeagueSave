@@ -261,12 +261,25 @@
         "location": "Spielberg",
         "country": "AT",
         "region": "AT-6"
+      },
+      {
+        "id": "a796fa90-b7c4-4e06-8624-62b0512901aa",
+        "name": "Russia",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 15,
+        "date": "2021-09-24",
+        "endDate": "2021-09-26",
+        "location": "Sochi",
+        "country": "RU",
+        "region": ""
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309837130
+    "kaiserFantasySchedule": 1796309899947
   },
-  "savedAt": 1796309837175
+  "savedAt": 1796309899949
 }
