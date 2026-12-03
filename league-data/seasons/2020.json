@@ -120,25 +120,6 @@
         "hometown": ""
       },
       {
-        "id": "c509d9b2-1967-4e45-83d2-b89ea4bf4bff",
-        "name": "Fernando Alonso",
-        "number": "14",
-        "class": "F1",
-        "raceTeam": "Alpine",
-        "manufacturer": "Renault",
-        "nationality": "ES",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "ES-AS",
-        "primarySeries": "F1",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false,
-        "secondaryNumbers": {},
-        "hometown": ""
-      },
-      {
         "id": "6b9275c8-3522-4a41-a499-d555584408c1",
         "name": "Carlos Sainz",
         "number": "55",
@@ -637,8 +618,8 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796327782798,
-    "kaiserFantasyAthletes": 1796328309964,
+    "kaiserFantasyAthletes": 1796328325936,
     "kaiserFantasyTeams": 1796328309964
   },
-  "savedAt": 1796328312066
+  "savedAt": 1796328325981
 }
