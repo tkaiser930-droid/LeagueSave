@@ -4042,19 +4042,6 @@
         "location": "Foxhills",
         "country": "GB",
         "region": "GB-ENG"
-      },
-      {
-        "id": "4a508d29-1a70-4358-bf89-164bec4a50ba",
-        "name": "Austria",
-        "series": "MotoGP",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 15,
-        "date": "2026-09-18",
-        "endDate": "2026-09-20",
-        "location": "Spielberg",
-        "country": "AT",
-        "region": "AT-6"
       }
     ]
   },
@@ -4065,10 +4052,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319211479,
+    "kaiserFantasySchedule": 1796319215681,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319211544
+  "savedAt": 1796319215744
 }
