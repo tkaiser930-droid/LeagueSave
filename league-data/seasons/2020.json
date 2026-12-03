@@ -300,12 +300,25 @@
         "location": "Lusail",
         "country": "QA",
         "region": "QA-ZA"
+      },
+      {
+        "id": "800a03c5-d166-4a8d-90b2-a9a825918d60",
+        "name": "70th Anniversary",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 5,
+        "date": "2020-08-07",
+        "endDate": "2020-08-09",
+        "location": "Silverstone",
+        "country": "GB",
+        "region": "GB-ENG"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796326976762
+    "kaiserFantasySchedule": 1796327052333
   },
-  "savedAt": 1796326976818
+  "savedAt": 1796327052389
 }
