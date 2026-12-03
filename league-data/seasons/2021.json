@@ -255,9 +255,9 @@
         "series": "F1",
         "eventType": "Sprint",
         "eventTypeDetail": "",
-        "round": 4,
-        "date": "2021-04-22",
-        "endDate": "2021-04-24",
+        "round": 2,
+        "date": "2021-04-16",
+        "endDate": "2021-04-18",
         "location": "Imola",
         "country": "IT",
         "region": "IT-EMR"
@@ -279,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309131723
+    "kaiserFantasySchedule": 1796309185837
   },
-  "savedAt": 1796309131782
+  "savedAt": 1796309185879
 }
