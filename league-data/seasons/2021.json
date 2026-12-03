@@ -29,19 +29,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "018a49db-a461-4cbc-a19a-47b302b153e6",
-        "name": "Miami",
-        "series": "F1",
-        "round": 5,
-        "date": "2021-05-06",
-        "endDate": "2021-05-08",
-        "location": "Miami",
-        "country": "US",
-        "region": "US-FL",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "99547407-19ec-4ac9-a6a0-f1b07724bafe",
         "name": "Canada",
         "series": "F1",
@@ -292,7 +279,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309127089
+    "kaiserFantasySchedule": 1796309131723
   },
-  "savedAt": 1796309127147
+  "savedAt": 1796309131782
 }
