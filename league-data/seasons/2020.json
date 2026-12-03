@@ -133,19 +133,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "53f44614-8241-46a9-88bb-e1ad9ecc4533",
-        "name": "United States",
-        "series": "F1",
-        "round": 17,
-        "date": "2020-10-22",
-        "endDate": "2020-10-24",
-        "location": "Austin",
-        "country": "US",
-        "region": "US-TX",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "7faca2d7-05b2-401c-9163-8d767df07995",
         "name": "Abu Dhabi",
         "series": "F1",
@@ -279,7 +266,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327533816
+    "kaiserFantasySchedule": 1796327537498
   },
-  "savedAt": 1796327533848
+  "savedAt": 1796327537529
 }
