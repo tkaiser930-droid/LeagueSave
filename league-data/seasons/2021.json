@@ -287,12 +287,25 @@
         "location": "Istanbul",
         "country": "TR",
         "region": "TR-34"
+      },
+      {
+        "id": "260480b1-0d4c-4b5f-9fd3-68220b73e0f2",
+        "name": "Qatar",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 20,
+        "date": "2021-11-19",
+        "endDate": "2021-11-21",
+        "location": "Lusail",
+        "country": "QA",
+        "region": "QA-ZA"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796310087089
+    "kaiserFantasySchedule": 1796310147245
   },
-  "savedAt": 1796310087112
+  "savedAt": 1796310147256
 }
