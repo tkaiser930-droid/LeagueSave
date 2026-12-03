@@ -136,9 +136,9 @@
         "id": "9fc46343-c0a2-487e-9195-a1576aa70a9b",
         "name": "United States",
         "series": "F1",
-        "round": 19,
-        "date": "2021-10-21",
-        "endDate": "2021-10-23",
+        "round": 17,
+        "date": "2021-10-22",
+        "endDate": "2021-10-24",
         "location": "Austin",
         "country": "US",
         "region": "US-TX",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309989449
+    "kaiserFantasySchedule": 1796310040053
   },
-  "savedAt": 1796309989457
+  "savedAt": 1796310040059
 }
