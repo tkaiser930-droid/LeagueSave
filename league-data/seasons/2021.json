@@ -16,19 +16,6 @@
     },
     "kaiserFantasySchedule": [
       {
-        "id": "55d5fe8c-a7e7-4f33-80f8-485cc478e963",
-        "name": "Japan",
-        "series": "F1",
-        "round": 18,
-        "date": "2021-10-07",
-        "endDate": "2021-10-09",
-        "location": "Suzuka",
-        "country": "JP",
-        "region": "JP-24",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "d73d1b20-800a-4b8c-85fc-7877b3670c6e",
         "name": "Monaco",
         "series": "F1",
@@ -279,7 +266,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796309834026
+    "kaiserFantasySchedule": 1796309837130
   },
-  "savedAt": 1796309834069
+  "savedAt": 1796309837175
 }
