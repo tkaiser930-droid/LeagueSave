@@ -149,9 +149,9 @@
         "id": "b62fa6eb-0246-42a9-ac63-74fa6d947ba5",
         "name": "Mexico",
         "series": "F1",
-        "round": 20,
-        "date": "2021-10-28",
-        "endDate": "2021-10-30",
+        "round": 18,
+        "date": "2021-11-05",
+        "endDate": "2021-11-07",
         "location": "Mexico City",
         "country": "MX",
         "region": "MX-CMX",
@@ -292,7 +292,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796310040053
+    "kaiserFantasySchedule": 1796310063241
   },
-  "savedAt": 1796310040059
+  "savedAt": 1796310063262
 }
