@@ -4005,19 +4005,6 @@
         "region": "CA-AB"
       },
       {
-        "id": "2521f26c-2156-42a8-b28d-83a1792a3083",
-        "name": "Washougal National",
-        "series": "SMX",
-        "eventType": "Motocross",
-        "eventTypeDetail": "",
-        "round": 25,
-        "date": "2026-07-25",
-        "endDate": "2026-07-25",
-        "location": "Washougal",
-        "country": "US",
-        "region": "US-WA"
-      },
-      {
         "id": "62132787-fdf3-49d5-91a9-f28b21a07cfe",
         "name": "Great Britain",
         "series": "MXGP",
@@ -4039,10 +4026,10 @@
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1795487851971,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319219326,
+    "kaiserFantasySchedule": 1796319222478,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796319219374
+  "savedAt": 1796319222547
 }
