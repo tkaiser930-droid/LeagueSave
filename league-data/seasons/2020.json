@@ -209,12 +209,25 @@
         "location": "Mugello",
         "country": "IT",
         "region": "IT-TOS"
+      },
+      {
+        "id": "d21a2a07-562f-4174-8f12-007c6c2a9c56",
+        "name": "Sakhir",
+        "series": "F1",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 16,
+        "date": "2020-12-04",
+        "endDate": "2020-12-06",
+        "location": "Bahrain",
+        "country": "BH",
+        "region": "BH-14"
       }
     ]
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327605262
+    "kaiserFantasySchedule": 1796327679377
   },
-  "savedAt": 1796327605291
+  "savedAt": 1796327679407
 }
