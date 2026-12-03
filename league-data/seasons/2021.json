@@ -469,6 +469,23 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "0473a9aa-8d5e-4761-9a3e-c59fb3c1446d",
+        "name": "Robert Kubica",
+        "number": "88",
+        "class": "F1",
+        "primarySeries": "F1",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Alfa Romeo",
+        "manufacturer": "Ferrari",
+        "nationality": "PL",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -9136,9 +9153,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
     "kaiserFantasySchedule": 1796310203095,
-    "kaiserFantasyAthletes": 1796310726144,
+    "kaiserFantasyAthletes": 1796311475001,
     "kaiserFantasyTeams": 1796310726144,
     "kaiserFantasyScores": 1796311386494
   },
-  "savedAt": 1796311386732
+  "savedAt": 1796311475130
 }
