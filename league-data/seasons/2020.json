@@ -45,9 +45,9 @@
         "id": "b0c02db4-cde7-4023-85bf-fb78f42185f8",
         "name": "Great Britain",
         "series": "F1",
-        "round": 10,
-        "date": "2020-07-16",
-        "endDate": "2020-07-18",
+        "round": 4,
+        "date": "2020-07-31",
+        "endDate": "2020-08-02",
         "location": "Silverstone",
         "country": "GB",
         "region": "GB-ENG",
@@ -305,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796326931282
+    "kaiserFantasySchedule": 1796326962582
   },
-  "savedAt": 1796326931310
+  "savedAt": 1796326962610
 }
