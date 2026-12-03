@@ -176,8 +176,8 @@
         "name": "Abu Dhabi",
         "series": "F1",
         "round": 22,
-        "date": "2021-11-18",
-        "endDate": "2021-11-20",
+        "date": "2021-12-10",
+        "endDate": "2021-12-12",
         "location": "Yas Island",
         "country": "AE",
         "region": "AE-AZ",
@@ -305,7 +305,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399713491,
-    "kaiserFantasySchedule": 1796310188709
+    "kaiserFantasySchedule": 1796310203095
   },
-  "savedAt": 1796310188719
+  "savedAt": 1796310203122
 }
