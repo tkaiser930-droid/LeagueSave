@@ -216,9 +216,9 @@
         "series": "F1",
         "eventType": "Grand Prix",
         "eventTypeDetail": "",
-        "round": 2,
-        "date": "2020-04-16",
-        "endDate": "2020-04-18",
+        "round": 13,
+        "date": "2020-10-30",
+        "endDate": "2020-11-01",
         "location": "Imola",
         "country": "IT",
         "region": "IT-EMR"
@@ -331,7 +331,7 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327361818
+    "kaiserFantasySchedule": 1796327428796
   },
-  "savedAt": 1796327361848
+  "savedAt": 1796327428827
 }
