@@ -3253,6 +3253,42 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "3babdff6-77d5-4e90-ae9f-74237306a77b",
+        "name": "Hamden Hudson",
+        "number": "188",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Partzilla Rokit Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "Danville, VA",
+        "nationality": "US",
+        "nationalityRegion": "US-VA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "1d90dfd2-0275-42cd-bfd6-778a7a870009",
+        "name": "Russell Buccheri",
+        "number": "140",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "3D Racing KTM",
+        "manufacturer": "KTM",
+        "hometown": "Russell Buccheri Duxbury, MA",
+        "nationality": "US",
+        "nationalityRegion": "US-MA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -33475,10 +33511,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796333606088,
+    "kaiserFantasyAthletes": 1796359442726,
     "kaiserFantasyTeams": 1796333486125,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359388999
   },
-  "savedAt": 1796359390912
+  "savedAt": 1796359443498
 }
