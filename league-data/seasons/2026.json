@@ -3289,6 +3289,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "e143bfe0-6c1b-4fda-8f52-2baef41d5292",
+        "name": "Jonathan Getz",
+        "number": "300",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "BWR",
+        "manufacturer": "Husqvarna",
+        "hometown": "Town, FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -33511,10 +33529,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796359442726,
+    "kaiserFantasyAthletes": 1796359542385,
     "kaiserFantasyTeams": 1796359442726,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359388999
   },
-  "savedAt": 1796359447451
+  "savedAt": 1796359543118
 }
