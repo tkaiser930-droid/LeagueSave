@@ -2708,7 +2708,9 @@
         "number": "83",
         "class": "250",
         "primarySeries": "250",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "450"
+        ],
         "raceTeam": "SLR Honda",
         "manufacturer": "Honda",
         "nationality": "US",
@@ -2717,7 +2719,11 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "450": "83"
+        },
+        "hometown": ""
       },
       {
         "id": "adfc1a09-28f2-4a26-8483-39e9a975e215",
@@ -49446,10 +49452,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796420431114,
+    "kaiserFantasyAthletes": 1796420549354,
     "kaiserFantasyTeams": 1796420431115,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796420493652
   },
-  "savedAt": 1796420495354
+  "savedAt": 1796420550749
 }
