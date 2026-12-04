@@ -722,7 +722,7 @@
       {
         "id": "1e071dca-b5be-450d-9755-b8368b32337c",
         "name": "Cooper Webb",
-        "number": "2",
+        "number": "1",
         "class": "450",
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
@@ -736,7 +736,9 @@
           "MXON Open"
         ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": "Newport, NC"
       },
       {
         "id": "c5418e6a-fd55-4408-b718-c086ce0cbc1e",
@@ -36228,10 +36230,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796360194761,
+    "kaiserFantasyAthletes": 1796360317338,
     "kaiserFantasyTeams": 1796360194761,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796360279814
   },
-  "savedAt": 1796360280870
+  "savedAt": 1796360318241
 }
