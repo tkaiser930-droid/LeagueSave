@@ -3433,6 +3433,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "9a3de614-d72c-4996-90fa-3dc113a64772",
+        "name": "Ty Masterpool",
+        "number": "44",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Gizmo Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "Paradise, TX",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "479b3123-8a22-4886-a221-1805b25b6cef",
+        "name": "Tristan Lane",
+        "number": "711",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "The McGinley Clinic Privateer Support Program",
+        "manufacturer": "Yamaha",
+        "hometown": "DeLand, FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -38851,10 +38887,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796360855705,
+    "kaiserFantasyAthletes": 1796360977039,
     "kaiserFantasyTeams": 1796360855706,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796360926615
   },
-  "savedAt": 1796360928129
+  "savedAt": 1796360978016
 }
