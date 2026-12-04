@@ -1700,8 +1700,8 @@
       {
         "id": "b233e77d-2c3b-455d-85b5-6d0b9bb48414",
         "name": "Lucas Coenen",
-        "number": "79",
-        "class": "450",
+        "number": "5",
+        "class": "MXGP",
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
         "nationality": "BE",
@@ -1709,10 +1709,15 @@
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "BE-VAN",
-        "primarySeries": "450",
-        "secondarySeries": [],
+        "primarySeries": "MXGP",
+        "secondarySeries": [
+          "450"
+        ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "450": "104"
+        }
       },
       {
         "id": "709bc391-ec6a-406f-9a38-a68e2ff885ed",
@@ -49452,10 +49457,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796420549354,
+    "kaiserFantasyAthletes": 1796420572713,
     "kaiserFantasyTeams": 1796420549355,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796420493652
   },
-  "savedAt": 1796420555134
+  "savedAt": 1796420573920
 }
