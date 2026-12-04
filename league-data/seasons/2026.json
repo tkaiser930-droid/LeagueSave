@@ -3469,6 +3469,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "15d66bd6-ac89-4cfc-b7a4-4b1b210c236f",
+        "name": "Joshua Cartwright",
+        "number": "519",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Cartwright Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "Worth, TX",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -39535,10 +39553,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796360977039,
+    "kaiserFantasyAthletes": 1796361111165,
     "kaiserFantasyTeams": 1796360977039,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796361061380
   },
-  "savedAt": 1796361062706
+  "savedAt": 1796361112033
 }
