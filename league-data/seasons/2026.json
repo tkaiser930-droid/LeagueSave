@@ -3325,6 +3325,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "54402fee-5657-409f-aa89-99b903dabf7f",
+        "name": "Gage Linville",
+        "number": "74",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Triumph Racing Factory Team",
+        "manufacturer": "Triumph",
+        "hometown": "Park, GA",
+        "nationality": "US",
+        "nationalityRegion": "US-GA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -34194,10 +34212,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796359673397,
+    "kaiserFantasyAthletes": 1796359717426,
     "kaiserFantasyTeams": 1796359673397,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359590414
   },
-  "savedAt": 1796359678675
+  "savedAt": 1796359718244
 }
