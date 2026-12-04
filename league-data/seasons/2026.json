@@ -3495,6 +3495,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "acee1562-0385-4c72-a439-6cb4ec5f7c41",
+        "name": "Justin Bogle",
+        "number": "891",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Suzuki",
+        "hometown": "",
+        "nationality": "",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -41513,10 +41531,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796417336110,
+    "kaiserFantasyAthletes": 1796417818177,
     "kaiserFantasyTeams": 1796417336110,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796417523860
   },
-  "savedAt": 1796417524961
+  "savedAt": 1796417819378
 }
