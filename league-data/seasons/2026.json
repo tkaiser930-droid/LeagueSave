@@ -722,7 +722,7 @@
       {
         "id": "1e071dca-b5be-450d-9755-b8368b32337c",
         "name": "Cooper Webb",
-        "number": "1",
+        "number": "2",
         "class": "450",
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
@@ -46830,10 +46830,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796419758969,
+    "kaiserFantasyAthletes": 1796419787207,
     "kaiserFantasyTeams": 1796419758969,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418662142
   },
-  "savedAt": 1796419764265
+  "savedAt": 1796419788341
 }
