@@ -3129,8 +3129,12 @@
         "number": "39",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "39"
+        },
         "raceTeam": "Gizmo Racing Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "Switzerland",
@@ -3615,6 +3619,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "5bbd09f9-dbff-4ad7-b351-a832bc6972d1",
+        "name": "Mason Semmens",
+        "number": "418",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "Melbourne, Australia",
+        "nationality": "AU",
+        "nationalityRegion": "AU-VIC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -48127,10 +48149,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796420197183,
+    "kaiserFantasyAthletes": 1796420431114,
     "kaiserFantasyTeams": 1796419841869,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796419938084
   },
-  "savedAt": 1796420197893
+  "savedAt": 1796420432393
 }
