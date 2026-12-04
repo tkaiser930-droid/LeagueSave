@@ -1194,7 +1194,7 @@
       {
         "id": "d1fbcb36-bbe1-405e-9e9a-5339ba7911ac",
         "name": "Haiden Deegan",
-        "number": "1W",
+        "number": "38",
         "class": "250",
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
@@ -46830,10 +46830,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796419787207,
+    "kaiserFantasyAthletes": 1796419810068,
     "kaiserFantasyTeams": 1796419787208,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418662142
   },
-  "savedAt": 1796419792012
+  "savedAt": 1796419811227
 }
