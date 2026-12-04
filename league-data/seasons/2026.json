@@ -3517,6 +3517,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "a3e8d979-ac8d-4b75-a904-380db9538e09",
+        "name": "Dean Wilson",
+        "number": "15",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Honda",
+        "hometown": "",
+        "nationality": "",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "49232981-becb-4c3f-a254-b889d24cad1e",
+        "name": "Zack Williams",
+        "number": "874",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Honda",
+        "hometown": "",
+        "nationality": "",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -43486,10 +43522,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796417943913,
+    "kaiserFantasyAthletes": 1796418015568,
     "kaiserFantasyTeams": 1796417943914,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796417971193
   },
-  "savedAt": 1796417972791
+  "savedAt": 1796418016729
 }
