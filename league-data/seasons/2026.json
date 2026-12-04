@@ -3307,6 +3307,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "7468abb0-e3d0-43da-b245-7a3566166ed4",
+        "name": "Keegan Rowley",
+        "number": "900",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Gizmo Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "Chesterfield, SC",
+        "nationality": "US",
+        "nationalityRegion": "US-SC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -34176,10 +34194,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796359545490,
+    "kaiserFantasyAthletes": 1796359673397,
     "kaiserFantasyTeams": 1796359545491,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359590414
   },
-  "savedAt": 1796359591448
+  "savedAt": 1796359674169
 }
