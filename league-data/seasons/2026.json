@@ -1552,7 +1552,7 @@
       {
         "id": "e10966ba-9840-4056-b820-03d5d58706ba",
         "name": "Cornelius Tondel",
-        "number": "60",
+        "number": "417",
         "class": "450",
         "raceTeam": "ISRT Kawasaki",
         "manufacturer": "Kawasaki",
@@ -1564,7 +1564,8 @@
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "d81c92cd-b097-484e-bca3-814edefdd378",
@@ -46829,10 +46830,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796419728601,
+    "kaiserFantasyAthletes": 1796419758969,
     "kaiserFantasyTeams": 1796419728602,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418662142
   },
-  "savedAt": 1796419734239
+  "savedAt": 1796419760096
 }
