@@ -3997,7 +3997,7 @@
   "keyUpdatedAt": {
     "kaiserFantasyScores": 1796420267552,
     "kaiserFantasyTeams": 1796420267552,
-    "kaiserFantasyTrades": 1796417631660,
+    "kaiserFantasyTrades": 1796420267552,
     "kaiserFantasyDraftSettings": 1794698568269,
     "kaiserFantasyAthletes": 1796417585095,
     "kaiserFantasyDraftState": 1794108000977,
@@ -4006,5 +4006,5 @@
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796420272159
+  "savedAt": 1796420275342
 }
