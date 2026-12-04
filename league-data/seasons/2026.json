@@ -1107,7 +1107,7 @@
       },
       {
         "id": "e258f892-923b-42db-90a0-0372d0d3b9ba",
-        "name": "Jusin Cooper",
+        "name": "Justin Cooper",
         "number": "32",
         "class": "450",
         "raceTeam": "Monster Energy Star Racing Yamaha",
@@ -1120,7 +1120,8 @@
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "8c8290a4-7b83-4cee-92e8-afb34beaecd4",
@@ -41512,10 +41513,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796399396062,
+    "kaiserFantasyAthletes": 1796417336110,
     "kaiserFantasyTeams": 1796361111165,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796417271389
   },
-  "savedAt": 1796417272950
+  "savedAt": 1796417337049
 }
