@@ -3556,6 +3556,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "5376d732-e495-47b0-b39d-b300817a7cff",
+        "name": "Cade Clason",
+        "number": "784",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Kawasaki",
+        "hometown": "Oklahoma",
+        "nationality": "US",
+        "nationalityRegion": "US-OK",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -44174,10 +44192,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796418309661,
+    "kaiserFantasyAthletes": 1796418459493,
     "kaiserFantasyTeams": 1796418287591,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418369965
   },
-  "savedAt": 1796418371711
+  "savedAt": 1796418460631
 }
