@@ -862,19 +862,20 @@
       {
         "id": "266dc0ce-8fc7-4c3a-abe0-cb7b97003c25",
         "name": "Jett Lawrence",
-        "number": "18",
+        "number": "1",
         "class": "450",
         "raceTeam": "Honda HRC Progressive",
         "manufacturer": "Honda",
         "nationality": "AU",
         "pointsLeader": false,
-        "reigningSMXChampion": false,
+        "reigningSMXChampion": true,
         "reigningWorldChampion": false,
         "nationalityRegion": "AU-QLD",
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "d1a479f8-4b7f-4afd-8ec7-fa8c01c8a7c7",
@@ -46830,10 +46831,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796419810068,
+    "kaiserFantasyAthletes": 1796419841869,
     "kaiserFantasyTeams": 1796419810069,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418662142
   },
-  "savedAt": 1796419815134
+  "savedAt": 1796419843006
 }
