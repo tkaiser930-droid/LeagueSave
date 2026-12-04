@@ -3511,8 +3511,8 @@
         "raceTeam": "",
         "manufacturer": "Suzuki",
         "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "US",
+        "nationalityRegion": "US-OK",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -43522,10 +43522,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796418185424,
+    "kaiserFantasyAthletes": 1796418287590,
     "kaiserFantasyTeams": 1796418185425,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796417971193
   },
-  "savedAt": 1796418191375
+  "savedAt": 1796418288619
 }
