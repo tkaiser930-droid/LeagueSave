@@ -1746,17 +1746,23 @@
         "name": "Mitchell Oldenburg",
         "number": "85",
         "class": "250",
-        "raceTeam": "Phoenix Racing Honda",
-        "manufacturer": "Honda",
+        "raceTeam": "Liqui Moly Beta Factory Racing",
+        "manufacturer": "Beta",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-TX",
         "primarySeries": "250",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "450"
+        ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "450": "52"
+        },
+        "hometown": "Alvord, TX"
       },
       {
         "id": "07b3e2c8-8612-4d02-b46e-f5912ef6ee4c",
@@ -3348,6 +3354,60 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "9f17e4cc-6c16-4d01-b1fc-ae7c7233e7d8",
+        "name": "Eli Tomac",
+        "number": "3",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "RED BULL KTM FACTORY RACING",
+        "manufacturer": "KTM",
+        "hometown": "Cortez, CO",
+        "nationality": "US",
+        "nationalityRegion": "US-CO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "356110fb-cf3a-43eb-9bc1-285fe1254337",
+        "name": "Dylan Ferrandis",
+        "number": "14",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
+        "manufacturer": "Ducati",
+        "hometown": "Avignon, France",
+        "nationality": "FR",
+        "nationalityRegion": "FR-PAC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "92bec525-3613-4df7-a02e-514ca20499b7",
+        "name": "Austin Forkner",
+        "number": "33",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Triumph Factory Racing",
+        "manufacturer": "Triumph",
+        "hometown": "Richards, MO",
+        "nationality": "US",
+        "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -35514,10 +35574,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796359969918,
+    "kaiserFantasyAthletes": 1796360110072,
     "kaiserFantasyTeams": 1796359717426,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359907615
   },
-  "savedAt": 1796359970372
+  "savedAt": 1796360110901
 }
