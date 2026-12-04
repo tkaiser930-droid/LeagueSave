@@ -1620,7 +1620,7 @@
       {
         "id": "9cd49534-2a7b-46c4-addf-bb4e379f0ecc",
         "name": "Vince Friese",
-        "number": "65",
+        "number": "719",
         "class": "450",
         "raceTeam": "ISRT Kawasaki",
         "manufacturer": "Kawasaki",
@@ -1632,7 +1632,8 @@
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "051f5d9b-9856-4a82-a89c-fd403b83f959",
@@ -35574,10 +35575,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796360110072,
+    "kaiserFantasyAthletes": 1796360159527,
     "kaiserFantasyTeams": 1796360110073,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796359907615
   },
-  "savedAt": 1796360115039
+  "savedAt": 1796360160278
 }
