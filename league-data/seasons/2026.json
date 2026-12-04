@@ -1642,19 +1642,21 @@
       {
         "id": "051f5d9b-9856-4a82-a89c-fd403b83f959",
         "name": "Grant Harlan",
-        "number": "67",
+        "number": "62",
         "class": "450",
-        "raceTeam": "Champion Tool Storage KMR KTM Racing",
+        "raceTeam": "Champion Tool Storage KMR KTM",
         "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
-        "nationalityRegion": "US-TX",
+        "nationalityRegion": "US-CA",
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": "Murrieta, CA"
       },
       {
         "id": "a0138408-5637-4b6a-b0ee-f88b96d8aa6d",
@@ -38200,10 +38202,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796360837323,
+    "kaiserFantasyAthletes": 1796360855705,
     "kaiserFantasyTeams": 1796360837323,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796360698706
   },
-  "savedAt": 1796360842429
+  "savedAt": 1796360856552
 }
