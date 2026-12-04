@@ -3547,8 +3547,8 @@
         "raceTeam": "",
         "manufacturer": "Honda",
         "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "US",
+        "nationalityRegion": "US-MN",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -43522,10 +43522,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796418041444,
+    "kaiserFantasyAthletes": 1796418185424,
     "kaiserFantasyTeams": 1796418041444,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796417971193
   },
-  "savedAt": 1796418046422
+  "savedAt": 1796418186442
 }
