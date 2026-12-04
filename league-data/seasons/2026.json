@@ -3575,6 +3575,42 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "42e3a029-0d9c-4c90-83f1-b0f708465b34",
+        "name": "Kyle Webster",
+        "number": "76",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Honda",
+        "hometown": "Korumburra, Australia",
+        "nationality": "AU",
+        "nationalityRegion": "AU-VIC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "4927055e-a7fe-440f-9dcd-68cb7cd69a4b",
+        "name": "Dante Oliveira",
+        "number": "563",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "California",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -46793,10 +46829,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796419607819,
+    "kaiserFantasyAthletes": 1796419728601,
     "kaiserFantasyTeams": 1796418459493,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796418662142
   },
-  "savedAt": 1796419608519
+  "savedAt": 1796419729893
 }
