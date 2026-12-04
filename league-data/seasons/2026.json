@@ -3648,6 +3648,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "feb69a51-ea85-48bc-a54f-7dedfd1db418",
+        "name": "Lorenzo Locurcio",
+        "number": "50",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "GasGas",
+        "hometown": "Valencia, Venezuela",
+        "nationality": "VE",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -50111,10 +50129,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796420572713,
+    "kaiserFantasyAthletes": 1796420674805,
     "kaiserFantasyTeams": 1796420572714,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796420606792
   },
-  "savedAt": 1796420608722
+  "savedAt": 1796420676180
 }
