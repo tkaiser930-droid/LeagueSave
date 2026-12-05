@@ -3690,6 +3690,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "f0a12dee-258f-40f9-8912-2dfcdb1de06d",
+        "name": "Jack Chambers",
+        "number": "69",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Kawasaki",
+        "hometown": "FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -51461,10 +51479,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796487650579,
+    "kaiserFantasyAthletes": 1796487749605,
     "kaiserFantasyTeams": 1796487650580,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796487675732
   },
-  "savedAt": 1796487677695
+  "savedAt": 1796487751114
 }
