@@ -26516,7 +26516,7 @@
         "country": "US",
         "region": "US-AZ",
         "eventType": "Supercross",
-        "eventTypeDetail": "East/West"
+        "eventTypeDetail": "West"
       },
       {
         "id": "3531c6dc-4cfc-4d19-8477-111a765093e2",
@@ -27343,8 +27343,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796507679535,
     "kaiserFantasyTeams": 1796507679536,
-    "kaiserFantasySchedule": 1796507766359,
+    "kaiserFantasySchedule": 1796507777289,
     "kaiserFantasyScores": 1796507709575
   },
-  "savedAt": 1796507766390
+  "savedAt": 1796507777337
 }
