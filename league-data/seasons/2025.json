@@ -1096,6 +1096,74 @@
         "seriesArchived": false
       },
       {
+        "id": "709bc391-ec6a-406f-9a38-a68e2ff885ed",
+        "name": "Brodie Connolly",
+        "number": "82",
+        "class": "250",
+        "raceTeam": "Quadlock Honda",
+        "manufacturer": "Honda",
+        "nationality": "NZ",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "NZ-BOP",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "65e4593b-eec9-4e4c-a9f1-d7b9eff0e416",
+        "name": "Mitchell Oldenburg",
+        "number": "85",
+        "class": "250",
+        "raceTeam": "Phoenix Racing Honda",
+        "manufacturer": "Honda",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-TX",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "07b3e2c8-8612-4d02-b46e-f5912ef6ee4c",
+        "name": "Carson Wood",
+        "number": "87",
+        "class": "250",
+        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-FL",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "aa42c08e-7535-4ae5-8f71-d1020d6b199e",
+        "name": "Landon Gibson",
+        "number": "88",
+        "class": "250",
+        "raceTeam": "Triumph Factory Racing",
+        "manufacturer": "Triumph",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-GA",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "9275d2bd-ae2d-4d3d-8efb-f2e5e28d0c9d",
         "name": "Enzo Temmerman",
         "number": "90",
@@ -22683,10 +22751,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506075308,
-    "kaiserFantasyTeams": 1796506063011,
+    "kaiserFantasyAthletes": 1796506065765,
+    "kaiserFantasyTeams": 1796506078948,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506076457
+  "savedAt": 1796506079941
 }
