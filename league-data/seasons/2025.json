@@ -977,23 +977,6 @@
         "seriesArchived": false
       },
       {
-        "id": "4bbf9108-e956-4176-a729-f610793d67df",
-        "name": "Coty Schock",
-        "number": "50",
-        "class": "250",
-        "raceTeam": "ClubMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-DE",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "d20728f1-a738-4a88-b385-7a84ffd8276a",
         "name": "Justin Barcia",
         "number": "51",
@@ -1011,40 +994,6 @@
         "seriesArchived": false
       },
       {
-        "id": "f3f74884-13ad-4298-80a9-302674a4f1b5",
-        "name": "Devin Simonson",
-        "number": "52",
-        "class": "250",
-        "raceTeam": "ClubMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-NC",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "38a744c1-b652-4370-80d8-ff6da8897a6a",
-        "name": "Avery Long",
-        "number": "53",
-        "class": "250",
-        "raceTeam": "Phoenix Racing Honda",
-        "manufacturer": "Honda",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-MN",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "c46a4aa8-1087-4e9c-a07c-56b31e067a96",
         "name": "Benny Bloss",
         "number": "54",
@@ -1057,40 +1006,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-MO",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "6332725c-c579-482f-884f-265181ed32b1",
-        "name": "Pierce Brown",
-        "number": "55",
-        "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-UT",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "18c7bd9e-33de-4298-ab1f-ca5980c58029",
-        "name": "Parker Ross",
-        "number": "57",
-        "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Husqvarna",
-        "manufacturer": "Husqvarna",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -22938,10 +22853,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506042625,
-    "kaiserFantasyTeams": 1796506050445,
+    "kaiserFantasyAthletes": 1796506052323,
+    "kaiserFantasyTeams": 1796505975396,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506051097
+  "savedAt": 1796506053125
 }
