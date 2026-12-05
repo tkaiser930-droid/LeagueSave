@@ -2353,10 +2353,10 @@
       {
         "id": "051f5d9b-9856-4a82-a89c-fd403b83f959",
         "name": "Grant Harlan",
-        "number": "62",
+        "number": "43",
         "class": "450",
-        "raceTeam": "Champion Tool Storage KMR KTM",
-        "manufacturer": "KTM",
+        "raceTeam": "Gizmo Mods Rock River Yamaha Racing",
+        "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -43277,10 +43277,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513087012,
+    "kaiserFantasyAthletes": 1796513209932,
     "kaiserFantasyTeams": 1796513087012,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796513120426
   },
-  "savedAt": 1796513121633
+  "savedAt": 1796513210962
 }
