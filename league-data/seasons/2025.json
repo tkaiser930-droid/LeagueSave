@@ -926,23 +926,6 @@
         "seriesArchived": false
       },
       {
-        "id": "023f6a8d-a985-47a8-a1fe-6f6b280c8716",
-        "name": "Max Vohland",
-        "number": "40",
-        "class": "250",
-        "raceTeam": "ClubMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "2dd2f223-da78-4b88-a48d-a335bcc3e515",
         "name": "Hunter Yoder",
         "number": "41",
@@ -23057,10 +23040,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505991976,
-    "kaiserFantasyTeams": 1796505966594,
+    "kaiserFantasyAthletes": 1796505994408,
+    "kaiserFantasyTeams": 1796505982248,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505992895
+  "savedAt": 1796505995680
 }
