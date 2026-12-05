@@ -29875,9 +29875,9 @@
         "id": "58d2ff7e-01af-4fdd-b2b2-bae639c9cc2d",
         "name": "Daytona",
         "series": "SMX",
-        "round": 9,
-        "date": "2025-03-06",
-        "endDate": "2025-03-06",
+        "round": 8,
+        "date": "2025-03-01",
+        "endDate": "2025-03-01",
         "location": "Daytona International Speedway",
         "country": "US",
         "region": "US-FL",
@@ -30670,8 +30670,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508273022,
+    "kaiserFantasySchedule": 1796508787960,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508759627
+  "savedAt": 1796508788016
 }
