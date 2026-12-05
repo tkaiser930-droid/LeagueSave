@@ -3895,6 +3895,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "77c9b220-31b0-498e-8c05-7f85d4569b46",
+        "name": "Ryan Breece",
+        "number": "200",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "MCR",
+        "manufacturer": "Honda",
+        "hometown": "ID",
+        "nationality": "US",
+        "nationalityRegion": "US-ID",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -58135,10 +58153,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796504491224,
+    "kaiserFantasyAthletes": 1796504604347,
     "kaiserFantasyTeams": 1796504491225,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796504507618
   },
-  "savedAt": 1796504509221
+  "savedAt": 1796504605752
 }
