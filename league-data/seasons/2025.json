@@ -3465,15 +3465,11 @@
       {
         "id": "9a3de614-d72c-4996-90fa-3dc113a64772",
         "name": "Ty Masterpool",
-        "number": "44",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "26"
-        },
+        "number": "26",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "Paradise, TX",
@@ -25673,10 +25669,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507462630,
+    "kaiserFantasyAthletes": 1796507487820,
     "kaiserFantasyTeams": 1796507462631,
     "kaiserFantasySchedule": 1796507278904,
     "kaiserFantasyScores": 1796507194117
   },
-  "savedAt": 1796507467029
+  "savedAt": 1796507488393
 }
