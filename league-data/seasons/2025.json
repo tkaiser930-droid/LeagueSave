@@ -2542,9 +2542,9 @@
       {
         "id": "256954de-3cf3-407d-bd80-95549fb3f488",
         "name": "Kevin Moranz",
-        "number": "78",
+        "number": "146",
         "class": "450",
-        "raceTeam": "Champion Tool Storage KMR KTM",
+        "raceTeam": "Champion Tool Storage Geebo KMR KTM",
         "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
@@ -39917,10 +39917,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512657540,
+    "kaiserFantasyAthletes": 1796512678006,
     "kaiserFantasyTeams": 1796512657541,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512596181
   },
-  "savedAt": 1796512663287
+  "savedAt": 1796512678945
 }
