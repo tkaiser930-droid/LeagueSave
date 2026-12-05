@@ -3852,6 +3852,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "0b24ceee-4b87-4d1b-b284-e64bf4405475",
+        "name": "Logan Leitzel",
+        "number": "208",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Partzilla Rokit PRMX Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "PA",
+        "nationality": "US",
+        "nationalityRegion": "US-PA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -55609,10 +55627,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796501439828,
+    "kaiserFantasyAthletes": 1796501607233,
     "kaiserFantasyTeams": 1796501439829,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796501466887
   },
-  "savedAt": 1796501468874
+  "savedAt": 1796501608698
 }
