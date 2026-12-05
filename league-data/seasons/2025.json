@@ -2888,9 +2888,13 @@
         "number": "173",
         "class": "250",
         "primarySeries": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "173"
+        },
+        "raceTeam": "Team Next Level Racing",
         "manufacturer": "Honda",
         "nationality": "US",
         "nationalityRegion": "US-TX",
@@ -2898,7 +2902,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "hometown": ""
       },
       {
         "id": "51c167c6-7e81-43ef-b692-6b5e161a117c",
@@ -47418,10 +47423,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513320664,
+    "kaiserFantasyAthletes": 1796513460753,
     "kaiserFantasyTeams": 1796513320665,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796513413437
   },
-  "savedAt": 1796513414771
+  "savedAt": 1796513461923
 }
