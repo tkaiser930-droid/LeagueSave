@@ -3934,6 +3934,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "961ecd97-3308-4519-acf4-1b3098aa8a11",
+        "name": "Kyle Chisholm",
+        "number": "11",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Partzilla Rokit Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -60267,10 +60285,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796505518167,
+    "kaiserFantasyAthletes": 1796505619426,
     "kaiserFantasyTeams": 1796505518168,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796505553300
   },
-  "savedAt": 1796505555436
+  "savedAt": 1796505620850
 }
