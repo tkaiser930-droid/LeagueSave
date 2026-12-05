@@ -722,8 +722,8 @@
       {
         "id": "cbb1b2d2-c5bd-46b1-9cd6-72a0a5fd3bc9",
         "name": "Tom Vialle",
-        "number": "16",
-        "class": "MXGP",
+        "number": "1E",
+        "class": "250",
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
         "nationality": "FR",
@@ -731,15 +731,11 @@
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "FR-PAC",
-        "primarySeries": "MXGP",
-        "secondarySeries": [
-          "250"
-        ],
+        "primarySeries": "250",
+        "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {
-          "250": "1"
-        },
+        "secondaryNumbers": {},
         "hometown": ""
       },
       {
@@ -24828,10 +24824,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507043031,
+    "kaiserFantasyAthletes": 1796507063611,
     "kaiserFantasyTeams": 1796507043032,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796507046945
+  "savedAt": 1796507064159
 }
