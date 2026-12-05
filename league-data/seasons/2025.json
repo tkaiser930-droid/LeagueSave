@@ -4333,6 +4333,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "2a95b253-4541-4269-b2ff-9b6f45055a51",
+        "name": "Jack Rogers",
+        "number": "351",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Independent / Privateer",
+        "manufacturer": "Kawasaki",
+        "hometown": "MD",
+        "nationality": "US",
+        "nationalityRegion": "US-MD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -35746,10 +35764,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510498577,
+    "kaiserFantasyAthletes": 1796510545565,
     "kaiserFantasyTeams": 1796510498578,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510369700
   },
-  "savedAt": 1796510503597
+  "savedAt": 1796510546498
 }
