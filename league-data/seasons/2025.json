@@ -28215,9 +28215,9 @@
         "id": "fa2bbaef-149c-4537-b7ae-d579f28265eb",
         "name": "Arlington",
         "series": "SMX",
-        "round": 8,
-        "date": "2025-02-27",
-        "endDate": "2025-02-27",
+        "round": 7,
+        "date": "2025-02-22",
+        "endDate": "2025-02-22",
         "location": "AT&T Stadium",
         "country": "US",
         "region": "US-TX",
@@ -29023,8 +29023,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508024002,
     "kaiserFantasyTeams": 1796507854549,
-    "kaiserFantasySchedule": 1796508189672,
+    "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508099553
   },
-  "savedAt": 1796508189734
+  "savedAt": 1796508273133
 }
