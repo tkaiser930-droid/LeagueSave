@@ -4261,6 +4261,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "64cd1769-e854-47d5-8ec2-09e6702bda2b",
+        "name": "Stav Orland",
+        "number": "565",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
+        "hometown": "kampala, uganda",
+        "nationality": "UG",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -33202,10 +33220,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796509715121,
+    "kaiserFantasyAthletes": 1796509791062,
     "kaiserFantasyTeams": 1796509600842,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509617657
   },
-  "savedAt": 1796509715593
+  "savedAt": 1796509791831
 }
