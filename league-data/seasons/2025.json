@@ -29941,8 +29941,8 @@
         "name": "East Rutherford",
         "series": "SMX",
         "round": 14,
-        "date": "2025-04-17",
-        "endDate": "2025-04-17",
+        "date": "2025-04-19",
+        "endDate": "2025-04-19",
         "location": "Metlife Stadium",
         "country": "US",
         "region": "US-NJ",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796509013034,
+    "kaiserFantasySchedule": 1796509048691,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796509013070
+  "savedAt": 1796509048734
 }
