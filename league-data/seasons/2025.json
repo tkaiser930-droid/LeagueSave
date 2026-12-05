@@ -30663,6 +30663,19 @@
         "location": "Imola",
         "country": "IT",
         "region": "IT-EMR"
+      },
+      {
+        "id": "f5bf3540-e9ea-43e4-8109-ff851f887268",
+        "name": "Birmingham",
+        "series": "SMX",
+        "eventType": "Supercross",
+        "eventTypeDetail": "East",
+        "round": 10,
+        "date": "2025-03-22",
+        "endDate": "2025-03-22",
+        "location": "Protective Stadium",
+        "country": "US",
+        "region": "US-AL"
       }
     ]
   },
@@ -30670,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508836206,
+    "kaiserFantasySchedule": 1796508923646,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508836266
+  "savedAt": 1796508923686
 }
