@@ -1045,23 +1045,6 @@
         "seriesArchived": false
       },
       {
-        "id": "9f5f8721-2164-400e-8e55-405a9509b1b5",
-        "name": "Sacha Coenen",
-        "number": "64",
-        "class": "250",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
-        "nationality": "BE",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "BE-VAN",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "9cd49534-2a7b-46c4-addf-bb4e379f0ecc",
         "name": "Vince Friese",
         "number": "65",
@@ -1091,23 +1074,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-TX",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "a0138408-5637-4b6a-b0ee-f88b96d8aa6d",
-        "name": "Gavin Towers",
-        "number": "68",
-        "class": "250",
-        "raceTeam": "Rokit Partzilla PRMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-PA",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -22819,10 +22785,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506056568,
-    "kaiserFantasyTeams": 1796506046486,
+    "kaiserFantasyAthletes": 1796506060744,
+    "kaiserFantasyTeams": 1796506050445,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506056978
+  "savedAt": 1796506061308
 }
