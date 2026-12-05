@@ -1828,7 +1828,7 @@
         "id": "bba8f5a8-9453-4621-9619-e1441d746d6e",
         "name": "Garrett Marchbanks",
         "number": "36",
-        "class": "450",
+        "class": "250",
         "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
         "nationality": "US",
@@ -1836,15 +1836,11 @@
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-UT",
-        "primarySeries": "450",
-        "secondarySeries": [
-          "250"
-        ],
+        "primarySeries": "250",
+        "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {
-          "250": "36"
-        },
+        "secondaryNumbers": {},
         "hometown": ""
       },
       {
@@ -24816,10 +24812,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507100246,
+    "kaiserFantasyAthletes": 1796507111612,
     "kaiserFantasyTeams": 1796507100247,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796507104266
+  "savedAt": 1796507112128
 }
