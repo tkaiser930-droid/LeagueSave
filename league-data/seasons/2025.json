@@ -686,40 +686,6 @@
         "seriesArchived": false
       },
       {
-        "id": "d1fbcb36-bbe1-405e-9e9a-5339ba7911ac",
-        "name": "Haiden Deegan",
-        "number": "38",
-        "class": "450",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "d6149f2b-ba19-42a5-809e-3d88ab6363e6",
-        "name": "Mitchell Harrison",
-        "number": "43",
-        "class": "450",
-        "raceTeam": "Rokit Partzilla PRMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-MI",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "158e0050-21db-498c-b23b-4c430518d293",
         "name": "Colt Nichols",
         "number": "45",
@@ -22339,10 +22305,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506135316,
+    "kaiserFantasyAthletes": 1796506140745,
     "kaiserFantasyTeams": 1796506164217,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506166093
+  "savedAt": 1796506169858
 }
