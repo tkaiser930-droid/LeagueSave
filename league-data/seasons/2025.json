@@ -739,23 +739,6 @@
         "seriesArchived": false
       },
       {
-        "id": "f143bd87-f152-421d-a877-6909ddf7e1e6",
-        "name": "Ryder DiFrancesco",
-        "number": "10",
-        "class": "250",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "d2a7ff5c-a05f-4b59-9c9f-c163626be2c2",
         "name": "Shane McElrath",
         "number": "12",
@@ -768,23 +751,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-NC",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "0be2e7aa-f677-4515-ae6a-b2b409546055",
-        "name": "Chance Hymas",
-        "number": "16",
-        "class": "250",
-        "raceTeam": "Honda HRC Progressive",
-        "manufacturer": "Honda",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-ID",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -819,23 +785,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "AU-QLD",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "d1a479f8-4b7f-4afd-8ec7-fa8c01c8a7c7",
-        "name": "Julien Beaumer",
-        "number": "19",
-        "class": "250",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-AZ",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -23295,10 +23244,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505955632,
+    "kaiserFantasyAthletes": 1796505962723,
     "kaiserFantasyTeams": 1796505955632,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505960130
+  "savedAt": 1796505963621
 }
