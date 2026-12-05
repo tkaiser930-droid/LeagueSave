@@ -4271,9 +4271,13 @@
         "number": "468",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Privateer / Independent",
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "468"
+        },
+        "raceTeam": "Noowell All Balls Racing EBR Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "MO",
         "nationality": "US",
@@ -51582,10 +51586,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513517038,
+    "kaiserFantasyAthletes": 1796513660413,
     "kaiserFantasyTeams": 1796513517039,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796513635098
   },
-  "savedAt": 1796513636706
+  "savedAt": 1796513661837
 }
