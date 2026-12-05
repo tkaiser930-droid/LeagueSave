@@ -724,7 +724,7 @@
       {
         "id": "1e071dca-b5be-450d-9755-b8368b32337c",
         "name": "Cooper Webb",
-        "number": "2",
+        "number": "1",
         "class": "450",
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
@@ -1846,9 +1846,9 @@
       {
         "id": "256954de-3cf3-407d-bd80-95549fb3f488",
         "name": "Kevin Moranz",
-        "number": "91",
+        "number": "78",
         "class": "450",
-        "raceTeam": "Champion Tool Storage KMR KTM Racing",
+        "raceTeam": "Champion Tool Storage KMR KTM",
         "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
@@ -1858,7 +1858,9 @@
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "32305769-1098-4486-8546-b9d1963545d5",
@@ -3875,6 +3877,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "d6c690ff-d528-4cf4-b9f7-065dfd34d088",
+        "name": "Max Miller",
+        "number": "604",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "ISRT Kawasaki",
+        "manufacturer": "Kawasaki",
+        "hometown": "OR",
+        "nationality": "US",
+        "nationalityRegion": "US-OR",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -57941,10 +57961,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796504316325,
+    "kaiserFantasyAthletes": 1796504395798,
     "kaiserFantasyTeams": 1796504316326,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796504292055
   },
-  "savedAt": 1796504321921
+  "savedAt": 1796504397217
 }
