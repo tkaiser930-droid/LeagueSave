@@ -29967,8 +29967,8 @@
         "name": "Denver",
         "series": "SMX",
         "round": 16,
-        "date": "2025-05-08",
-        "endDate": "2025-05-08",
+        "date": "2025-05-03",
+        "endDate": "2025-05-03",
         "location": "Empower Field at Mile High",
         "country": "US",
         "region": "US-CO",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796509096562,
+    "kaiserFantasySchedule": 1796509116469,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796509096605
+  "savedAt": 1796509116511
 }
