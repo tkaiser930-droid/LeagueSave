@@ -807,6 +807,23 @@
         "seriesArchived": false
       },
       {
+        "id": "c1e62a71-6fde-4053-8b16-d5de9392e63a",
+        "name": "Seth Hammaker",
+        "number": "23",
+        "class": "250",
+        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
+        "manufacturer": "Kawasaki",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-PA",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "93995df5-2d31-4a3a-a749-f0e633d29004",
         "name": "RJ Hampshire",
         "number": "24",
@@ -23193,10 +23210,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505973230,
-    "kaiserFantasyTeams": 1796505966594,
+    "kaiserFantasyAthletes": 1796505970885,
+    "kaiserFantasyTeams": 1796505977780,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505973864
+  "savedAt": 1796505978198
 }
