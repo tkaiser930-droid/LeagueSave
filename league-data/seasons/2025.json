@@ -1368,40 +1368,6 @@
         "seriesArchived": false
       },
       {
-        "id": "759347ee-1c19-4f83-8e3e-6fb596a127ee",
-        "name": "Evan Ferry",
-        "number": "715",
-        "class": "250",
-        "raceTeam": "Rokit Partzilla PRMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "nationalityRegion": "US-FL",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "8c33088b-5304-4388-a5ef-c0a93525011a",
-        "name": "Preston Masciangelo",
-        "number": "800",
-        "class": "250",
-        "raceTeam": "",
-        "manufacturer": "GasGas",
-        "nationality": "CA",
-        "nationalityRegion": "CA-ON",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "b61cf437-c92b-4efc-8d1e-183c3f61dfe7",
         "name": "Tim Gajser",
         "number": "243",
@@ -22615,10 +22581,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506085684,
-    "kaiserFantasyTeams": 1796506109903,
+    "kaiserFantasyAthletes": 1796506089654,
+    "kaiserFantasyTeams": 1796506112279,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506110287
+  "savedAt": 1796506113126
 }
