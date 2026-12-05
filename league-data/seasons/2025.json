@@ -28202,9 +28202,9 @@
         "id": "3531c6dc-4cfc-4d19-8477-111a765093e2",
         "name": "Detroit",
         "series": "SMX",
-        "round": 7,
-        "date": "2025-02-20",
-        "endDate": "2025-02-20",
+        "round": 6,
+        "date": "2025-02-15",
+        "endDate": "2025-02-15",
         "location": "Ford Field",
         "country": "US",
         "region": "US-MI",
@@ -29023,8 +29023,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508024002,
     "kaiserFantasyTeams": 1796507854549,
-    "kaiserFantasySchedule": 1796508044340,
+    "kaiserFantasySchedule": 1796508189672,
     "kaiserFantasyScores": 1796508099553
   },
-  "savedAt": 1796508100424
+  "savedAt": 1796508189734
 }
