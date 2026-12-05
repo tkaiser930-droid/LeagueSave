@@ -1726,7 +1726,7 @@
         "manufacturer": "Honda",
         "nationality": "JP",
         "pointsLeader": false,
-        "reigningSMXChampion": true,
+        "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "JP-24",
         "primarySeries": "250",
@@ -24638,10 +24638,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506164217,
+    "kaiserFantasyAthletes": 1796506307560,
     "kaiserFantasyTeams": 1796506164217,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506274100
+  "savedAt": 1796506308209
 }
