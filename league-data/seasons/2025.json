@@ -4206,6 +4206,60 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "712a0da6-bf1b-4c7e-acd2-ec9efd860495",
+        "name": "Chandler Baker",
+        "number": "350",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Independent / Privateer",
+        "manufacturer": "Husqvarna",
+        "hometown": "OK",
+        "nationality": "US",
+        "nationalityRegion": "US-OK",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "bb4b191b-2ead-4b50-ae05-66a0d2e62908",
+        "name": "Chase Marquier",
+        "number": "128",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "KTM",
+        "hometown": "OK",
+        "nationality": "US",
+        "nationalityRegion": "US-OK",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "5ce61291-c8ff-4350-a9a7-2052b2d23e2e",
+        "name": "Michael Hicks",
+        "number": "468",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
+        "hometown": "MO",
+        "nationality": "US",
+        "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -30681,10 +30735,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508755069,
+    "kaiserFantasyAthletes": 1796509243857,
     "kaiserFantasyTeams": 1796508755070,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796509125697
+  "savedAt": 1796509244549
 }
