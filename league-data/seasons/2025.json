@@ -29925,14 +29925,14 @@
       },
       {
         "id": "c113d8e5-926b-4d3d-9957-c4a49005b81f",
-        "name": "Baltimore",
+        "name": "Pittsburgh",
         "series": "SMX",
-        "round": 13,
-        "date": "2025-04-10",
-        "endDate": "2025-04-10",
-        "location": "M&T Bank Stadium",
+        "round": 15,
+        "date": "2025-04-26",
+        "endDate": "2025-04-26",
+        "location": "Acrisure Stadium",
         "country": "US",
-        "region": "US-MD",
+        "region": "US-PA",
         "eventType": "Supercross",
         "eventTypeDetail": "East"
       },
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796509048691,
+    "kaiserFantasySchedule": 1796509096562,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796509048734
+  "savedAt": 1796509096605
 }
