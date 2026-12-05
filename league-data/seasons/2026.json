@@ -3784,6 +3784,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "2831e1ef-8a72-488f-89d6-536f2a0dbc3e",
+        "name": "Roan Van De Moosdijk",
+        "number": "939",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "Eindhoven, Netherlands",
+        "nationality": "NL",
+        "nationalityRegion": "NL-NB",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -52861,10 +52879,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796488003903,
+    "kaiserFantasyAthletes": 1796488111527,
     "kaiserFantasyTeams": 1796488003904,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796488047908
   },
-  "savedAt": 1796488049962
+  "savedAt": 1796488113186
 }
