@@ -1882,7 +1882,7 @@
       {
         "id": "71ec1bba-e20d-427f-921e-a25d788c2ad0",
         "name": "Drew Adams",
-        "number": "35",
+        "number": "98",
         "class": "250",
         "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
@@ -2820,11 +2820,11 @@
       {
         "id": "0a741b57-0c2b-433a-9c39-9085cd3aa679",
         "name": "Robbie Wageman",
-        "number": "237",
+        "number": "64",
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "Heartbeat Hot Sauce Solitaire Yamaha",
+        "raceTeam": "Privateer / Independent",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "nationalityRegion": "US-CA",
@@ -2832,7 +2832,9 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "037c59ad-5a84-4917-bd48-c03fa3d6a355",
@@ -37416,10 +37418,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510724165,
+    "kaiserFantasyAthletes": 1796510770551,
     "kaiserFantasyTeams": 1796510724166,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510690935
   },
-  "savedAt": 1796510729794
+  "savedAt": 1796510771389
 }
