@@ -26522,9 +26522,9 @@
         "id": "ca362987-c6fa-4521-915a-39c7cfb6f593",
         "name": "Glendale",
         "series": "SMX",
-        "round": 6,
-        "date": "2025-02-13",
-        "endDate": "2025-02-13",
+        "round": 4,
+        "date": "2025-02-01",
+        "endDate": "2025-02-01",
         "location": "State Farm Stadium",
         "country": "US",
         "region": "US-AZ",
@@ -27369,8 +27369,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796507679535,
     "kaiserFantasyTeams": 1796507679536,
-    "kaiserFantasySchedule": 1796507518146,
+    "kaiserFantasySchedule": 1796507737747,
     "kaiserFantasyScores": 1796507709575
   },
-  "savedAt": 1796507710414
+  "savedAt": 1796507737785
 }
