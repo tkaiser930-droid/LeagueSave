@@ -1406,9 +1406,9 @@
       {
         "id": "92e40871-94d4-45bb-abb6-0bb7ca967951",
         "name": "Cole Davies",
-        "number": "37",
+        "number": "100",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "NZ",
         "pointsLeader": false,
@@ -1419,7 +1419,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {}
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "b5bf8f81-1931-4537-b19f-53f97722c492",
@@ -1441,10 +1442,10 @@
       {
         "id": "f143bd87-f152-421d-a877-6909ddf7e1e6",
         "name": "Ryder DiFrancesco",
-        "number": "34",
+        "number": "25",
         "class": "250",
-        "raceTeam": "Rockstar Husqvarna Factory Racing",
-        "manufacturer": "Husqvarna",
+        "raceTeam": "Rockstar Energy GasGas Factory Racing",
+        "manufacturer": "GasGas",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1453,7 +1454,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "d2a7ff5c-a05f-4b59-9c9f-c163626be2c2",
@@ -1527,7 +1530,7 @@
       {
         "id": "d1a479f8-4b7f-4afd-8ec7-fa8c01c8a7c7",
         "name": "Julien Beaumer",
-        "number": "13",
+        "number": "23",
         "class": "250",
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
@@ -1539,7 +1542,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "1b735478-5199-4a17-bb66-7add6f442659",
@@ -1703,9 +1708,9 @@
       {
         "id": "5a30a6be-2589-497a-beab-5d7746a7e758",
         "name": "Michael Mosiman",
-        "number": "23",
+        "number": "93",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1715,7 +1720,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "73260517-1c3a-44df-9a9e-2db6369aa02e",
@@ -1749,9 +1756,15 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-NC",
         "primarySeries": "450",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "250"
+        ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "250": "19"
+        },
+        "hometown": ""
       },
       {
         "id": "e258f892-923b-42db-90a0-0372d0d3b9ba",
@@ -1774,10 +1787,10 @@
       {
         "id": "8c8290a4-7b83-4cee-92e8-afb34beaecd4",
         "name": "Lux Turner",
-        "number": "43",
+        "number": "65",
         "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "AEO Powersports KTM",
+        "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1786,7 +1799,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "f4828a36-44d5-4b01-9585-eb5f38f93844",
@@ -1810,7 +1825,7 @@
         "name": "Garrett Marchbanks",
         "number": "36",
         "class": "450",
-        "raceTeam": "Monster Energy Kawasaki",
+        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
         "nationality": "US",
         "pointsLeader": false,
@@ -1818,9 +1833,15 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-UT",
         "primarySeries": "450",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "250"
+        ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "250": "36"
+        },
+        "hometown": ""
       },
       {
         "id": "40976fc8-4029-404d-9986-d02a08a994fe",
@@ -1844,7 +1865,7 @@
         "name": "Haiden Deegan",
         "number": "38",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1855,7 +1876,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {}
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "71ec1bba-e20d-427f-921e-a25d788c2ad0",
@@ -1896,10 +1918,10 @@
       {
         "id": "2dd2f223-da78-4b88-a48d-a335bcc3e515",
         "name": "Hunter Yoder",
-        "number": "60",
+        "number": "63",
         "class": "250",
-        "raceTeam": "ClubMX Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "Partzilla PRMX Kawasaki",
+        "manufacturer": "Kawasaki",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1908,7 +1930,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "7ef9c799-51b6-46d4-a8a0-9d30298a0d3a",
@@ -2056,9 +2080,9 @@
       {
         "id": "4bbf9108-e956-4176-a729-f610793d67df",
         "name": "Coty Schock",
-        "number": "22",
+        "number": "37",
         "class": "250",
-        "raceTeam": "ClubMX Yamaha",
+        "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -2115,7 +2139,7 @@
       {
         "id": "38a744c1-b652-4370-80d8-ff6da8897a6a",
         "name": "Avery Long",
-        "number": "57",
+        "number": "134",
         "class": "250",
         "raceTeam": "AEO Powersports KTM",
         "manufacturer": "KTM",
@@ -2127,7 +2151,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "c46a4aa8-1087-4e9c-a07c-56b31e067a96",
@@ -2168,10 +2194,10 @@
       {
         "id": "18c7bd9e-33de-4298-ab1f-ca5980c58029",
         "name": "Parker Ross",
-        "number": "40",
+        "number": "302",
         "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "SLR Honda",
+        "manufacturer": "Honda",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -2180,7 +2206,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "3001fb21-d14d-40e2-bb21-f94d0199cdff",
@@ -2316,9 +2344,9 @@
       {
         "id": "a0138408-5637-4b6a-b0ee-f88b96d8aa6d",
         "name": "Gavin Towers",
-        "number": "73",
+        "number": "115",
         "class": "250",
-        "raceTeam": "Phoenix Racing Honda",
+        "raceTeam": "Privateer / Independent",
         "manufacturer": "Honda",
         "nationality": "US",
         "pointsLeader": false,
@@ -2505,9 +2533,9 @@
       {
         "id": "32305769-1098-4486-8546-b9d1963545d5",
         "name": "Cole Thompson",
-        "number": "66",
+        "number": "61",
         "class": "250",
-        "raceTeam": "Heartbeat Hot Sauce Solitaire Yamaha",
+        "raceTeam": "Team Solitaire",
         "manufacturer": "Yamaha",
         "nationality": "CA",
         "pointsLeader": false,
@@ -2520,7 +2548,8 @@
         ],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {}
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "263d6d6c-e829-4d79-b2ee-61431e559154",
@@ -2726,19 +2755,21 @@
       {
         "id": "71c5d5e0-4af0-4837-ba44-e5ae248ab620",
         "name": "Joshua Varize",
-        "number": "224",
+        "number": "67",
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "KTM",
         "nationality": "US",
         "nationalityRegion": "US-CA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6e8f912c-7cff-45c4-a9bd-100bea6d02cb",
@@ -2760,19 +2791,21 @@
       {
         "id": "63aa2958-95d1-414d-b29e-79e3f4760694",
         "name": "Anthony Bourdon",
-        "number": "70",
+        "number": "52",
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "Partzilla Blaster PRMX Racing",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "BarX Yamaha",
+        "manufacturer": "Yamaha",
         "nationality": "FR",
         "nationalityRegion": "FR-NAQ",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "0a741b57-0c2b-433a-9c39-9085cd3aa679",
@@ -3828,10 +3861,14 @@
         "number": "604",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "ISRT Kawasaki",
-        "manufacturer": "Kawasaki",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "79"
+        },
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
         "hometown": "OR",
         "nationality": "US",
         "nationalityRegion": "US-OR",
@@ -3897,6 +3934,78 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "0300b942-0d8a-4225-a2a0-56a6695aa14f",
+        "name": "TJ Albright",
+        "number": "91",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Rock River / Gizmo Mods Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "NY",
+        "nationality": "US",
+        "nationalityRegion": "US-NY",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "6ec696fb-3221-43bb-bac8-01149c63058e",
+        "name": "Noah Viney",
+        "number": "943",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Honda",
+        "hometown": "CA",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "4fdd2fb1-2ea7-4084-8e9e-b60dc00338ca",
+        "name": "Stilez Robertson",
+        "number": "325",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Triumph Factory Racing",
+        "manufacturer": "Triumph",
+        "hometown": "CA",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "b8185edf-7214-4a26-ac4a-0f40f0a70f95",
+        "name": "Jett Reynolds",
+        "number": "54",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "CA",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -24621,10 +24730,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506322260,
+    "kaiserFantasyAthletes": 1796506809634,
     "kaiserFantasyTeams": 1796506322261,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506700986
+  "savedAt": 1796506810260
 }
