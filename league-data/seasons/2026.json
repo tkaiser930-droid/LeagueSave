@@ -1455,10 +1455,14 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-NC",
         "primarySeries": "250",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "450"
+        ],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {},
+        "secondaryNumbers": {
+          "450": "89"
+        },
         "hometown": "Laurinburg, NC"
       },
       {
@@ -3668,6 +3672,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "7ceec37a-e288-4420-b45d-8fc355353661",
+        "name": "Vinny Luhovey",
+        "number": "437",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Kawasaki",
+        "hometown": "PA",
+        "nationality": "US",
+        "nationalityRegion": "US-PA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -50781,10 +50803,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796487549516,
+    "kaiserFantasyAthletes": 1796487650579,
     "kaiserFantasyTeams": 1796420674806,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796420694928
   },
-  "savedAt": 1796487550380
+  "savedAt": 1796487652074
 }
