@@ -4384,25 +4384,6 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
-      },
-      {
-        "id": "1e1aabf4-0495-427b-9d23-854269734f65",
-        "name": "Fredrik Noren",
-        "number": "33",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "International Supercross Race Team",
-        "manufacturer": "Kawasaki",
-        "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "seriesArchived": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -39111,10 +39092,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512433796,
+    "kaiserFantasyAthletes": 1796512438508,
     "kaiserFantasyTeams": 1796512433797,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510962789
   },
-  "savedAt": 1796512439455
+  "savedAt": 1796512443387
 }
