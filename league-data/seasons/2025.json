@@ -3431,15 +3431,11 @@
       {
         "id": "92bec525-3613-4df7-a02e-514ca20499b7",
         "name": "Austin Forkner",
-        "number": "33",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "83"
-        },
+        "number": "83",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Triumph Factory Racing",
         "manufacturer": "Triumph",
         "hometown": "Richards, MO",
@@ -24820,10 +24816,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507080923,
+    "kaiserFantasyAthletes": 1796507100246,
     "kaiserFantasyTeams": 1796507080925,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796507085125
+  "savedAt": 1796507100757
 }
