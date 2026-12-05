@@ -722,23 +722,6 @@
         "seriesArchived": false
       },
       {
-        "id": "92e40871-94d4-45bb-abb6-0bb7ca967951",
-        "name": "Cole Davies",
-        "number": "5",
-        "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "NZ",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "NZ-AUK",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "b5bf8f81-1931-4537-b19f-53f97722c492",
         "name": "Aaron Plessinger",
         "number": "7",
@@ -23312,10 +23295,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1795482404819,
+    "kaiserFantasyAthletes": 1796505955632,
     "kaiserFantasyTeams": 1795402109121,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796329912282
+  "savedAt": 1796505956116
 }
