@@ -2744,19 +2744,21 @@
       {
         "id": "38920736-862e-4033-9263-d0bca2358968",
         "name": "Crockett Myers",
-        "number": "131",
+        "number": "142",
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "",
-        "manufacturer": "Suzuki",
+        "raceTeam": "DBD Racing KTM",
+        "manufacturer": "KTM",
         "nationality": "US",
         "nationalityRegion": "US-TX",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "71c5d5e0-4af0-4837-ba44-e5ae248ab620",
@@ -4256,6 +4258,24 @@
         "hometown": "MO",
         "nationality": "US",
         "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "f699c96b-afbb-42ed-852f-8349654c3600",
+        "name": "Lane Shaw",
+        "number": "129",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Kawasaki",
+        "hometown": "TX",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -32375,10 +32395,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796509243857,
+    "kaiserFantasyAthletes": 1796509472496,
     "kaiserFantasyTeams": 1796509243858,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509382900
   },
-  "savedAt": 1796509383788
+  "savedAt": 1796509473206
 }
