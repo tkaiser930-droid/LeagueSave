@@ -3656,9 +3656,13 @@
         "number": "437",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "437"
+        },
+        "raceTeam": "Privateer / Independent",
         "manufacturer": "Kawasaki",
         "hometown": "PA",
         "nationality": "US",
@@ -34098,10 +34102,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510157407,
+    "kaiserFantasyAthletes": 1796510183526,
     "kaiserFantasyTeams": 1796510157408,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509876831
   },
-  "savedAt": 1796510162398
+  "savedAt": 1796510184635
 }
