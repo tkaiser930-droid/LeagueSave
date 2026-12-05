@@ -1397,10 +1397,10 @@
       {
         "id": "4adfbb7f-5f37-4dc4-977d-17464a659534",
         "name": "Casey Cochran",
-        "number": "49",
+        "number": "59",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "Rockstar Energy Husqvarna",
+        "manufacturer": "Husqvarna",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1409,7 +1409,9 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "4bbf9108-e956-4176-a729-f610793d67df",
@@ -56519,10 +56521,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796502324646,
+    "kaiserFantasyAthletes": 1796502869639,
     "kaiserFantasyTeams": 1796502324647,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796502426132
   },
-  "savedAt": 1796502428053
+  "savedAt": 1796502871081
 }
