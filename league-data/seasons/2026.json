@@ -3409,12 +3409,12 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "RED BULL KTM FACTORY RACING",
+        "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
         "hometown": "Cortez, CO",
         "nationality": "US",
         "nationalityRegion": "US-CO",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -57941,10 +57941,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796503574516,
+    "kaiserFantasyAthletes": 1796504316325,
     "kaiserFantasyTeams": 1796503574517,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796504292055
   },
-  "savedAt": 1796504294298
+  "savedAt": 1796504317644
 }
