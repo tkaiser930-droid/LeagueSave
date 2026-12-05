@@ -24468,8 +24468,8 @@
         "eventType": "Supercross",
         "eventTypeDetail": "West",
         "round": 1,
-        "date": "2025-01-10",
-        "endDate": "2025-01-10",
+        "date": "2025-01-11",
+        "endDate": "2025-01-11",
         "location": "Angel Stadium",
         "country": "US",
         "region": "US-CA"
@@ -24623,8 +24623,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796506322260,
     "kaiserFantasyTeams": 1796506322261,
-    "kaiserFantasySchedule": 1796506674817,
+    "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506674864
+  "savedAt": 1796506700986
 }
