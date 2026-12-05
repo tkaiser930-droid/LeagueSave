@@ -3864,9 +3864,13 @@
         "number": "208",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Partzilla Rokit PRMX Racing",
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "208"
+        },
+        "raceTeam": "Southeast Sales Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "PA",
         "nationality": "US",
@@ -4443,6 +4447,24 @@
         "hometown": "FL",
         "nationality": "US",
         "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "19c3e3bb-2931-42e4-8a86-4973be142da6",
+        "name": "Bubba Pauli",
+        "number": "282",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "International Supercross Race Team",
+        "manufacturer": "Kawasaki",
+        "hometown": "IL",
+        "nationality": "US",
+        "nationalityRegion": "US-IL",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -48250,10 +48272,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513460753,
+    "kaiserFantasyAthletes": 1796513517038,
     "kaiserFantasyTeams": 1796513460754,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796513471604
   },
-  "savedAt": 1796513472998
+  "savedAt": 1796513518271
 }
