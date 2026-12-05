@@ -2051,7 +2051,7 @@
         "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "GB",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "GB-ENG",
@@ -32372,10 +32372,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796509535347,
+    "kaiserFantasyAthletes": 1796509595157,
     "kaiserFantasyTeams": 1796509535348,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509382900
   },
-  "savedAt": 1796509539193
+  "savedAt": 1796509595914
 }
