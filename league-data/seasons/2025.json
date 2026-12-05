@@ -977,6 +977,23 @@
         "seriesArchived": false
       },
       {
+        "id": "4adfbb7f-5f37-4dc4-977d-17464a659534",
+        "name": "Casey Cochran",
+        "number": "49",
+        "class": "250",
+        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-VA",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "4bbf9108-e956-4176-a729-f610793d67df",
         "name": "Coty Schock",
         "number": "50",
@@ -22938,10 +22955,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506042625,
-    "kaiserFantasyTeams": 1796505975396,
+    "kaiserFantasyAthletes": 1796506040712,
+    "kaiserFantasyTeams": 1796506046486,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506044849
+  "savedAt": 1796506046913
 }
