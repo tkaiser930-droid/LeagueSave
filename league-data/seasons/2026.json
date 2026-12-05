@@ -3834,6 +3834,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "3a05aae7-025a-42d1-b9c1-55bc072e6e8c",
+        "name": "Colby Copp",
+        "number": "645",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Next Level Redline Oil Hammer Nutrition",
+        "manufacturer": "Honda",
+        "hometown": "California",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -55415,10 +55433,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796501255791,
+    "kaiserFantasyAthletes": 1796501439828,
     "kaiserFantasyTeams": 1796500772567,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796501300577
   },
-  "savedAt": 1796501302499
+  "savedAt": 1796501441262
 }
