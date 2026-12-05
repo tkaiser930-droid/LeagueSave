@@ -29902,8 +29902,8 @@
         "name": "Seattle",
         "series": "SMX",
         "round": 11,
-        "date": "2025-03-20",
-        "endDate": "2025-03-20",
+        "date": "2025-03-29",
+        "endDate": "2025-03-29",
         "location": "Lumen Field",
         "country": "US",
         "region": "US-WA",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508923646,
+    "kaiserFantasySchedule": 1796508946606,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508923686
+  "savedAt": 1796508946664
 }
