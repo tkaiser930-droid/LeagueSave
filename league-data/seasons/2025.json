@@ -1011,23 +1011,6 @@
         "seriesArchived": false
       },
       {
-        "id": "3001fb21-d14d-40e2-bb21-f94d0199cdff",
-        "name": "Derek Kelley",
-        "number": "59",
-        "class": "250",
-        "raceTeam": "Liqui Moly Beta Factory Racing",
-        "manufacturer": "Beta",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "e10966ba-9840-4056-b820-03d5d58706ba",
         "name": "Cornelius Tondel",
         "number": "60",
@@ -1057,23 +1040,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "ES-GA",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "b70e8bb7-2e01-4525-b55d-c6b6165f50a9",
-        "name": "Cameron McAdoo",
-        "number": "63",
-        "class": "250",
-        "raceTeam": "Quadlock Honda",
-        "manufacturer": "Honda",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-IA",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -22853,10 +22819,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506052323,
-    "kaiserFantasyTeams": 1796505977780,
+    "kaiserFantasyAthletes": 1796506056568,
+    "kaiserFantasyTeams": 1796506046486,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506053240
+  "savedAt": 1796506056978
 }
