@@ -4402,6 +4402,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "0e944fba-445e-4b32-baec-12012dee3372",
+        "name": "Anthony Rodriguez",
+        "number": "72",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Rides Unlimited Rocky Mountain ATV MC Racing",
+        "manufacturer": "KTM",
+        "hometown": "Caracacus, Venezuela",
+        "nationality": "",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -41585,10 +41603,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512840999,
+    "kaiserFantasyAthletes": 1796512921438,
     "kaiserFantasyTeams": 1796512841000,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512813757
   },
-  "savedAt": 1796512850648
+  "savedAt": 1796512922444
 }
