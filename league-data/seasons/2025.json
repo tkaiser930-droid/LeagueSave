@@ -1747,7 +1747,7 @@
         "id": "95be5695-0a76-4ae4-8893-c64893c68fde",
         "name": "Jordon Smith",
         "number": "20",
-        "class": "450",
+        "class": "250",
         "raceTeam": "Triumph Factory Racing",
         "manufacturer": "Triumph",
         "nationality": "US",
@@ -1755,15 +1755,11 @@
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-NC",
-        "primarySeries": "450",
-        "secondarySeries": [
-          "250"
-        ],
+        "primarySeries": "250",
+        "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {
-          "250": "19"
-        },
+        "secondaryNumbers": {},
         "hometown": ""
       },
       {
@@ -24730,10 +24726,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506809634,
+    "kaiserFantasyAthletes": 1796506829303,
     "kaiserFantasyTeams": 1796506809635,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506814454
+  "savedAt": 1796506829864
 }
