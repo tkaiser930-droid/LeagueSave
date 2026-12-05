@@ -27356,8 +27356,8 @@
         "name": "Tampa",
         "series": "SMX",
         "round": 5,
-        "date": "2025-02-06",
-        "endDate": "2025-02-06",
+        "date": "2025-02-08",
+        "endDate": "2025-02-08",
         "location": "Raymond James Stadium",
         "country": "US",
         "region": "US-FL",
@@ -28202,8 +28202,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508024002,
     "kaiserFantasyTeams": 1796507854549,
-    "kaiserFantasySchedule": 1796507777289,
+    "kaiserFantasySchedule": 1796508044340,
     "kaiserFantasyScores": 1796507887765
   },
-  "savedAt": 1796508024779
+  "savedAt": 1796508044398
 }
