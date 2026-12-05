@@ -3468,10 +3468,14 @@
         "number": "44",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Gizmo Racing Yamaha",
-        "manufacturer": "Yamaha",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "26"
+        },
+        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
+        "manufacturer": "Kawasaki",
         "hometown": "Paradise, TX",
         "nationality": "US",
         "nationalityRegion": "US-TX",
@@ -25669,10 +25673,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507439931,
+    "kaiserFantasyAthletes": 1796507462630,
     "kaiserFantasyTeams": 1796507439932,
     "kaiserFantasySchedule": 1796507278904,
     "kaiserFantasyScores": 1796507194117
   },
-  "savedAt": 1796507443817
+  "savedAt": 1796507463505
 }
