@@ -55729,11 +55729,11 @@
         "riderClass": "450",
         "riderNumber": "3",
         "manufacturer": "KTM",
-        "riderRaceTeam": "RED BULL KTM FACTORY RACING",
+        "riderRaceTeam": "Red Bull KTM Factory Racing",
         "nationality": "US",
         "nationalityRegion": "US-CO",
         "riderSecondarySeries": [],
-        "riderPointsLeaderAtScoring": false,
+        "riderPointsLeaderAtScoring": true,
         "riderSMXChampionAtScoring": false,
         "riderTripleCrownChampionAtScoring": false,
         "riderWorldChampionAtScoring": false,
@@ -55754,7 +55754,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 25,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "9db34a36-d444-4350-be6f-6193a147b619",
@@ -55794,7 +55794,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 26,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "847b4940-c370-45fe-9926-f65547eb42ca",
@@ -55833,7 +55833,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 23,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "e74f4a05-2519-411b-9992-42ab84651fed",
@@ -55870,7 +55870,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 18,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "6ba68a89-7aac-4051-be3a-fcb04564c4cf",
@@ -55907,7 +55907,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 17,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "9e3d1a42-91a1-4d43-9f37-81348c9de8eb",
@@ -55944,7 +55944,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 16,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "7d2c68f9-3861-46f8-a6fd-60d908e3fca6",
@@ -55954,7 +55954,7 @@
         "riderId": "1e071dca-b5be-450d-9755-b8368b32337c",
         "riderName": "Cooper Webb",
         "riderClass": "450",
-        "riderNumber": "2",
+        "riderNumber": "1",
         "manufacturer": "Yamaha",
         "riderRaceTeam": "Monster Energy Star Racing Yamaha",
         "nationality": "US",
@@ -55983,7 +55983,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 15,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "ac3e2ccb-9cc9-467d-a4df-7d2ef323f5c4",
@@ -56022,7 +56022,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 16,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "17896b61-85a1-44a2-b980-e0ec2a5987e0",
@@ -56059,7 +56059,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 13,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "37893c33-c4ad-483e-9954-94346b012ce4",
@@ -56096,7 +56096,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 12,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "f2192dd3-3723-42f6-86bd-304f758d7007",
@@ -56133,7 +56133,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 11,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "ec4132f6-ebd4-44d3-9845-8e73c6c1301c",
@@ -56170,7 +56170,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 10,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "868b261f-9645-4479-b940-791d6c97e9c8",
@@ -56207,7 +56207,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 9,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "ae775ba5-ad99-4a76-9224-28391663fb37",
@@ -56244,7 +56244,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 8,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "db400da4-6290-42d6-a22d-28947866070a",
@@ -56281,7 +56281,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 7,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "7dfa93f9-7dce-495c-af68-a1babc378256",
@@ -56320,7 +56320,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 6,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "f177b6e0-72bc-4fc5-985a-23893691efba",
@@ -56357,7 +56357,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 5,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "24c31c84-a8cd-4560-baa6-c01567e58598",
@@ -56394,7 +56394,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 4,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "a1294d1a-7c2c-4d71-befa-a94721f9116f",
@@ -56431,7 +56431,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 3,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "72703b59-07c5-4bd1-aa75-c5adda40bcea",
@@ -56468,7 +56468,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 2,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "ce3c527a-cf4c-48c8-b719-981ad2ed8e2e",
@@ -56505,7 +56505,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 1,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       },
       {
         "id": "5da2b0ec-2bf4-4b2d-80df-c04d2188583e",
@@ -56542,7 +56542,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 0,
-        "recordedAt": "2026-12-05T20:58:12.055Z"
+        "recordedAt": "2026-12-05T21:00:19.888Z"
       }
     ],
     "kaiserFantasyTrades": [],
@@ -57964,7 +57964,7 @@
     "kaiserFantasyAthletes": 1796504395798,
     "kaiserFantasyTeams": 1796504395799,
     "kaiserFantasySchedule": 1796331160591,
-    "kaiserFantasyScores": 1796504292055
+    "kaiserFantasyScores": 1796504419888
   },
-  "savedAt": 1796504402106
+  "savedAt": 1796504421702
 }
