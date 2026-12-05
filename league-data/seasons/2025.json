@@ -3753,10 +3753,14 @@
         "number": "667",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
-        "manufacturer": "KTM",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "667"
+        },
+        "raceTeam": "Independent / Privateer",
+        "manufacturer": "Yamaha",
         "hometown": "Strömnäsbruk, Sweden",
         "nationality": "SE",
         "nationalityRegion": "",
@@ -29842,10 +29846,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508507857,
+    "kaiserFantasyAthletes": 1796508647827,
     "kaiserFantasyTeams": 1796508507859,
     "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508548712
   },
-  "savedAt": 1796508549706
+  "savedAt": 1796508648496
 }
