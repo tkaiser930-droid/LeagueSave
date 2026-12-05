@@ -29980,8 +29980,8 @@
         "name": "Salt Lake City",
         "series": "SMX",
         "round": 17,
-        "date": "2025-05-15",
-        "endDate": "2025-05-15",
+        "date": "2025-05-10",
+        "endDate": "2025-05-10",
         "location": "Rice-Eccles Stadium",
         "country": "US",
         "region": "US-UT",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796509116469,
+    "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796509116511
+  "savedAt": 1796509125697
 }
