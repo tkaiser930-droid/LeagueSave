@@ -2217,10 +2217,10 @@
       {
         "id": "3001fb21-d14d-40e2-bb21-f94d0199cdff",
         "name": "Derek Kelley",
-        "number": "77",
+        "number": "58",
         "class": "250",
-        "raceTeam": "Mx6 Racing",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "Team Solitaire",
+        "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -3059,13 +3059,13 @@
       {
         "id": "309eeefe-dd10-4b58-b105-02e2ab555d6c",
         "name": "Marshal Weltin",
-        "number": "65",
+        "number": "35",
         "primarySeries": "250",
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "MX6 Racing",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
         "hometown": "Ubly, MI",
         "nationality": "US",
         "nationalityRegion": "US-MI",
@@ -4170,6 +4170,24 @@
         "hometown": "MD",
         "nationality": "US",
         "nationalityRegion": "US-MD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "b883c335-6fb9-4438-be6a-9e8b8e4958dd",
+        "name": "Billy Laninovich",
+        "number": "132",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Honda",
+        "hometown": "CA",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -27341,10 +27359,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507679535,
+    "kaiserFantasyAthletes": 1796507854548,
     "kaiserFantasyTeams": 1796507679536,
     "kaiserFantasySchedule": 1796507777289,
     "kaiserFantasyScores": 1796507709575
   },
-  "savedAt": 1796507777337
+  "savedAt": 1796507855186
 }
