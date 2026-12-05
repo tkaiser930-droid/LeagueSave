@@ -858,6 +858,23 @@
         "seriesArchived": false
       },
       {
+        "id": "73260517-1c3a-44df-9a9e-2db6369aa02e",
+        "name": "Jo Shimoda",
+        "number": "30",
+        "class": "250",
+        "raceTeam": "Honda HRC Progressive",
+        "manufacturer": "Honda",
+        "nationality": "JP",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "JP-24",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "95be5695-0a76-4ae4-8893-c64893c68fde",
         "name": "Jordon Smith",
         "number": "31",
@@ -887,6 +904,40 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-NY",
         "primarySeries": "450",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "8c8290a4-7b83-4cee-92e8-afb34beaecd4",
+        "name": "Lux Turner",
+        "number": "34",
+        "class": "250",
+        "raceTeam": "Toyota of Redlands BarX Husqvarna",
+        "manufacturer": "Husqvarna",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-NV",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "f4828a36-44d5-4b01-9585-eb5f38f93844",
+        "name": "Caden Dudney",
+        "number": "35",
+        "class": "250",
+        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-TX",
+        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -23091,10 +23142,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505987028,
-    "kaiserFantasyTeams": 1796505977780,
+    "kaiserFantasyAthletes": 1796505979950,
+    "kaiserFantasyTeams": 1796505989790,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505987501
+  "savedAt": 1796505990396
 }
