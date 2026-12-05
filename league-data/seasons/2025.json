@@ -1842,24 +1842,20 @@
       {
         "id": "d1fbcb36-bbe1-405e-9e9a-5339ba7911ac",
         "name": "Haiden Deegan",
-        "number": "1W",
+        "number": "38",
         "class": "250",
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
-        "reigningSMXChampion": false,
+        "reigningSMXChampion": true,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-CA",
         "primarySeries": "250",
-        "secondarySeries": [
-          "450"
-        ],
+        "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {
-          "450": "38"
-        }
+        "secondaryNumbers": {}
       },
       {
         "id": "71ec1bba-e20d-427f-921e-a25d788c2ad0",
@@ -24638,10 +24634,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506307560,
+    "kaiserFantasyAthletes": 1796506322260,
     "kaiserFantasyTeams": 1796506307561,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506311605
+  "savedAt": 1796506322791
 }
