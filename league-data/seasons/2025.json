@@ -3693,15 +3693,11 @@
       {
         "id": "f0a12dee-258f-40f9-8912-2dfcdb1de06d",
         "name": "Jack Chambers",
-        "number": "69",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "192"
-        },
+        "number": "192",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Partzilla PRMX Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "FL",
@@ -24812,10 +24808,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507111612,
+    "kaiserFantasyAthletes": 1796507157879,
     "kaiserFantasyTeams": 1796507111613,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796507115235
+  "savedAt": 1796507158393
 }
