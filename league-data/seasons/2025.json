@@ -3654,14 +3654,10 @@
         "id": "7ceec37a-e288-4420-b45d-8fc355353661",
         "name": "Vinny Luhovey",
         "number": "437",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "437"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Privateer / Independent",
         "manufacturer": "Kawasaki",
         "hometown": "PA",
@@ -34102,10 +34098,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510183526,
+    "kaiserFantasyAthletes": 1796510198540,
     "kaiserFantasyTeams": 1796510183527,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509876831
   },
-  "savedAt": 1796510188707
+  "savedAt": 1796510199335
 }
