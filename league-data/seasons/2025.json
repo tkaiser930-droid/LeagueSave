@@ -3751,14 +3751,10 @@
         "id": "1e9ef5f3-41e2-43ef-b92b-f166df2ac3fd",
         "name": "Anton Nordstrom",
         "number": "667",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "667"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Independent / Privateer",
         "manufacturer": "Yamaha",
         "hometown": "Strömnäsbruk, Sweden",
@@ -29846,10 +29842,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508647827,
+    "kaiserFantasyAthletes": 1796508674255,
     "kaiserFantasyTeams": 1796508647828,
     "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508548712
   },
-  "savedAt": 1796508652272
+  "savedAt": 1796508674888
 }
