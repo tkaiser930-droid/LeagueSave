@@ -858,23 +858,6 @@
         "seriesArchived": false
       },
       {
-        "id": "73260517-1c3a-44df-9a9e-2db6369aa02e",
-        "name": "Jo Shimoda",
-        "number": "30",
-        "class": "250",
-        "raceTeam": "Honda HRC Progressive",
-        "manufacturer": "Honda",
-        "nationality": "JP",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "JP-24",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "95be5695-0a76-4ae4-8893-c64893c68fde",
         "name": "Jordon Smith",
         "number": "31",
@@ -909,40 +892,6 @@
         "seriesArchived": false
       },
       {
-        "id": "8c8290a4-7b83-4cee-92e8-afb34beaecd4",
-        "name": "Lux Turner",
-        "number": "34",
-        "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Husqvarna",
-        "manufacturer": "Husqvarna",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-NV",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "f4828a36-44d5-4b01-9585-eb5f38f93844",
-        "name": "Caden Dudney",
-        "number": "35",
-        "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-TX",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "bba8f5a8-9453-4621-9619-e1441d746d6e",
         "name": "Garrett Marchbanks",
         "number": "36",
@@ -960,23 +909,6 @@
         "seriesArchived": false
       },
       {
-        "id": "40976fc8-4029-404d-9986-d02a08a994fe",
-        "name": "Dilan Schwartz",
-        "number": "37",
-        "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Husqvarna",
-        "manufacturer": "Husqvarna",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "d1fbcb36-bbe1-405e-9e9a-5339ba7911ac",
         "name": "Haiden Deegan",
         "number": "38",
@@ -989,23 +921,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-CA",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "71ec1bba-e20d-427f-921e-a25d788c2ad0",
-        "name": "Drew Adams",
-        "number": "39",
-        "class": "250",
-        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
-        "manufacturer": "Kawasaki",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-TN",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -23142,10 +23057,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505979950,
-    "kaiserFantasyTeams": 1796505989790,
+    "kaiserFantasyAthletes": 1796505991976,
+    "kaiserFantasyTeams": 1796505962724,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505990396
+  "savedAt": 1796505992749
 }
