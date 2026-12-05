@@ -3731,15 +3731,11 @@
       {
         "id": "9998d3ff-8e35-476d-8203-c7252c99ff15",
         "name": "Mark Fineis",
-        "number": "88",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "62"
-        },
+        "number": "62",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "indiana",
@@ -29025,10 +29021,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508479927,
+    "kaiserFantasyAthletes": 1796508507857,
     "kaiserFantasyTeams": 1796508479928,
     "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508099553
   },
-  "savedAt": 1796508484624
+  "savedAt": 1796508508552
 }
