@@ -4414,7 +4414,7 @@
         "raceTeam": "Rides Unlimited Rocky Mountain ATV MC Racing",
         "manufacturer": "KTM",
         "hometown": "Caracacus, Venezuela",
-        "nationality": "",
+        "nationality": "VE",
         "nationalityRegion": "",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -41603,10 +41603,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512921438,
+    "kaiserFantasyAthletes": 1796512950810,
     "kaiserFantasyTeams": 1796512921439,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512813757
   },
-  "savedAt": 1796512925798
+  "savedAt": 1796512951721
 }
