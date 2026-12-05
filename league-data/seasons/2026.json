@@ -767,14 +767,15 @@
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "NZ",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "NZ-AUK",
         "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "b5bf8f81-1931-4537-b19f-53f97722c492",
@@ -56344,10 +56345,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796502316590,
+    "kaiserFantasyAthletes": 1796502324646,
     "kaiserFantasyTeams": 1796502316591,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796502249551
   },
-  "savedAt": 1796502322256
+  "savedAt": 1796502326560
 }
