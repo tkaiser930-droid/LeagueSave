@@ -3815,6 +3815,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "68f9f16e-a48b-4566-9236-bae9797e79b0",
+        "name": "Slade Varola",
+        "number": "805",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Next Level Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "california",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -55220,10 +55238,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796500345062,
+    "kaiserFantasyAthletes": 1796500772566,
     "kaiserFantasyTeams": 1796500345063,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796500520633
   },
-  "savedAt": 1796500683470
+  "savedAt": 1796500774010
 }
