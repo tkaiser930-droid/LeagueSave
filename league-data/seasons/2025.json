@@ -824,6 +824,40 @@
         "seriesArchived": false
       },
       {
+        "id": "1a8e91c7-604d-41d9-8a0e-bfec9bbe6653",
+        "name": "Carson Mumford",
+        "number": "25",
+        "class": "250",
+        "raceTeam": "AEO Powersports Husqvarna",
+        "manufacturer": "Husqvarna",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-CA",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "f2151b8f-3550-44f5-8a67-208df62bbb59",
+        "name": "Daxton Bennick",
+        "number": "26",
+        "class": "250",
+        "raceTeam": "Red Bull KTM Factory Racing",
+        "manufacturer": "KTM",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-NC",
+        "primarySeries": "250",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
         "id": "35bf6699-b90c-487f-840f-49d665ad0639",
         "name": "Malcolm Stewart",
         "number": "27",
@@ -853,6 +887,23 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-CA",
         "primarySeries": "450",
+        "secondarySeries": [],
+        "reigningTripleCrownChampion": false,
+        "seriesArchived": false
+      },
+      {
+        "id": "5a30a6be-2589-497a-beab-5d7746a7e758",
+        "name": "Michael Mosiman",
+        "number": "29",
+        "class": "250",
+        "raceTeam": "Quadlock Honda",
+        "manufacturer": "Honda",
+        "nationality": "US",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningWorldChampion": false,
+        "nationalityRegion": "US-CA",
+        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -23142,10 +23193,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505979950,
-    "kaiserFantasyTeams": 1796505962724,
+    "kaiserFantasyAthletes": 1796505973230,
+    "kaiserFantasyTeams": 1796505982248,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505980542
+  "savedAt": 1796505983229
 }
