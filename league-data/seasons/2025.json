@@ -977,23 +977,6 @@
         "seriesArchived": false
       },
       {
-        "id": "a6c38b64-d88c-497b-85b7-f6a0be87c8e5",
-        "name": "Max Anstie",
-        "number": "48",
-        "class": "250",
-        "raceTeam": "ClubMX Yamaha",
-        "manufacturer": "Yamaha",
-        "nationality": "GB",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "GB-ENG",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "4adfbb7f-5f37-4dc4-977d-17464a659534",
         "name": "Casey Cochran",
         "number": "49",
@@ -22972,10 +22955,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506005456,
-    "kaiserFantasyTeams": 1796505973231,
+    "kaiserFantasyAthletes": 1796506040712,
+    "kaiserFantasyTeams": 1796506005456,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506026889
+  "savedAt": 1796506041410
 }
