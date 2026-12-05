@@ -25609,8 +25609,8 @@
         "name": "Anaheim 2",
         "series": "SMX",
         "round": 3,
-        "date": "2025-01-23",
-        "endDate": "2025-01-23",
+        "date": "2025-01-25",
+        "endDate": "2025-01-25",
         "location": "Angel Stadium",
         "country": "US",
         "region": "US-CA",
@@ -26494,8 +26494,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796507487820,
     "kaiserFantasyTeams": 1796507487821,
-    "kaiserFantasySchedule": 1796507278904,
+    "kaiserFantasySchedule": 1796507518146,
     "kaiserFantasyScores": 1796507503510
   },
-  "savedAt": 1796507504325
+  "savedAt": 1796507518179
 }
