@@ -1975,10 +1975,10 @@
       {
         "id": "4f350f39-4077-4f38-b580-057931ad66d8",
         "name": "Nick Romano",
-        "number": "141",
+        "number": "39",
         "class": "250",
-        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "Phoenix Racing Honda",
+        "manufacturer": "Honda",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -32395,10 +32395,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796509472496,
+    "kaiserFantasyAthletes": 1796509507863,
     "kaiserFantasyTeams": 1796509472498,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796509382900
   },
-  "savedAt": 1796509476409
+  "savedAt": 1796509508541
 }
