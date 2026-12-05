@@ -2120,9 +2120,9 @@
       {
         "id": "f3f74884-13ad-4298-80a9-302674a4f1b5",
         "name": "Devin Simonson",
-        "number": "89",
+        "number": "88",
         "class": "250",
-        "raceTeam": "ClubMX Yamaha",
+        "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -2727,19 +2727,21 @@
       {
         "id": "adfc1a09-28f2-4a26-8483-39e9a975e215",
         "name": "Matti Jorgensen",
-        "number": "245",
+        "number": "81",
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "SLR Honda",
-        "manufacturer": "Honda",
+        "raceTeam": "Independent / Privateer",
+        "manufacturer": "GasGas",
         "nationality": "DK",
         "nationalityRegion": "DK-84",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "38920736-862e-4033-9263-d0bca2358968",
@@ -3042,12 +3044,12 @@
       {
         "id": "8e8f1d9a-95f1-4580-b7d8-03947f47d2df",
         "name": "Bryce Shelly",
-        "number": "80",
+        "number": "97",
         "primarySeries": "250",
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Gizmo Mods Yamaha",
+        "raceTeam": "Rock River / Gizmo Mods Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "Telford, PA",
         "nationality": "US",
@@ -36589,10 +36591,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510624080,
+    "kaiserFantasyAthletes": 1796510671695,
     "kaiserFantasyTeams": 1796510624084,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510570145
   },
-  "savedAt": 1796510628834
+  "savedAt": 1796510672556
 }
