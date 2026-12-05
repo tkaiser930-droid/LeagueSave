@@ -977,23 +977,6 @@
         "seriesArchived": false
       },
       {
-        "id": "1950dbe4-fbe5-4ae7-bdf5-5dee4083baa5",
-        "name": "Levi Kitchen",
-        "number": "47",
-        "class": "250",
-        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
-        "manufacturer": "Kawasaki",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": true,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-WA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "a6c38b64-d88c-497b-85b7-f6a0be87c8e5",
         "name": "Max Anstie",
         "number": "48",
@@ -22989,10 +22972,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506002976,
+    "kaiserFantasyAthletes": 1796506005456,
     "kaiserFantasyTeams": 1796506005456,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506017075
+  "savedAt": 1796506020466
 }
