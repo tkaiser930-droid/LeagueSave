@@ -2102,7 +2102,7 @@
         "name": "Coty Schock",
         "number": "37",
         "class": "250",
-        "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
+        "raceTeam": "Muc-Off FXR ClubMX Yamaha Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -2110,10 +2110,14 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-DE",
         "primarySeries": "250",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "450"
+        ],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {},
+        "secondaryNumbers": {
+          "450": "37"
+        },
         "hometown": "Dover, DE"
       },
       {
@@ -44932,10 +44936,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513287373,
+    "kaiserFantasyAthletes": 1796513320664,
     "kaiserFantasyTeams": 1796513287374,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796513266631
   },
-  "savedAt": 1796513292410
+  "savedAt": 1796513321730
 }
