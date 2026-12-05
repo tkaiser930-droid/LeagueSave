@@ -2997,7 +2997,7 @@
           "450"
         ],
         "secondaryNumbers": {
-          "450": "87"
+          "450": "68"
         },
         "raceTeam": "Valley Motorsports",
         "manufacturer": "Honda",
@@ -4416,6 +4416,24 @@
         "hometown": "Caracacus, Venezuela",
         "nationality": "VE",
         "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "633ee925-28f0-456c-a799-d87d3a44d7d6",
+        "name": "Justin Starling",
+        "number": "122",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "MotoWhips Racing Team",
+        "manufacturer": "GasGas",
+        "hometown": "FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -42432,10 +42450,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796513020862,
+    "kaiserFantasyAthletes": 1796513087012,
     "kaiserFantasyTeams": 1796513020863,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512985403
   },
-  "savedAt": 1796513030048
+  "savedAt": 1796513088054
 }
