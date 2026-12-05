@@ -26493,19 +26493,6 @@
         "eventTypeDetail": "West"
       },
       {
-        "id": "7daa1a1d-6051-42be-b820-5d71be13bb7c",
-        "name": "San Antonio",
-        "series": "SMX",
-        "round": 4,
-        "date": "2025-01-30",
-        "endDate": "2025-01-30",
-        "location": "Alamodome",
-        "country": "US",
-        "region": "US-TX",
-        "eventType": "Supercross",
-        "eventTypeDetail": "West"
-      },
-      {
         "id": "397870ce-3742-4b3b-84a2-0de157d9c73f",
         "name": "Tampa",
         "series": "SMX",
@@ -27369,8 +27356,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796507679535,
     "kaiserFantasyTeams": 1796507679536,
-    "kaiserFantasySchedule": 1796507737747,
+    "kaiserFantasySchedule": 1796507743379,
     "kaiserFantasyScores": 1796507709575
   },
-  "savedAt": 1796507737785
+  "savedAt": 1796507743410
 }
