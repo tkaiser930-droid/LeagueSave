@@ -1630,7 +1630,7 @@
         "raceTeam": "Rockstar Energy Husqvarna Factory Racing",
         "manufacturer": "Husqvarna",
         "nationality": "US",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-FL",
@@ -35746,10 +35746,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510491752,
+    "kaiserFantasyAthletes": 1796510498577,
     "kaiserFantasyTeams": 1796510491754,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510369700
   },
-  "savedAt": 1796510496128
+  "savedAt": 1796510500148
 }
