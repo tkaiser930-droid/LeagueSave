@@ -3655,15 +3655,11 @@
       {
         "id": "feb69a51-ea85-48bc-a54f-7dedfd1db418",
         "name": "Lorenzo Locurcio",
-        "number": "50",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "74"
-        },
+        "number": "74",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Independent / Privateer",
         "manufacturer": "GasGas",
         "hometown": "Valencia, Venezuela",
@@ -29029,10 +29025,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508445821,
+    "kaiserFantasyAthletes": 1796508474120,
     "kaiserFantasyTeams": 1796508445822,
     "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508099553
   },
-  "savedAt": 1796508449518
+  "savedAt": 1796508474749
 }
