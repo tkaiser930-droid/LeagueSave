@@ -4084,6 +4084,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "df5d206d-b38a-4a69-984b-2dbf6695c019",
+        "name": "Brad West",
+        "number": "334",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
+        "hometown": "CA",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "b6f1e497-4d6e-40a4-9829-30f4c2ecabf5",
+        "name": "Dylan Walsh",
+        "number": "101",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Host Grindstone Kawasaki",
+        "manufacturer": "Kawasaki",
+        "hometown": "England",
+        "nationality": "GB",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -25633,10 +25669,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507207966,
+    "kaiserFantasyAthletes": 1796507439931,
     "kaiserFantasyTeams": 1796507207967,
     "kaiserFantasySchedule": 1796507278904,
     "kaiserFantasyScores": 1796507194117
   },
-  "savedAt": 1796507278935
+  "savedAt": 1796507440588
 }
