@@ -3453,7 +3453,7 @@
       {
         "id": "4c1a7a1c-0f41-4e39-8611-5d8ea3ec6822",
         "name": "Freddie Noren",
-        "number": "63",
+        "number": "33",
         "primarySeries": "450",
         "class": "450",
         "secondarySeries": [],
@@ -39111,10 +39111,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512385142,
+    "kaiserFantasyAthletes": 1796512401932,
     "kaiserFantasyTeams": 1796512368613,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510962789
   },
-  "savedAt": 1796512385748
+  "savedAt": 1796512402853
 }
