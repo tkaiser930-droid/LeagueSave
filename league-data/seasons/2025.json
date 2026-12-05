@@ -24737,8 +24737,8 @@
         "name": "San Diego",
         "series": "SMX",
         "round": 2,
-        "date": "2025-01-16",
-        "endDate": "2025-01-16",
+        "date": "2025-01-18",
+        "endDate": "2025-01-18",
         "location": "Snapdragon Stadium",
         "country": "US",
         "region": "US-CA",
@@ -25635,8 +25635,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796507207966,
     "kaiserFantasyTeams": 1796507207967,
-    "kaiserFantasySchedule": 1796506700927,
+    "kaiserFantasySchedule": 1796507278904,
     "kaiserFantasyScores": 1796507194117
   },
-  "savedAt": 1796507212909
+  "savedAt": 1796507278935
 }
