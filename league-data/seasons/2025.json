@@ -1370,9 +1370,9 @@
       {
         "id": "1e071dca-b5be-450d-9755-b8368b32337c",
         "name": "Cooper Webb",
-        "number": "1",
+        "number": "2",
         "class": "450",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1956,9 +1956,9 @@
       {
         "id": "d6149f2b-ba19-42a5-809e-3d88ab6363e6",
         "name": "Mitchell Harrison",
-        "number": "41",
+        "number": "86",
         "class": "450",
-        "raceTeam": "Partzilla Blaster PRMX Racing",
+        "raceTeam": "Partzilla PRMX Kawasaki",
         "manufacturer": "Kawasaki",
         "nationality": "US",
         "pointsLeader": false,
@@ -2162,7 +2162,7 @@
       {
         "id": "c46a4aa8-1087-4e9c-a07c-56b31e067a96",
         "name": "Benny Bloss",
-        "number": "54",
+        "number": "57",
         "class": "450",
         "raceTeam": "Liqui Moly Beta Factory Racing",
         "manufacturer": "Beta",
@@ -2174,7 +2174,9 @@
         "primarySeries": "450",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6332725c-c579-482f-884f-265181ed32b1",
@@ -2254,10 +2256,10 @@
       {
         "id": "d81c92cd-b097-484e-bca3-814edefdd378",
         "name": "Jorge Prado",
-        "number": "26",
+        "number": "70",
         "class": "450",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
+        "raceTeam": "Monster Energy Kawasaki",
+        "manufacturer": "Kawasaki",
         "nationality": "ES",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -2267,7 +2269,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {}
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "b70e8bb7-2e01-4525-b55d-c6b6165f50a9",
@@ -2461,7 +2464,7 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {
-          "450": "52"
+          "450": "49"
         },
         "hometown": "Alvord, TX"
       },
@@ -39068,10 +39071,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796510952432,
+    "kaiserFantasyAthletes": 1796512343206,
     "kaiserFantasyTeams": 1796510952434,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796510962789
   },
-  "savedAt": 1796510963899
+  "savedAt": 1796512344191
 }
