@@ -29888,14 +29888,14 @@
         "id": "75c829a5-5626-4ca9-b1f4-afa87621f70e",
         "name": "Indianapolis",
         "series": "SMX",
-        "round": 10,
+        "round": 9,
         "date": "2025-03-13",
         "endDate": "2025-03-13",
         "location": "Lucas Oil Stadium",
         "country": "US",
         "region": "US-IN",
         "eventType": "Supercross",
-        "eventTypeDetail": "East"
+        "eventTypeDetail": "East/West"
       },
       {
         "id": "87e8d810-d03f-4066-8212-261563fb3e80",
@@ -30670,8 +30670,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508787960,
+    "kaiserFantasySchedule": 1796508836206,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508788016
+  "savedAt": 1796508836266
 }
