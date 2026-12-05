@@ -807,23 +807,6 @@
         "seriesArchived": false
       },
       {
-        "id": "c1e62a71-6fde-4053-8b16-d5de9392e63a",
-        "name": "Seth Hammaker",
-        "number": "23",
-        "class": "250",
-        "raceTeam": "Monster Energy Pro Circuit Kawasaki",
-        "manufacturer": "Kawasaki",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-PA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "93995df5-2d31-4a3a-a749-f0e633d29004",
         "name": "RJ Hampshire",
         "number": "24",
@@ -836,40 +819,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-FL",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "1a8e91c7-604d-41d9-8a0e-bfec9bbe6653",
-        "name": "Carson Mumford",
-        "number": "25",
-        "class": "250",
-        "raceTeam": "AEO Powersports Husqvarna",
-        "manufacturer": "Husqvarna",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "f2151b8f-3550-44f5-8a67-208df62bbb59",
-        "name": "Daxton Bennick",
-        "number": "26",
-        "class": "250",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-NC",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -904,23 +853,6 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "US-CA",
         "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "5a30a6be-2589-497a-beab-5d7746a7e758",
-        "name": "Michael Mosiman",
-        "number": "29",
-        "class": "250",
-        "raceTeam": "Quadlock Honda",
-        "manufacturer": "Honda",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-CA",
-        "primarySeries": "250",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false
@@ -23210,10 +23142,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796505970885,
-    "kaiserFantasyTeams": 1796505977780,
+    "kaiserFantasyAthletes": 1796505979950,
+    "kaiserFantasyTeams": 1796505959680,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796505978198
+  "savedAt": 1796505980396
 }
