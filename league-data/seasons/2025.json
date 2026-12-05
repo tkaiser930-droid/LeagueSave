@@ -686,74 +686,6 @@
         "seriesArchived": false
       },
       {
-        "id": "b233e77d-2c3b-455d-85b5-6d0b9bb48414",
-        "name": "Lucas Coenen",
-        "number": "79",
-        "class": "450",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
-        "nationality": "BE",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "BE-VAN",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "256954de-3cf3-407d-bd80-95549fb3f488",
-        "name": "Kevin Moranz",
-        "number": "91",
-        "class": "450",
-        "raceTeam": "Champion Tool Storage KMR KTM Racing",
-        "manufacturer": "KTM",
-        "nationality": "US",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "US-KS",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "263d6d6c-e829-4d79-b2ee-61431e559154",
-        "name": "Ken Roczen",
-        "number": "94",
-        "class": "450",
-        "raceTeam": "PMG Suzuki",
-        "manufacturer": "Suzuki",
-        "nationality": "DE",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "DE-TH",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
-        "id": "99003415-1598-40c2-8b1b-194ab9f1e2c9",
-        "name": "Hunter Lawrence",
-        "number": "96",
-        "class": "450",
-        "raceTeam": "Honda HRC Progressive",
-        "manufacturer": "Honda",
-        "nationality": "AU",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
-        "nationalityRegion": "AU-QLD",
-        "primarySeries": "450",
-        "secondarySeries": [],
-        "reigningTripleCrownChampion": false,
-        "seriesArchived": false
-      },
-      {
         "id": "c441adca-7f30-401a-b219-1e23cf5b7e22",
         "name": "Romain Febvre",
         "number": "3",
@@ -22169,10 +22101,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796506156028,
-    "kaiserFantasyTeams": 1796506164217,
+    "kaiserFantasyAthletes": 1796506164217,
+    "kaiserFantasyTeams": 1796506159717,
     "kaiserFantasySchedule": 1795488945695,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506186871
+  "savedAt": 1796506189991
 }
