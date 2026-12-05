@@ -29951,12 +29951,12 @@
       },
       {
         "id": "6edffe6c-6b97-4bcb-8191-ad8677d0d4f7",
-        "name": "Pittsburgh",
+        "name": "Philadelphia",
         "series": "SMX",
         "round": 15,
-        "date": "2025-04-24",
-        "endDate": "2025-04-24",
-        "location": "Acrisure Stadium",
+        "date": "2025-04-12",
+        "endDate": "2025-04-12",
+        "location": "Lincoln Financial Field",
         "country": "US",
         "region": "US-PA",
         "eventType": "Supercross",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508963505,
+    "kaiserFantasySchedule": 1796509001848,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508963546
+  "savedAt": 1796509001882
 }
