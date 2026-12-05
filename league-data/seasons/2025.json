@@ -23721,19 +23721,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "d42a9263-ca67-4dec-8071-10aa31c94e77",
-        "name": "Anaheim 1",
-        "series": "SMX",
-        "round": 1,
-        "date": "2025-01-09",
-        "endDate": "2025-01-09",
-        "location": "Angel Stadium",
-        "country": "US",
-        "region": "US-CA",
-        "eventType": "Supercross",
-        "eventTypeDetail": "West"
-      },
-      {
         "id": "fe6515de-8028-447e-a65b-0958b7714da9",
         "name": "San Diego",
         "series": "SMX",
@@ -24636,8 +24623,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796506322260,
     "kaiserFantasyTeams": 1796506322261,
-    "kaiserFantasySchedule": 1795488945695,
+    "kaiserFantasySchedule": 1796506674817,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796506325920
+  "savedAt": 1796506674864
 }
