@@ -3116,12 +3116,12 @@
       {
         "id": "94570129-29db-40da-b347-886ac44461ce",
         "name": "Izaih Clark",
-        "number": "91",
+        "number": "682",
         "primarySeries": "250",
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Storm Lake Honda Buddy Brooks Racing",
+        "raceTeam": "Independent / Privateer",
         "manufacturer": "Honda",
         "hometown": "Dodge, IA",
         "nationality": "US",
@@ -3658,9 +3658,13 @@
         "number": "50",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "74"
+        },
+        "raceTeam": "Independent / Privateer",
         "manufacturer": "GasGas",
         "hometown": "Valencia, Venezuela",
         "nationality": "VE",
@@ -3734,10 +3738,14 @@
         "number": "88",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
-        "manufacturer": "Honda",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "62"
+        },
+        "raceTeam": "Muc-Off / FXR / ClubMX Yamaha",
+        "manufacturer": "Yamaha",
         "hometown": "indiana",
         "nationality": "US",
         "nationalityRegion": "US-IN",
@@ -29021,10 +29029,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796508374490,
+    "kaiserFantasyAthletes": 1796508445821,
     "kaiserFantasyTeams": 1796508374491,
     "kaiserFantasySchedule": 1796508273022,
     "kaiserFantasyScores": 1796508099553
   },
-  "savedAt": 1796508379266
+  "savedAt": 1796508446498
 }
