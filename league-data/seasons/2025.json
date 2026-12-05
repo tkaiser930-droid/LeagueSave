@@ -3586,12 +3586,12 @@
       {
         "id": "5376d732-e495-47b0-b39d-b300817a7cff",
         "name": "Cade Clason",
-        "number": "784",
+        "number": "78",
         "primarySeries": "450",
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "",
+        "raceTeam": "Partzilla PRMX Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "Oklahoma",
         "nationality": "US",
@@ -4384,6 +4384,24 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "31b6ff03-994b-49bd-8501-9e7562cf5475",
+        "name": "Jerry Robin",
+        "number": "77",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Estenson Racing/TruLine Corp",
+        "manufacturer": "Yamaha",
+        "hometown": "MN",
+        "nationality": "US",
+        "nationalityRegion": "US-MN",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -40742,10 +40760,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512726476,
+    "kaiserFantasyAthletes": 1796512784761,
     "kaiserFantasyTeams": 1796512726477,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512697882
   },
-  "savedAt": 1796512732698
+  "savedAt": 1796512785724
 }
