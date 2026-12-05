@@ -29915,8 +29915,8 @@
         "name": "Foxborough",
         "series": "SMX",
         "round": 12,
-        "date": "2025-04-03",
-        "endDate": "2025-04-03",
+        "date": "2025-04-05",
+        "endDate": "2025-04-05",
         "location": "Gilette Stadium",
         "country": "US",
         "region": "US-MA",
@@ -30683,8 +30683,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796508755069,
     "kaiserFantasyTeams": 1796508755070,
-    "kaiserFantasySchedule": 1796508946606,
+    "kaiserFantasySchedule": 1796508963505,
     "kaiserFantasyScores": 1796508704175
   },
-  "savedAt": 1796508946664
+  "savedAt": 1796508963546
 }
