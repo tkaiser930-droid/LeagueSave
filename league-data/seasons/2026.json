@@ -3913,6 +3913,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "83674fd7-2b2e-468c-a908-9441ed727663",
+        "name": "Scott Meshey",
+        "number": "411",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "McGinley Clinic Privateer Support Program",
+        "manufacturer": "Husqvarna",
+        "hometown": "FL",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -59023,10 +59041,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796504862456,
+    "kaiserFantasyAthletes": 1796504991551,
     "kaiserFantasyTeams": 1796504862457,
     "kaiserFantasySchedule": 1796331160591,
     "kaiserFantasyScores": 1796504915413
   },
-  "savedAt": 1796504917568
+  "savedAt": 1796504993102
 }
