@@ -1626,7 +1626,7 @@
         "id": "93995df5-2d31-4a3a-a749-f0e633d29004",
         "name": "RJ Hampshire",
         "number": "24",
-        "class": "450",
+        "class": "250",
         "raceTeam": "Rockstar Energy Husqvarna Factory Racing",
         "manufacturer": "Husqvarna",
         "nationality": "US",
@@ -1634,15 +1634,11 @@
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-FL",
-        "primarySeries": "450",
-        "secondarySeries": [
-          "250"
-        ],
+        "primarySeries": "250",
+        "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {
-          "250": "24"
-        },
+        "secondaryNumbers": {},
         "hometown": ""
       },
       {
@@ -24824,10 +24820,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796507063611,
+    "kaiserFantasyAthletes": 1796507080923,
     "kaiserFantasyTeams": 1796507063612,
     "kaiserFantasySchedule": 1796506700927,
     "kaiserFantasyScores": 1796329911869
   },
-  "savedAt": 1796507067199
+  "savedAt": 1796507081447
 }
