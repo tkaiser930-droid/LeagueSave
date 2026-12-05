@@ -2587,7 +2587,7 @@
         "raceTeam": "Progressive Insurance ECSTAR Suzuki",
         "manufacturer": "Suzuki",
         "nationality": "DE",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "DE-TH",
@@ -41585,10 +41585,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796512832998,
+    "kaiserFantasyAthletes": 1796512840999,
     "kaiserFantasyTeams": 1796512841000,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796512813757
   },
-  "savedAt": 1796512842552
+  "savedAt": 1796512842573
 }
