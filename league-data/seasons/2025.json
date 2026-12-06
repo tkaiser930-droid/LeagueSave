@@ -1625,12 +1625,12 @@
         "nationalityRegion": "AU-QLD",
         "primarySeries": "450",
         "secondarySeries": [
-          "MXON Open"
+          "MXON MXGP"
         ],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {
-          "MXON Open": "3"
+          "MXON MXGP": "1"
         },
         "hometown": "",
         "reigningMXONChampion": true
@@ -53771,10 +53771,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796521315352,
+    "kaiserFantasyAthletes": 1796521402310,
     "kaiserFantasyTeams": 1796521315353,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796520288377
   },
-  "savedAt": 1796521320887
+  "savedAt": 1796521403721
 }
