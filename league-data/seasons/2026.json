@@ -62750,8 +62750,8 @@
         "name": "Thunder Valley National",
         "series": "SMX",
         "round": 20,
-        "date": "2026-06-12",
-        "endDate": "2026-06-12",
+        "date": "2026-06-13",
+        "endDate": "2026-06-13",
         "location": "Lakewood",
         "country": "US",
         "region": "US-CO",
@@ -63453,8 +63453,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796526719222,
     "kaiserFantasyTeams": 1796526719223,
-    "kaiserFantasySchedule": 1796526791176,
+    "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796515971535
   },
-  "savedAt": 1796526791236
+  "savedAt": 1796526800456
 }
