@@ -73450,8 +73450,8 @@
         "name": "Budds Creek National",
         "series": "SMX",
         "round": 27,
-        "date": "2026-08-21",
-        "endDate": "2026-08-21",
+        "date": "2026-08-22",
+        "endDate": "2026-08-22",
         "location": "Mechanicsville",
         "country": "US",
         "region": "US-MD",
@@ -74062,8 +74062,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796528883417,
+    "kaiserFantasySchedule": 1796528896322,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528883467
+  "savedAt": 1796528896356
 }
