@@ -3407,8 +3407,12 @@
         "number": "174",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "174"
+        },
         "raceTeam": "Horsepower Solutions Triumph of Harrisburg",
         "manufacturer": "Triumph",
         "hometown": "Danbury, CT",
@@ -4610,6 +4614,42 @@
         "hometown": "mi",
         "nationality": "US",
         "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "150f509b-0d13-4991-8b39-10d8777f117e",
+        "name": "Joey Crown",
+        "number": "535",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "ClubMX Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "mi",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "dd1aa91c-f1a7-4da1-acab-7963ea5144cc",
+        "name": "Ronnie Orres",
+        "number": "873",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Lasting Impressions CG llc.",
+        "manufacturer": "Honda",
+        "hometown": "ia",
+        "nationality": "US",
+        "nationalityRegion": "US-IA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -71871,10 +71911,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796528312334,
+    "kaiserFantasyAthletes": 1796528540052,
     "kaiserFantasyTeams": 1796528312335,
     "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796528370958
   },
-  "savedAt": 1796528371910
+  "savedAt": 1796528541749
 }
