@@ -3823,8 +3823,12 @@
         "number": "76",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "MXON MX2"
+        ],
+        "secondaryNumbers": {
+          "MXON MX2": "2"
+        },
         "raceTeam": "",
         "manufacturer": "Honda",
         "hometown": "Korumburra, Australia",
@@ -3835,7 +3839,7 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": true
       },
       {
         "id": "4927055e-a7fe-440f-9dcd-68cb7cd69a4b",
@@ -53773,10 +53777,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796521486280,
+    "kaiserFantasyAthletes": 1796521580827,
     "kaiserFantasyTeams": 1796521486282,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796520288377
   },
-  "savedAt": 1796521492924
+  "savedAt": 1796521582130
 }
