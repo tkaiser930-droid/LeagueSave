@@ -1163,7 +1163,7 @@
         "raceTeam": "Honda HRC Progressive",
         "manufacturer": "Honda",
         "nationality": "JP",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": true,
         "reigningWorldChampion": false,
         "nationalityRegion": "JP-24",
@@ -123031,10 +123031,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796601224513,
+    "kaiserFantasyAthletes": 1796601235752,
     "kaiserFantasyTeams": 1796601224514,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796601145153
   },
-  "savedAt": 1796601234453
+  "savedAt": 1796601240872
 }
