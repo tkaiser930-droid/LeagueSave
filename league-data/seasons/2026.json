@@ -866,8 +866,8 @@
         "name": "Shane McElrath",
         "number": "12",
         "class": "450",
-        "raceTeam": "Liqui Moly Beta Factory Racing",
-        "manufacturer": "Beta",
+        "raceTeam": "Quadlock Honda",
+        "manufacturer": "Honda",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -877,7 +877,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "0be2e7aa-f677-4515-ae6a-b2b409546055",
@@ -95397,10 +95398,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532198394,
+    "kaiserFantasyAthletes": 1796532220067,
     "kaiserFantasyTeams": 1796532198395,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796531861520
   },
-  "savedAt": 1796532206480
+  "savedAt": 1796532222269
 }
