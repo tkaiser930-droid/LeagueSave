@@ -73398,8 +73398,8 @@
         "name": "Redbud National",
         "series": "SMX",
         "round": 22,
-        "date": "2026-07-03",
-        "endDate": "2026-07-03",
+        "date": "2026-07-04",
+        "endDate": "2026-07-04",
         "location": "Buchanan",
         "country": "US",
         "region": "US-MI",
@@ -74075,8 +74075,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796528788201,
+    "kaiserFantasySchedule": 1796528818659,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528788237
+  "savedAt": 1796528818763
 }
