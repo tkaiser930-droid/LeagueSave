@@ -697,7 +697,7 @@
         "number": "10",
         "class": "F1",
         "raceTeam": "Alpine",
-        "manufacturer": "Mercedes",
+        "manufacturer": "Renault",
         "nationality": "FR",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -707,7 +707,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "c81fd8b8-486e-4397-8313-3908a1206daf",
@@ -53906,10 +53907,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796523240852,
+    "kaiserFantasyAthletes": 1796523251325,
     "kaiserFantasyTeams": 1796523240853,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796523200642
   },
-  "savedAt": 1796523246445
+  "savedAt": 1796523252669
 }
