@@ -73463,8 +73463,8 @@
         "name": "Ironman National",
         "series": "SMX",
         "round": 28,
-        "date": "2026-08-28",
-        "endDate": "2026-08-28",
+        "date": "2026-08-29",
+        "endDate": "2026-08-29",
         "location": "Crawfordsville",
         "country": "US",
         "region": "US-IN",
@@ -74062,8 +74062,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796528896322,
+    "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528896356
+  "savedAt": 1796528909717
 }
