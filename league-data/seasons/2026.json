@@ -1771,7 +1771,8 @@
         "secondaryNumbers": {
           "250": "109"
         },
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "9cd49534-2a7b-46c4-addf-bb4e379f0ecc",
@@ -1941,9 +1942,9 @@
       {
         "id": "07b3e2c8-8612-4d02-b46e-f5912ef6ee4c",
         "name": "Carson Wood",
-        "number": "87",
+        "number": "226",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1954,7 +1955,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "aa42c08e-7535-4ae5-8f71-d1020d6b199e",
@@ -5373,6 +5376,78 @@
         "reigningWorldChampion": false,
         "seriesArchived": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "49d2c382-2ddc-4ab2-ae76-85cf62d9a78d",
+        "name": "Jesse Jacobsen",
+        "number": "999",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Triple J Racing",
+        "manufacturer": "KTM",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "740b1a37-1d57-4b02-a010-ad3911eaaf33",
+        "name": "Nico Israel",
+        "number": "990",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Triumph",
+        "hometown": "santiago,chile",
+        "nationality": "CL",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "2f4ab377-da67-4c57-b049-1509d674ca64",
+        "name": "Hayes Edwards",
+        "number": "146",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Riding for myself",
+        "manufacturer": "Yamaha",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "ab2d6654-dc4c-4379-a539-934f3c5af47e",
+        "name": "Bronson McClure",
+        "number": "352",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Gizmo Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "co",
+        "nationality": "US",
+        "nationalityRegion": "US-CO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -112403,10 +112478,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796597514513,
+    "kaiserFantasyAthletes": 1796598961795,
     "kaiserFantasyTeams": 1796597328014,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796598683416
   },
-  "savedAt": 1796598684781
+  "savedAt": 1796598964922
 }
