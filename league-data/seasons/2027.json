@@ -736,7 +736,10 @@
           "MXON Open"
         ],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {
+          "MXON Open": "6"
+        }
       },
       {
         "id": "c5418e6a-fd55-4408-b718-c086ce0cbc1e",
@@ -3999,12 +4002,12 @@
     "kaiserFantasyTeams": 1796420267552,
     "kaiserFantasyTrades": 1796420267552,
     "kaiserFantasyDraftSettings": 1794698568269,
-    "kaiserFantasyAthletes": 1796417585095,
+    "kaiserFantasyAthletes": 1796519604316,
     "kaiserFantasyDraftState": 1794108000977,
     "kaiserFantasySchedule": 1796319229420,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796420275342
+  "savedAt": 1796519604505
 }
