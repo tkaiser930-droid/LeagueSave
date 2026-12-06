@@ -4975,6 +4975,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "7f0a61b1-4620-4eb3-abe0-b6e47d51f14d",
+        "name": "Gage Stine",
+        "number": "268",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Limited Decal",
+        "manufacturer": "Yamaha",
+        "hometown": "md",
+        "nationality": "US",
+        "nationalityRegion": "US-MD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -87962,10 +87980,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529865463,
+    "kaiserFantasyAthletes": 1796529911678,
     "kaiserFantasyTeams": 1796529865464,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529800150
   },
-  "savedAt": 1796529879509
+  "savedAt": 1796529913839
 }
