@@ -902,8 +902,8 @@
         "name": "Joey Savatgy",
         "number": "17",
         "class": "450",
-        "raceTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
-        "manufacturer": "Ducati",
+        "raceTeam": "Quadlock Honda",
+        "manufacturer": "Honda",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -913,7 +913,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "266dc0ce-8fc7-4c3a-abe0-cb7b97003c25",
@@ -95394,10 +95395,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532038048,
+    "kaiserFantasyAthletes": 1796532059268,
     "kaiserFantasyTeams": 1796532038049,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796531861520
   },
-  "savedAt": 1796532046457
+  "savedAt": 1796532061393
 }
