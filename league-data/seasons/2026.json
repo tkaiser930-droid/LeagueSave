@@ -3660,7 +3660,7 @@
         "hometown": "Cortez, CO",
         "nationality": "US",
         "nationalityRegion": "US-CO",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -95532,10 +95532,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532492746,
+    "kaiserFantasyAthletes": 1796533043742,
     "kaiserFantasyTeams": 1796532492748,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796532515047
   },
-  "savedAt": 1796532516110
+  "savedAt": 1796533045969
 }
