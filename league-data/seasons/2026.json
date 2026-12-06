@@ -1412,8 +1412,8 @@
         "name": "Colt Nichols",
         "number": "45",
         "class": "450",
-        "raceTeam": "Rokit Partzilla PRMX Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "PMG Suzuki",
+        "manufacturer": "Suzuki",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1423,7 +1423,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "714325b2-0956-44ff-83bb-4ae7125df28e",
@@ -95531,10 +95532,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532410918,
+    "kaiserFantasyAthletes": 1796532458293,
     "kaiserFantasyTeams": 1796532410920,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796532290196
   },
-  "savedAt": 1796532419200
+  "savedAt": 1796532460699
 }
