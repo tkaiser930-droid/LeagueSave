@@ -1035,8 +1035,8 @@
         "name": "RJ Hampshire",
         "number": "24",
         "class": "450",
-        "raceTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
-        "manufacturer": "Ducati",
+        "raceTeam": "Rockstar Energy Husqvarna Factory Racing",
+        "manufacturer": "Husqvarna",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1046,7 +1046,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "1a8e91c7-604d-41d9-8a0e-bfec9bbe6653",
@@ -95530,10 +95531,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532253932,
+    "kaiserFantasyAthletes": 1796532410918,
     "kaiserFantasyTeams": 1796532253933,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796532290196
   },
-  "savedAt": 1796532290913
+  "savedAt": 1796532413177
 }
