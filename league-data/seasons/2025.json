@@ -481,7 +481,7 @@
         "raceTeam": "McLaren",
         "manufacturer": "Mercedes",
         "nationality": "GB",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "GB-ENG",
@@ -53885,10 +53885,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796521773885,
+    "kaiserFantasyAthletes": 1796523044341,
     "kaiserFantasyTeams": 1796521773886,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796523022072
   },
-  "savedAt": 1796523022998
+  "savedAt": 1796523045731
 }
