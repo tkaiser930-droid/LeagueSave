@@ -1025,7 +1025,7 @@
         "name": "Liam Lawson",
         "number": "30",
         "class": "F1",
-        "raceTeam": "Racing Bulls",
+        "raceTeam": "Red Bull Racing",
         "manufacturer": "Honda Engines",
         "nationality": "NZ",
         "nationalityRegion": "NZ-HKB",
@@ -1036,7 +1036,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "d653d0c9-d7d6-45e2-9f72-f438ac7d5ddf",
@@ -54709,10 +54710,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796523801631,
+    "kaiserFantasyAthletes": 1796523819302,
     "kaiserFantasyTeams": 1796523801632,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796523716020
   },
-  "savedAt": 1796523807710
+  "savedAt": 1796523820552
 }
