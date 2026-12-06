@@ -73411,8 +73411,8 @@
         "name": "Southwick National",
         "series": "SMX",
         "round": 23,
-        "date": "2026-07-10",
-        "endDate": "2026-07-10",
+        "date": "2026-07-11",
+        "endDate": "2026-07-11",
         "location": "Southwick",
         "country": "US",
         "region": "US-MA",
@@ -74075,8 +74075,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796528818659,
+    "kaiserFantasySchedule": 1796528836434,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528818763
+  "savedAt": 1796528836482
 }
