@@ -4466,6 +4466,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "7dba237d-5424-4400-8f85-096e62bd2360",
+        "name": "Cody Walker",
+        "number": "221",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "MotoWhips Racing",
+        "manufacturer": "KTM",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "ea4f9eba-fb4d-4efa-8229-90cf68051372",
+        "name": "Jorge Rubalcava",
+        "number": "195",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -68577,10 +68613,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796527985017,
+    "kaiserFantasyAthletes": 1796528081955,
     "kaiserFantasyTeams": 1796527985018,
     "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796527998781
   },
-  "savedAt": 1796527999190
+  "savedAt": 1796528083522
 }
