@@ -424,7 +424,7 @@
         "name": "Yuki Tsunoda",
         "number": "22",
         "class": "F1",
-        "raceTeam": "Racing Bulls",
+        "raceTeam": "Red Bull Racing",
         "manufacturer": "Honda Engines",
         "nationality": "JP",
         "pointsLeader": false,
@@ -54710,10 +54710,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796523981852,
+    "kaiserFantasyAthletes": 1796523991210,
     "kaiserFantasyTeams": 1796523981853,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796523963213
   },
-  "savedAt": 1796523986978
+  "savedAt": 1796523992477
 }
