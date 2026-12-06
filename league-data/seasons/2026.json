@@ -1027,7 +1027,7 @@
         "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
         "nationality": "US",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-PA",
@@ -119472,10 +119472,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796600547994,
+    "kaiserFantasyAthletes": 1796600653830,
     "kaiserFantasyTeams": 1796600547995,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796600610640
   },
-  "savedAt": 1796600611898
+  "savedAt": 1796600657181
 }
