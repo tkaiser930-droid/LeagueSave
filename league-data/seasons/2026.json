@@ -1491,7 +1491,7 @@
         "name": "Max Anstie",
         "number": "61",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "GB",
         "pointsLeader": false,
@@ -1503,7 +1503,8 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {},
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "4adfbb7f-5f37-4dc4-977d-17464a659534",
@@ -1593,7 +1594,7 @@
         "name": "Avery Long",
         "number": "57",
         "class": "250",
-        "raceTeam": "AEO Powersports KTM",
+        "raceTeam": "AEO Powersports KTM Racing",
         "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
@@ -1604,7 +1605,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "c46a4aa8-1087-4e9c-a07c-56b31e067a96",
@@ -2998,7 +3001,7 @@
         "class": "250",
         "primarySeries": "250",
         "secondarySeries": [],
-        "raceTeam": "",
+        "raceTeam": "Grindstone Friesen Group Kawasaki",
         "manufacturer": "Kawasaki",
         "nationality": "US",
         "nationalityRegion": "US-CA",
@@ -3007,7 +3010,9 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6e8f912c-7cff-45c4-a9bd-100bea6d02cb",
@@ -102404,10 +102409,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796538465572,
+    "kaiserFantasyAthletes": 1796538567339,
     "kaiserFantasyTeams": 1796538465574,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796538522632
   },
-  "savedAt": 1796538524164
+  "savedAt": 1796538569861
 }
