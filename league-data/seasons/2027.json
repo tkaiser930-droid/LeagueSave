@@ -445,7 +445,7 @@
         "raceTeam": "Mercedes AMG Petronas",
         "manufacturer": "Mercedes",
         "nationality": "IT",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": true,
         "nationalityRegion": "IT-EMR",
@@ -453,7 +453,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "10a08446-d44c-4a9b-bfc7-63220bf5f51e",
@@ -4149,12 +4150,12 @@
     "kaiserFantasyTeams": 1796519691136,
     "kaiserFantasyTrades": 1796420267552,
     "kaiserFantasyDraftSettings": 1794698568269,
-    "kaiserFantasyAthletes": 1796521171663,
+    "kaiserFantasyAthletes": 1796539450400,
     "kaiserFantasyDraftState": 1794108000977,
     "kaiserFantasySchedule": 1796319229420,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796521171729
+  "savedAt": 1796539450592
 }
