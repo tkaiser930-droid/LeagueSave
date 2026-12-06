@@ -599,7 +599,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "df21f332-5695-402b-bf8a-df39449ec5d8",
@@ -53343,10 +53344,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796516139900,
+    "kaiserFantasyAthletes": 1796518624866,
     "kaiserFantasyTeams": 1796516139902,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796516162784
   },
-  "savedAt": 1796516163696
+  "savedAt": 1796518626456
 }
