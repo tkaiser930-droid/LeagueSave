@@ -4142,6 +4142,19 @@
         "region": "CA-ON",
         "eventType": "Stage 3",
         "eventTypeDetail": ""
+      },
+      {
+        "id": "433b04b3-de1c-42fe-97e9-cadc0d0e77ca",
+        "name": "test",
+        "series": "SMX",
+        "eventType": "",
+        "eventTypeDetail": "",
+        "round": 1,
+        "date": "2026-12-06",
+        "endDate": "2026-12-06",
+        "location": "1",
+        "country": "BB",
+        "region": ""
       }
     ]
   },
@@ -4152,10 +4165,10 @@
     "kaiserFantasyDraftSettings": 1796576579722,
     "kaiserFantasyAthletes": 1796539450400,
     "kaiserFantasyDraftState": 1794108000977,
-    "kaiserFantasySchedule": 1796319229420,
+    "kaiserFantasySchedule": 1796596945387,
     "kaiserFantasySeasonArchives": 1794789443490,
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796576579706
+  "savedAt": 1796596945447
 }
