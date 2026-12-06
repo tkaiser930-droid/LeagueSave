@@ -4296,6 +4296,42 @@
         "reigningWorldChampion": false,
         "seriesArchived": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "1fa0d816-5289-4aff-a7aa-df4e9570e49d",
+        "name": "Daniel Bortolin",
+        "number": "259",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Wildcat Race Team",
+        "manufacturer": "GasGas",
+        "hometown": "aragua, venezuela",
+        "nationality": "VE",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "a4ead8e7-29f9-4bda-a4b1-149f06fc8a3a",
+        "name": "Tyler Ducray",
+        "number": "671",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "AwakenCo",
+        "manufacturer": "KTM",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -65467,10 +65503,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796527402609,
+    "kaiserFantasyAthletes": 1796527604016,
     "kaiserFantasyTeams": 1796527072904,
     "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796527485145
   },
-  "savedAt": 1796527485750
+  "savedAt": 1796527605642
 }
