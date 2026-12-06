@@ -822,7 +822,8 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {},
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "b5bf8f81-1931-4537-b19f-53f97722c492",
@@ -848,7 +849,7 @@
         "name": "Ryder DiFrancesco",
         "number": "34",
         "class": "250",
-        "raceTeam": "Rockstar Husqvarna Factory Racing",
+        "raceTeam": "Rockstar Energy Husqvarna",
         "manufacturer": "Husqvarna",
         "nationality": "US",
         "pointsLeader": false,
@@ -859,7 +860,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "d2a7ff5c-a05f-4b59-9c9f-c163626be2c2",
@@ -896,7 +899,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "a31e88e7-8a2f-448f-b487-4677d3e0364b",
@@ -952,14 +957,16 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "1b735478-5199-4a17-bb66-7add6f442659",
         "name": "Kayden Minear",
         "number": "99",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "AU",
         "pointsLeader": false,
@@ -970,7 +977,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6688af60-d87f-4bda-afbf-56ce94983e0c",
@@ -1145,7 +1154,7 @@
       {
         "id": "73260517-1c3a-44df-9a9e-2db6369aa02e",
         "name": "Jo Shimoda",
-        "number": "30",
+        "number": "1",
         "class": "250",
         "raceTeam": "Honda HRC Progressive",
         "manufacturer": "Honda",
@@ -1204,7 +1213,7 @@
         "name": "Lux Turner",
         "number": "43",
         "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Yamaha",
+        "raceTeam": "Toyota Redlands BarX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1215,14 +1224,16 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "f4828a36-44d5-4b01-9585-eb5f38f93844",
         "name": "Caden Dudney",
         "number": "82",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1233,7 +1244,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "bba8f5a8-9453-4621-9619-e1441d746d6e",
@@ -1258,7 +1271,7 @@
         "name": "Dilan Schwartz",
         "number": "42",
         "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Yamaha",
+        "raceTeam": "Toyota Redlands BarX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1269,7 +1282,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "d1fbcb36-bbe1-405e-9e9a-5339ba7911ac",
@@ -1330,7 +1345,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "2dd2f223-da78-4b88-a48d-a335bcc3e515",
@@ -1348,14 +1365,16 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "7ef9c799-51b6-46d4-a8a0-9d30298a0d3a",
         "name": "Landen Gordon",
         "number": "180",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1366,7 +1385,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "d6149f2b-ba19-42a5-809e-3d88ab6363e6",
@@ -1462,7 +1483,8 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {},
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "a6c38b64-d88c-497b-85b7-f6a0be87c8e5",
@@ -1627,7 +1649,7 @@
         "name": "Parker Ross",
         "number": "40",
         "class": "250",
-        "raceTeam": "Toyota of Redlands BarX Yamaha",
+        "raceTeam": "Toyota Redlands BarX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1638,7 +1660,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "3001fb21-d14d-40e2-bb21-f94d0199cdff",
@@ -1714,7 +1738,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "9f5f8721-2164-400e-8e55-405a9509b1b5",
@@ -101424,10 +101450,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796537883058,
+    "kaiserFantasyAthletes": 1796538465572,
     "kaiserFantasyTeams": 1796537883059,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796537971805
   },
-  "savedAt": 1796537972871
+  "savedAt": 1796538468009
 }
