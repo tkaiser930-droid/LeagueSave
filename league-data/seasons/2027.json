@@ -2795,7 +2795,7 @@
           "team-2",
           "team-3"
         ],
-        "scheduledStart": "2027-03-11T17:00"
+        "scheduledStart": "2027-03-11T19:00"
       },
       "seriesTrimVersion": 4,
       "Triple Crown Series": {
@@ -4149,7 +4149,7 @@
     "kaiserFantasyScores": 1796420267552,
     "kaiserFantasyTeams": 1796539450401,
     "kaiserFantasyTrades": 1796420267552,
-    "kaiserFantasyDraftSettings": 1794698568269,
+    "kaiserFantasyDraftSettings": 1796576579722,
     "kaiserFantasyAthletes": 1796539450400,
     "kaiserFantasyDraftState": 1794108000977,
     "kaiserFantasySchedule": 1796319229420,
@@ -4157,5 +4157,5 @@
     "kaiserFantasySeasonSettings": 1794870670644,
     "kaiserFantasyHistoricalSeasons": 1794871271407
   },
-  "savedAt": 1796539452851
+  "savedAt": 1796576579706
 }
