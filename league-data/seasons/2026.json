@@ -1428,8 +1428,8 @@
         "name": "Justin Hill",
         "number": "46",
         "class": "450",
-        "raceTeam": "Rocky Mountain ATV/MC Monster Energy Team Tedder Husqvarna Racing",
-        "manufacturer": "Husqvarna",
+        "raceTeam": "Rocky Mountain ATV/MC Monster Energy Team Tedder KTM Racing",
+        "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1439,7 +1439,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "1950dbe4-fbe5-4ae7-bdf5-5dee4083baa5",
@@ -95396,10 +95397,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532154908,
+    "kaiserFantasyAthletes": 1796532198394,
     "kaiserFantasyTeams": 1796532154909,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796531861520
   },
-  "savedAt": 1796532162464
+  "savedAt": 1796532200584
 }
