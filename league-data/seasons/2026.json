@@ -2006,7 +2006,7 @@
         "raceTeam": "PMG Suzuki",
         "manufacturer": "Suzuki",
         "nationality": "DE",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "DE-TH",
@@ -97380,10 +97380,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796534739141,
+    "kaiserFantasyAthletes": 1796534749727,
     "kaiserFantasyTeams": 1796534749727,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796534715620
   },
-  "savedAt": 1796534751951
+  "savedAt": 1796534752009
 }
