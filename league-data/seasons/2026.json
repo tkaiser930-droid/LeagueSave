@@ -99489,6 +99489,19 @@
         "location": "Dignity Health Sports Park",
         "country": "US",
         "region": "US-CA"
+      },
+      {
+        "id": "bb5b5582-093f-481e-b615-ce7d0e13889f",
+        "name": "Ridgedale",
+        "series": "SMX",
+        "eventType": "SMX",
+        "eventTypeDetail": "",
+        "round": 31,
+        "date": "2026-09-26",
+        "endDate": "2026-09-26",
+        "location": "Thunder Ridge Nature Arena",
+        "country": "US",
+        "region": "US-MO"
       }
     ]
   },
@@ -99496,8 +99509,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796537601940,
     "kaiserFantasyTeams": 1796537601941,
-    "kaiserFantasySchedule": 1796537785090,
+    "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796537659783
   },
-  "savedAt": 1796537785183
+  "savedAt": 1796537844833
 }
