@@ -1624,12 +1624,16 @@
         "reigningWorldChampion": false,
         "nationalityRegion": "AU-QLD",
         "primarySeries": "450",
-        "secondarySeries": [],
+        "secondarySeries": [
+          "MXON Open"
+        ],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "secondaryNumbers": {},
+        "secondaryNumbers": {
+          "MXON Open": "3"
+        },
         "hometown": "",
-        "reigningMXONChampion": false
+        "reigningMXONChampion": true
       },
       {
         "id": "d1a479f8-4b7f-4afd-8ec7-fa8c01c8a7c7",
@@ -53767,10 +53771,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796521293347,
+    "kaiserFantasyAthletes": 1796521315352,
     "kaiserFantasyTeams": 1796520693873,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796520288377
   },
-  "savedAt": 1796521293429
+  "savedAt": 1796521316802
 }
