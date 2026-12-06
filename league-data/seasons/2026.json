@@ -5637,6 +5637,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "a8fcb15f-54aa-4a5b-bf06-8c4b1065655d",
+        "name": "Trevor Maley",
+        "number": "277",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "oh",
+        "nationality": "US",
+        "nationalityRegion": "US-OH",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -121289,10 +121307,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796600875511,
+    "kaiserFantasyAthletes": 1796601124780,
     "kaiserFantasyTeams": 1796600875512,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796600894186
   },
-  "savedAt": 1796600895978
+  "savedAt": 1796601128292
 }
