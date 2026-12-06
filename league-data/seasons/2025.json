@@ -3603,8 +3603,12 @@
         "number": "3",
         "primarySeries": "450",
         "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "MXON MXGP"
+        ],
+        "secondaryNumbers": {
+          "MXON MXGP": "4"
+        },
         "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "hometown": "Cortez, CO",
@@ -53777,10 +53781,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796521580827,
+    "kaiserFantasyAthletes": 1796521748351,
     "kaiserFantasyTeams": 1796521580828,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796520288377
   },
-  "savedAt": 1796521586624
+  "savedAt": 1796521749703
 }
