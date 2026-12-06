@@ -93212,7 +93212,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 25,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "9db34a36-d444-4350-be6f-6193a147b619",
@@ -93258,7 +93258,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 26,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "847b4940-c370-45fe-9926-f65547eb42ca",
@@ -93303,7 +93303,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 23,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "e74f4a05-2519-411b-9992-42ab84651fed",
@@ -93319,13 +93319,13 @@
         "nationality": "AU",
         "nationalityRegion": "AU-QLD",
         "riderSecondarySeries": [],
-        "riderPointsLeaderAtScoring": true,
+        "riderPointsLeaderAtScoring": false,
         "riderSMXChampionAtScoring": false,
         "riderTripleCrownChampionAtScoring": false,
         "riderWorldChampionAtScoring": false,
         "riderMXONChampionAtScoring": false,
-        "riderNumberPlateBackgroundAtScoring": "#E60012",
-        "riderNumberPlateInkAtScoring": "#FFFFFF",
+        "riderNumberPlateBackgroundAtScoring": "#FFFFFF",
+        "riderNumberPlateInkAtScoring": "#000000",
         "riderTeamColorAtScoring": "#E60012",
         "riderTeamAccentAtScoring": "#E60012",
         "riderManufacturerColorAtScoring": "#E60012",
@@ -93346,7 +93346,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 18,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "6ba68a89-7aac-4051-be3a-fcb04564c4cf",
@@ -93389,7 +93389,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 17,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "9e3d1a42-91a1-4d43-9f37-81348c9de8eb",
@@ -93432,7 +93432,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 16,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "7d2c68f9-3861-46f8-a6fd-60d908e3fca6",
@@ -93477,7 +93477,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 15,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "ac3e2ccb-9cc9-467d-a4df-7d2ef323f5c4",
@@ -93522,7 +93522,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 16,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "17896b61-85a1-44a2-b980-e0ec2a5987e0",
@@ -93565,7 +93565,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 13,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "37893c33-c4ad-483e-9954-94346b012ce4",
@@ -93608,7 +93608,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 12,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "f2192dd3-3723-42f6-86bd-304f758d7007",
@@ -93651,7 +93651,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 11,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "ec4132f6-ebd4-44d3-9845-8e73c6c1301c",
@@ -93662,8 +93662,8 @@
         "riderName": "Colt Nichols",
         "riderClass": "450",
         "riderNumber": "45",
-        "manufacturer": "Yamaha",
-        "riderRaceTeam": "Rokit Partzilla PRMX Yamaha",
+        "manufacturer": "Suzuki",
+        "riderRaceTeam": "PMG Suzuki",
         "nationality": "US",
         "nationalityRegion": "US-OK",
         "riderSecondarySeries": [],
@@ -93674,9 +93674,9 @@
         "riderMXONChampionAtScoring": false,
         "riderNumberPlateBackgroundAtScoring": "#FFFFFF",
         "riderNumberPlateInkAtScoring": "#000000",
-        "riderTeamColorAtScoring": "#003399",
-        "riderTeamAccentAtScoring": "#003399",
-        "riderManufacturerColorAtScoring": "#003399",
+        "riderTeamColorAtScoring": "#FFD400",
+        "riderTeamAccentAtScoring": "#FFD400",
+        "riderManufacturerColorAtScoring": "#FFD400",
         "series": "SMX",
         "division": "450",
         "seasonYear": 2026,
@@ -93694,7 +93694,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 10,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "868b261f-9645-4479-b940-791d6c97e9c8",
@@ -93737,7 +93737,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 9,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "ae775ba5-ad99-4a76-9224-28391663fb37",
@@ -93780,7 +93780,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 8,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "db400da4-6290-42d6-a22d-28947866070a",
@@ -93823,7 +93823,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 7,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "7dfa93f9-7dce-495c-af68-a1babc378256",
@@ -93868,7 +93868,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 6,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "f177b6e0-72bc-4fc5-985a-23893691efba",
@@ -93911,7 +93911,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 5,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "24c31c84-a8cd-4560-baa6-c01567e58598",
@@ -93922,8 +93922,8 @@
         "riderName": "RJ Hampshire",
         "riderClass": "450",
         "riderNumber": "24",
-        "manufacturer": "Ducati",
-        "riderRaceTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
+        "manufacturer": "Husqvarna",
+        "riderRaceTeam": "Rockstar Energy Husqvarna Factory Racing",
         "nationality": "US",
         "nationalityRegion": "US-FL",
         "riderSecondarySeries": [],
@@ -93934,9 +93934,9 @@
         "riderMXONChampionAtScoring": false,
         "riderNumberPlateBackgroundAtScoring": "#FFFFFF",
         "riderNumberPlateInkAtScoring": "#000000",
-        "riderTeamColorAtScoring": "#800020",
-        "riderTeamAccentAtScoring": "#800020",
-        "riderManufacturerColorAtScoring": "#800020",
+        "riderTeamColorAtScoring": "#FFFFFF",
+        "riderTeamAccentAtScoring": "#FFFFFF",
+        "riderManufacturerColorAtScoring": "#FFFFFF",
         "series": "SMX",
         "division": "450",
         "seasonYear": 2026,
@@ -93954,7 +93954,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 4,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "a1294d1a-7c2c-4d71-befa-a94721f9116f",
@@ -93997,7 +93997,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 3,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "72703b59-07c5-4bd1-aa75-c5adda40bcea",
@@ -94040,7 +94040,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 2,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "ce3c527a-cf4c-48c8-b719-981ad2ed8e2e",
@@ -94083,7 +94083,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 1,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       },
       {
         "id": "5da2b0ec-2bf4-4b2d-80df-c04d2188583e",
@@ -94126,7 +94126,7 @@
         "eventDate": "2026-01-10",
         "round": 1,
         "points": 0,
-        "recordedAt": "2026-12-06T04:44:50.194Z"
+        "recordedAt": "2026-12-06T04:48:35.046Z"
       }
     ],
     "kaiserFantasyTrades": [],
@@ -95535,7 +95535,7 @@
     "kaiserFantasyAthletes": 1796532492746,
     "kaiserFantasyTeams": 1796532492748,
     "kaiserFantasySchedule": 1796528909626,
-    "kaiserFantasyScores": 1796532290196
+    "kaiserFantasyScores": 1796532515047
   },
-  "savedAt": 1796532500529
+  "savedAt": 1796532516110
 }
