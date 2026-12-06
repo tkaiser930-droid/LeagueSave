@@ -1524,8 +1524,8 @@
         "name": "Justin Barcia",
         "number": "51",
         "class": "450",
-        "raceTeam": "PMG Suzuki",
-        "manufacturer": "Suzuki",
+        "raceTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
+        "manufacturer": "Ducati",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -1535,7 +1535,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "f3f74884-13ad-4298-80a9-302674a4f1b5",
@@ -95395,10 +95396,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796532107645,
+    "kaiserFantasyAthletes": 1796532154908,
     "kaiserFantasyTeams": 1796532107646,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796531861520
   },
-  "savedAt": 1796532114979
+  "savedAt": 1796532157117
 }
