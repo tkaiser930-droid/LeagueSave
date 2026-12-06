@@ -2472,8 +2472,10 @@
         "number": "84",
         "class": "CAN 450",
         "primarySeries": "CAN 450",
-        "secondarySeries": [],
-        "raceTeam": "Priority MX Thor GasGas",
+        "secondarySeries": [
+          "450"
+        ],
+        "raceTeam": "Priority Mx / Thor / GasGas",
         "manufacturer": "GasGas",
         "nationality": "CA",
         "nationalityRegion": "CA-ON",
@@ -2482,7 +2484,11 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {
+          "450": "484"
+        },
+        "hometown": ""
       },
       {
         "id": "47cac622-71b7-4298-9167-01b156eb807d",
@@ -2706,8 +2712,10 @@
         "number": "14",
         "class": "CAN 450",
         "primarySeries": "CAN 450",
-        "secondarySeries": [],
-        "raceTeam": "",
+        "secondarySeries": [
+          "450"
+        ],
+        "raceTeam": "Priority MX",
         "manufacturer": "GasGas",
         "nationality": "CA",
         "nationalityRegion": "CA-ON",
@@ -2716,7 +2724,11 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {
+          "450": "304"
+        },
+        "hometown": ""
       },
       {
         "id": "abb937d5-da03-40c8-9171-3439cfe2f52e",
@@ -3570,8 +3582,12 @@
         "number": "300",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "300"
+        },
         "raceTeam": "BWR",
         "manufacturer": "Husqvarna",
         "hometown": "Town, FL",
@@ -4989,6 +5005,24 @@
         "hometown": "md",
         "nationality": "US",
         "nationalityRegion": "US-MD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "eeee5e79-9216-48de-aac3-1d373225489c",
+        "name": "Chase Haynes",
+        "number": "371",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Haynes Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "az",
+        "nationality": "US",
+        "nationalityRegion": "US-AZ",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -91386,10 +91420,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529994353,
+    "kaiserFantasyAthletes": 1796530076867,
     "kaiserFantasyTeams": 1796529994355,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529955112
   },
-  "savedAt": 1796530021530
+  "savedAt": 1796530079147
 }
