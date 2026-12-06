@@ -4957,6 +4957,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "b500a707-2727-4f0e-973f-dc6d036f167f",
+        "name": "Aidan Dickens",
+        "number": "151",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Limited Decal",
+        "manufacturer": "Yamaha",
+        "hometown": "va",
+        "nationality": "US",
+        "nationalityRegion": "US-VA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -86244,10 +86262,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529709593,
+    "kaiserFantasyAthletes": 1796529786976,
     "kaiserFantasyTeams": 1796529709594,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529726532
   },
-  "savedAt": 1796529727143
+  "savedAt": 1796529788998
 }
