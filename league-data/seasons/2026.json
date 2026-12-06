@@ -73385,8 +73385,8 @@
         "name": "High Point National",
         "series": "SMX",
         "round": 21,
-        "date": "2026-06-19",
-        "endDate": "2026-06-19",
+        "date": "2026-06-20",
+        "endDate": "2026-06-20",
         "location": "Mount Morris",
         "country": "US",
         "region": "US-PA",
@@ -74075,8 +74075,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796526800398,
+    "kaiserFantasySchedule": 1796528788201,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528763958
+  "savedAt": 1796528788237
 }
