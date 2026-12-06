@@ -99476,6 +99476,19 @@
         "location": "Lincoln Financial Field",
         "country": "US",
         "region": "US-PA"
+      },
+      {
+        "id": "70070683-d6fc-4eeb-9279-1f0ebfdbf802",
+        "name": "Carson",
+        "series": "SMX",
+        "eventType": "SMX",
+        "eventTypeDetail": "",
+        "round": 30,
+        "date": "2026-09-19",
+        "endDate": "2026-09-19",
+        "location": "Dignity Health Sports Park",
+        "country": "US",
+        "region": "US-CA"
       }
     ]
   },
@@ -99483,8 +99496,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796537601940,
     "kaiserFantasyTeams": 1796537601941,
-    "kaiserFantasySchedule": 1796528909626,
+    "kaiserFantasySchedule": 1796537785090,
     "kaiserFantasyScores": 1796537659783
   },
-  "savedAt": 1796537660860
+  "savedAt": 1796537785183
 }
