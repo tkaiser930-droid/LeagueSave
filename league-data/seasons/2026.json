@@ -5254,6 +5254,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "5e9162e8-4cf7-42e6-ab4e-67d8936af27d",
+        "name": "Cole Zeller",
+        "number": "539",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "003a1431-6bbc-4622-ae20-8b44ad53410a",
+        "name": "Tre Fierro",
+        "number": "158",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Yamaha",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -106159,10 +106195,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796575184455,
+    "kaiserFantasyAthletes": 1796575302556,
     "kaiserFantasyTeams": 1796575184456,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796575200453
   },
-  "savedAt": 1796575201655
+  "savedAt": 1796575305363
 }
