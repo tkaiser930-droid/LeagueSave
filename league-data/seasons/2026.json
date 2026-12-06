@@ -4777,6 +4777,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "145affcb-3792-425f-bd01-19a99bad8a42",
+        "name": "Justin Cokinos",
+        "number": "444",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Basco Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "ma",
+        "nationality": "US",
+        "nationalityRegion": "US-MA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "38deedf7-928c-40a0-8f37-6f31c614fc45",
+        "name": "Kris Corey",
+        "number": "834",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "ma",
+        "nationality": "US",
+        "nationalityRegion": "US-MA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -75833,10 +75869,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529128062,
+    "kaiserFantasyAthletes": 1796529234576,
     "kaiserFantasyTeams": 1796529128063,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529164192
   },
-  "savedAt": 1796529165164
+  "savedAt": 1796529236510
 }
