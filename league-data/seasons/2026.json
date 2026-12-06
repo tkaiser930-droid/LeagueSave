@@ -4885,6 +4885,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "f6a83a4b-a587-4903-9aa7-b126d74d77d3",
+        "name": "Seth Crotty",
+        "number": "318",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Crotty Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "wa",
+        "nationality": "US",
+        "nationalityRegion": "US-WA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "1d285a5b-5772-4495-a368-f2aec77ef1d4",
+        "name": "Tyler Hansen",
+        "number": "725",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "JMC Motorsports",
+        "manufacturer": "GasGas",
+        "hometown": "wa",
+        "nationality": "US",
+        "nationalityRegion": "US-WA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -82768,10 +82804,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529509104,
+    "kaiserFantasyAthletes": 1796529609820,
     "kaiserFantasyTeams": 1796529509105,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529542045
   },
-  "savedAt": 1796529542842
+  "savedAt": 1796529611752
 }
