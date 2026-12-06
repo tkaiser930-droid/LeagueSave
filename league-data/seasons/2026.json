@@ -4921,6 +4921,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "0ffb5fb1-421f-4555-8b17-a314c19dff07",
+        "name": "Jed Beaton",
+        "number": "209",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Monster Energy CDR Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "tasmania, australia",
+        "nationality": "AU",
+        "nationalityRegion": "AU-TAS",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "539d57e2-e081-447f-a201-4dc393119b97",
+        "name": "Zach Osborne",
+        "number": "168",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Liqui Moly Beta Factory Racing",
+        "manufacturer": "Beta",
+        "hometown": "va",
+        "nationality": "US",
+        "nationalityRegion": "US-VA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -84504,10 +84540,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796529609820,
+    "kaiserFantasyAthletes": 1796529709593,
     "kaiserFantasyTeams": 1796529609821,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796529623590
   },
-  "savedAt": 1796529624944
+  "savedAt": 1796529711726
 }
