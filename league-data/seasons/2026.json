@@ -4266,6 +4266,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "d5bcd929-a36b-4cac-ad08-eecd8b79cc3c",
+        "name": "Dayton Briggs",
+        "number": "734",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Onsite Tire Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -63541,10 +63559,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796526987352,
+    "kaiserFantasyAthletes": 1796527072903,
     "kaiserFantasyTeams": 1796526987352,
     "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796515971535
   },
-  "savedAt": 1796526993831
+  "savedAt": 1796527074395
 }
