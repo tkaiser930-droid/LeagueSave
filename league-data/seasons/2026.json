@@ -829,8 +829,8 @@
         "name": "Aaron Plessinger",
         "number": "7",
         "class": "450",
-        "raceTeam": "Triumph Factory Racing",
-        "manufacturer": "Triumph",
+        "raceTeam": "Red Bull KTM Factory Racing",
+        "manufacturer": "KTM",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -840,7 +840,8 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "f143bd87-f152-421d-a877-6909ddf7e1e6",
@@ -95393,10 +95394,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796531781867,
+    "kaiserFantasyAthletes": 1796532038048,
     "kaiserFantasyTeams": 1796531781868,
     "kaiserFantasySchedule": 1796528909626,
     "kaiserFantasyScores": 1796531861520
   },
-  "savedAt": 1796531862114
+  "savedAt": 1796532040309
 }
