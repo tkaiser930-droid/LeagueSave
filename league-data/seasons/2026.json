@@ -73424,8 +73424,8 @@
         "name": "Spring Creek National",
         "series": "SMX",
         "round": 24,
-        "date": "2026-07-17",
-        "endDate": "2026-07-17",
+        "date": "2026-07-18",
+        "endDate": "2026-07-18",
         "location": "Millville",
         "country": "US",
         "region": "US-MN",
@@ -74075,8 +74075,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796528762963,
     "kaiserFantasyTeams": 1796528605485,
-    "kaiserFantasySchedule": 1796528836434,
+    "kaiserFantasySchedule": 1796528853563,
     "kaiserFantasyScores": 1796528617646
   },
-  "savedAt": 1796528836482
+  "savedAt": 1796528853641
 }
