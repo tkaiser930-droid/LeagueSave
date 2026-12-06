@@ -1439,7 +1439,7 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "raceTeam": "Alpine",
-        "manufacturer": "Mercedes",
+        "manufacturer": "Renault",
         "nationality": "AU",
         "nationalityRegion": "AU-QLD",
         "pointsLeader": false,
@@ -1447,7 +1447,8 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "1e071dca-b5be-450d-9755-b8368b32337c",
@@ -53905,10 +53906,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796523044341,
+    "kaiserFantasyAthletes": 1796523240852,
     "kaiserFantasyTeams": 1796523044342,
     "kaiserFantasySchedule": 1796509125653,
     "kaiserFantasyScores": 1796523200642
   },
-  "savedAt": 1796523201312
+  "savedAt": 1796523242108
 }
