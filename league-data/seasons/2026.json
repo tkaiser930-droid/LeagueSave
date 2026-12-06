@@ -4332,6 +4332,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "90c69fae-fb82-4da9-b9bc-1e59b44a8467",
+        "name": "Austin Black",
+        "number": "377",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Austin Black Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "or",
+        "nationality": "US",
+        "nationalityRegion": "US-OR",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -66449,10 +66467,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796527604016,
+    "kaiserFantasyAthletes": 1796527699989,
     "kaiserFantasyTeams": 1796527604017,
     "kaiserFantasySchedule": 1796526800398,
     "kaiserFantasyScores": 1796527621637
   },
-  "savedAt": 1796527622206
+  "savedAt": 1796527701544
 }
