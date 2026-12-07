@@ -1152,10 +1152,14 @@
         "number": "67",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Fcc Motosports",
-        "manufacturer": "Husqvarna",
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "67"
+        },
+        "raceTeam": "Fxr/Chaparral Honda",
+        "manufacturer": "Honda",
         "hometown": "MN",
         "nationality": "US",
         "nationalityRegion": "US-MN",
@@ -33055,9 +33059,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660892187,
+    "kaiserFantasyAthletes": 1796660935034,
     "kaiserFantasyTeams": 1796660892188,
     "kaiserFantasyScores": 1796660825411
   },
-  "savedAt": 1796660897197
+  "savedAt": 1796660935624
 }
