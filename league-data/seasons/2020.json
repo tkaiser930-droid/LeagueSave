@@ -2007,7 +2007,7 @@
         "hometown": "",
         "nationality": "DE",
         "nationalityRegion": "DE-TH",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -2027,7 +2027,7 @@
         "hometown": "Cortez, CO",
         "nationality": "US",
         "nationalityRegion": "US-CO",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -2043,7 +2043,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "Honda HRC",
-        "manufacturer": "Kawasaki",
+        "manufacturer": "Honda",
         "hometown": "ia",
         "nationality": "US",
         "nationalityRegion": "US-IA",
@@ -2473,6 +2473,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "6a33863b-6300-4bcb-9d05-914a548425da",
+        "name": "James Weeks",
+        "number": "65",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "TPJ Fly Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "fl",
+        "nationality": "US",
+        "nationalityRegion": "US-FL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "6dc6b98a-3a5b-4c27-ad17-cbdd4b914274",
+        "name": "Ronnie Stewart",
+        "number": "606",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Yuasa Battery Inc., ISC Racers Tape, FXR Racing, Decal Works, Hellbound Racing, Food for Life Baking Company, Liberty Elevator Corp., 50 Yardline Sports Bar, Engine Ice, Factory Connection, Dunlop, Bill's Pipes, Sunstar Sprockets, Acerbis, Spectro Oil, Hinson Clutch Components, 6D Helmets, Worldwide Bearings, Asterisk Braces, Ocean County Powersports, MotoStuff, Motion Pro, Wossner, Boyesen, Works Connection, DT1 Filters,Thundercross Associates.",
+        "manufacturer": "Husqvarna",
+        "hometown": "pa",
+        "nationality": "US",
+        "nationalityRegion": "US-PA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -36982,9 +37020,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796672932141,
+    "kaiserFantasyAthletes": 1796673018479,
     "kaiserFantasyTeams": 1796672856699,
     "kaiserFantasyScores": 1796672869371
   },
-  "savedAt": 1796672932536
+  "savedAt": 1796673019139
 }
