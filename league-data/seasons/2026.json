@@ -6467,7 +6467,7 @@
         "raceTeam": "",
         "manufacturer": "Kawasaki",
         "hometown": "Venezuela",
-        "nationality": "",
+        "nationality": "VE",
         "nationalityRegion": "",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -144663,10 +144663,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796613283781,
+    "kaiserFantasyAthletes": 1796613321480,
     "kaiserFantasyTeams": 1796613283783,
     "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796613302404
+  "savedAt": 1796613326343
 }
