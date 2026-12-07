@@ -2373,6 +2373,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "779c9760-700d-46e4-9fed-844b53a0a6ef",
+        "name": "Cade Autenrieth",
+        "number": "82",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Oneal eks brand LS2 TBT Racing Kyle Lewis",
+        "manufacturer": "Honda",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "b8cd9a00-453c-400a-8ad2-39e75a1bc259",
+        "name": "Josh Cartwright",
+        "number": "86",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Team PR-MX/Pelletier Kawasaki/Just 1/Wossner",
+        "manufacturer": "Kawasaki",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -34022,9 +34060,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796671996571,
+    "kaiserFantasyAthletes": 1796672128141,
     "kaiserFantasyTeams": 1796660935035,
     "kaiserFantasyScores": 1796660946354
   },
-  "savedAt": 1796671996627
+  "savedAt": 1796672128757
 }
