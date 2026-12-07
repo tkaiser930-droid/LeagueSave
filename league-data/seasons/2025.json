@@ -58945,9 +58945,9 @@
         "id": "aff6c5c9-330e-46d7-ac9b-e0ad266cbe89",
         "name": "Unadilla National",
         "series": "SMX",
-        "round": 26,
-        "date": "2025-08-14",
-        "endDate": "2025-08-14",
+        "round": 27,
+        "date": "2025-08-16",
+        "endDate": "2025-08-16",
         "location": "New Berlin",
         "country": "US",
         "region": "US-NY",
@@ -59532,8 +59532,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604904435,
+    "kaiserFantasySchedule": 1796604924097,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604904481
+  "savedAt": 1796604924145
 }
