@@ -14380,19 +14380,6 @@
         "eventTypeDetail": "East"
       },
       {
-        "id": "e07284c9-ea02-4097-85b0-8b03b9958017",
-        "name": "East Rutherford",
-        "series": "SMX",
-        "round": 14,
-        "date": "2020-04-17",
-        "endDate": "2020-04-17",
-        "location": "Metlife Stadium",
-        "country": "US",
-        "region": "US-NJ",
-        "eventType": "Supercross",
-        "eventTypeDetail": "East"
-      },
-      {
         "id": "98cbf6b5-7920-4f95-a9cc-2953aba1bf5b",
         "name": "Salt Lake City 5",
         "series": "SMX",
@@ -14617,10 +14604,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657724246,
+    "kaiserFantasySchedule": 1796657761753,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657724305
+  "savedAt": 1796657761816
 }
