@@ -1530,14 +1530,10 @@
         "id": "a04d32a2-731f-41c9-abfe-a28ddac8eefc",
         "name": "Garrett Marchbanks",
         "number": "36",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "36"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "MONSTER ENERGY PRO CIRCUIT KAWASAKI",
         "manufacturer": "Kawasaki",
         "hometown": "",
@@ -29724,9 +29720,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660135655,
+    "kaiserFantasyAthletes": 1796660146972,
     "kaiserFantasyTeams": 1796660135655,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660141783
+  "savedAt": 1796660147449
 }
