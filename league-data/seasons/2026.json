@@ -8284,6 +8284,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "d07f5e56-0f34-486a-b4c0-ccb3d6763194",
+        "name": "Marcus Dureen",
+        "number": "910",
+        "primarySeries": "CAN 450",
+        "class": "CAN 450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Triumph",
+        "hometown": "nb",
+        "nationality": "CA",
+        "nationalityRegion": "CA-NB",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -162104,10 +162123,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796679582300,
+    "kaiserFantasyAthletes": 1796679670992,
     "kaiserFantasyTeams": 1796679582302,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796679608221
   },
-  "savedAt": 1796679609613
+  "savedAt": 1796679677366
 }
