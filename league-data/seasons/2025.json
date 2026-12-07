@@ -3674,7 +3674,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "DBD Racing KTM",
-        "manufacturer": "GasGas",
+        "manufacturer": "KTM",
         "hometown": "Park, GA",
         "nationality": "US",
         "nationalityRegion": "US-GA",
@@ -109441,10 +109441,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796619160710,
+    "kaiserFantasyAthletes": 1796619502630,
     "kaiserFantasyTeams": 1796619160712,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796619176653
   },
-  "savedAt": 1796619177337
+  "savedAt": 1796619506255
 }
