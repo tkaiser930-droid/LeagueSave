@@ -14215,8 +14215,8 @@
         "name": "Anaheim 1",
         "series": "SMX",
         "round": 1,
-        "date": "2020-01-09",
-        "endDate": "2020-01-09",
+        "date": "2020-01-04",
+        "endDate": "2020-01-04",
         "location": "Angel Stadium",
         "country": "US",
         "region": "US-CA",
@@ -14630,10 +14630,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796656191256,
+    "kaiserFantasySchedule": 1796657076210,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657031323
+  "savedAt": 1796657076266
 }
