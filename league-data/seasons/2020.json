@@ -1787,6 +1787,48 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "68b113ef-52ac-46a8-9776-41766fc0a302",
+        "name": "Grant Harlan",
+        "number": "67",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "349"
+        },
+        "raceTeam": "Tilube Stormlake Honda",
+        "manufacturer": "Honda",
+        "hometown": "",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "1274dda3-2457-4fa6-9029-0acdc8da7fdd",
+        "name": "Lance Kobusch",
+        "number": "194",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "3S TEAM,FOX, BIG ST CHARLES MOTORSPORTS,PODS,POWERBAND RACING,TAMMER,DUNLOP ,RYNO POWER,ETHICA,DB MX DESIGN",
+        "manufacturer": "KTM",
+        "hometown": "MO",
+        "nationality": "US",
+        "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -22915,9 +22957,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659225899,
+    "kaiserFantasyAthletes": 1796659256693,
     "kaiserFantasyTeams": 1796659225900,
     "kaiserFantasyScores": 1796659198897
   },
-  "savedAt": 1796659230400
+  "savedAt": 1796659257245
 }
