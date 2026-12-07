@@ -1111,7 +1111,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "MXS, SGB Racing",
-        "manufacturer": "Kawasaki",
+        "manufacturer": "Yamaha",
         "hometown": "",
         "nationality": "US",
         "nationalityRegion": "US-MD",
@@ -1739,7 +1739,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Reynard Raceway, EBR Team",
+        "raceTeam": "EBR Performance Altus Motorsports KTM Tucker Power Sports",
         "manufacturer": "KTM",
         "hometown": "ks",
         "nationality": "US",
@@ -1824,6 +1824,25 @@
         "hometown": "MO",
         "nationality": "US",
         "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "3a647601-e2ab-4af0-8503-be923a1aa70b",
+        "name": "Carter Halpain",
+        "number": "128",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "3D Racing, Yamaha, Family PowerSports, O'Neal, 100%, Shoei, AlpineStar, Ethika, D&K Hunt Electric, and Amarillo Thermo King",
+        "manufacturer": "Yamaha",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -23917,9 +23936,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659353699,
+    "kaiserFantasyAthletes": 1796659399182,
     "kaiserFantasyTeams": 1796659353700,
     "kaiserFantasyScores": 1796659263840
   },
-  "savedAt": 1796659357671
+  "savedAt": 1796659399598
 }
