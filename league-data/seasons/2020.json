@@ -1589,15 +1589,11 @@
       {
         "id": "b77ac032-4e89-4703-8c2a-3f64f7326546",
         "name": "Joey Crown",
-        "number": "535",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "355"
-        },
+        "number": "355",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Club Mx, FXR, Atv’s&More, Jeffery Homes",
         "manufacturer": "Yamaha",
         "hometown": "mi",
@@ -29712,9 +29708,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660224303,
+    "kaiserFantasyAthletes": 1796660238498,
     "kaiserFantasyTeams": 1796660224304,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660232554
+  "savedAt": 1796660238975
 }
