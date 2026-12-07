@@ -177451,9 +177451,9 @@
         "id": "1b4f89ba-9a2b-4e96-81eb-0a9807930424",
         "name": "United States",
         "series": "MotoGP",
-        "round": 5,
-        "date": "2026-04-23",
-        "endDate": "2026-04-25",
+        "round": 3,
+        "date": "2026-03-27",
+        "endDate": "2026-03-29",
         "location": "Austin",
         "country": "US",
         "region": "US-TX",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796685819374,
+    "kaiserFantasySchedule": 1796685850197,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685819441
+  "savedAt": 1796685850234
 }
