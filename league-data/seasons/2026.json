@@ -177464,9 +177464,9 @@
         "id": "f96b7ed7-13a8-4f46-b4de-094fb615b80c",
         "name": "Spain",
         "series": "MotoGP",
-        "round": 6,
-        "date": "2026-05-07",
-        "endDate": "2026-05-09",
+        "round": 4,
+        "date": "2026-04-24",
+        "endDate": "2026-04-26",
         "location": "Jerez",
         "country": "ES",
         "region": "ES-AN",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796685850197,
+    "kaiserFantasySchedule": 1796685885967,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685850234
+  "savedAt": 1796685886012
 }
