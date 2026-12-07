@@ -177477,9 +177477,9 @@
         "id": "92963a3d-e94b-4fa6-a131-2c886b15ecbe",
         "name": "France",
         "series": "MotoGP",
-        "round": 7,
-        "date": "2026-05-14",
-        "endDate": "2026-05-16",
+        "round": 5,
+        "date": "2026-05-08",
+        "endDate": "2026-05-10",
         "location": "Le Mans",
         "country": "FR",
         "region": "FR-PDL",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796685885967,
+    "kaiserFantasySchedule": 1796685919978,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685886012
+  "savedAt": 1796685920018
 }
