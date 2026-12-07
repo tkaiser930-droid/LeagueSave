@@ -6251,6 +6251,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "b77ff3e1-6fc0-4725-b481-ebde3c22f993",
+        "name": "Carter Biese",
+        "number": "343",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Biese Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "wi",
+        "nationality": "US",
+        "nationalityRegion": "US-WI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -128095,10 +128114,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621059584,
+    "kaiserFantasyAthletes": 1796621148342,
     "kaiserFantasyTeams": 1796621059586,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621075764
   },
-  "savedAt": 1796621082037
+  "savedAt": 1796621153296
 }
