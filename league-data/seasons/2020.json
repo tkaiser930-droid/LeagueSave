@@ -14266,7 +14266,7 @@
         "id": "d04c01ad-4e2d-4566-b900-929583e81665",
         "name": "Tampa",
         "series": "SMX",
-        "round": 5,
+        "round": 7,
         "date": "2020-02-15",
         "endDate": "2020-02-15",
         "location": "Raymond James Stadium",
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657308698,
+    "kaiserFantasySchedule": 1796657320025,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657308742
+  "savedAt": 1796657320081
 }
