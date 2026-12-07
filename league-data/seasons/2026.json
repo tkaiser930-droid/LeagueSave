@@ -177503,9 +177503,9 @@
         "id": "2825e349-9096-4d5d-a436-e4ffb0952cb1",
         "name": "Catalunya",
         "series": "MotoGP",
-        "round": 9,
-        "date": "2026-06-11",
-        "endDate": "2026-06-13",
+        "round": 6,
+        "date": "2026-05-15",
+        "endDate": "2026-05-17",
         "location": "Barcelona",
         "country": "ES",
         "region": "ES-CT",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796685919978,
+    "kaiserFantasySchedule": 1796685958776,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685920018
+  "savedAt": 1796685958807
 }
