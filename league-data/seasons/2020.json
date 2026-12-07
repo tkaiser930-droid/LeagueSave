@@ -2311,7 +2311,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "2cb3c65e-b5e0-42c0-a295-82436b1c4d5b",
@@ -2330,7 +2331,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "f8cd6bbb-3ae0-476a-8228-fc65fd57a7e1",
@@ -2349,7 +2351,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "seriesArchived": false
       },
       {
         "id": "133cd241-426c-4b5b-97db-1e9c19a7b7a5",
@@ -2368,7 +2371,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "seriesArchived": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -34018,9 +34022,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660935034,
+    "kaiserFantasyAthletes": 1796671996571,
     "kaiserFantasyTeams": 1796660935035,
     "kaiserFantasyScores": 1796660946354
   },
-  "savedAt": 1796660946946
+  "savedAt": 1796671996627
 }
