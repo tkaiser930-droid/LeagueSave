@@ -1641,7 +1641,7 @@
         "raceTeam": "Team Honda HRC Progressive",
         "manufacturer": "Honda",
         "nationality": "AU",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": true,
         "reigningWorldChampion": false,
         "nationalityRegion": "AU-QLD",
@@ -66998,10 +66998,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796609029865,
+    "kaiserFantasyAthletes": 1796609314196,
     "kaiserFantasyTeams": 1796609029866,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796609092941
   },
-  "savedAt": 1796609093558
+  "savedAt": 1796609315943
 }
