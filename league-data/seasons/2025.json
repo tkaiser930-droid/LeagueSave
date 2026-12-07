@@ -6270,6 +6270,44 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "6987c3c2-f49c-40f6-84f3-4cefcc14ab3f",
+        "name": "Thomas Ralston",
+        "number": "758",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "SDS Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "98ba5a94-00f6-4c45-9bdd-bf5426019e66",
+        "name": "Dylan Cunha",
+        "number": "155",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "MRPSBR Husqvarna Racing",
+        "manufacturer": "Husqvarna",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -129842,10 +129880,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621148342,
+    "kaiserFantasyAthletes": 1796621234262,
     "kaiserFantasyTeams": 1796621148344,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621167873
   },
-  "savedAt": 1796621168734
+  "savedAt": 1796621239302
 }
