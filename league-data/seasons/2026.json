@@ -6763,10 +6763,14 @@
         "number": "214",
         "primarySeries": "CAN 250",
         "class": "CAN 250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "CAN 450"
+        ],
+        "secondaryNumbers": {
+          "CAN 450": "22"
+        },
         "raceTeam": "",
-        "manufacturer": "Yamaha",
+        "manufacturer": "Honda",
         "hometown": "bc",
         "nationality": "CA",
         "nationalityRegion": "CA-BC",
@@ -8488,6 +8492,44 @@
         "hometown": "mi",
         "nationality": "US",
         "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "cc93bac8-ce8a-455b-a544-e470a85c81de",
+        "name": "Jeff Walker",
+        "number": "841",
+        "primarySeries": "CAN 450",
+        "class": "CAN 450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "mi",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "a84af3a1-edee-499c-b036-1d32270f37a4",
+        "name": "Tyler Lowe",
+        "number": "96",
+        "primarySeries": "CAN 450",
+        "class": "CAN 450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Yamaha",
+        "hometown": "wi",
+        "nationality": "US",
+        "nationalityRegion": "US-WI",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -168320,10 +168362,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796680175567,
+    "kaiserFantasyAthletes": 1796680460829,
     "kaiserFantasyTeams": 1796680175569,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796680263113
   },
-  "savedAt": 1796680264205
+  "savedAt": 1796680467602
 }
