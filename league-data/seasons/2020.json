@@ -857,15 +857,11 @@
       {
         "id": "0399729f-da96-4b4d-951f-a57839cfea8a",
         "name": "Austin Forkner",
-        "number": "33",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "52"
-        },
+        "number": "52",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy, Pro Circuit, Kawasaki, Fox Racing",
         "manufacturer": "Kawasaki",
         "hometown": "Richards, MO",
@@ -12494,9 +12490,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656586877,
+    "kaiserFantasyAthletes": 1796656603213,
     "kaiserFantasyTeams": 1796656586878,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656590500
+  "savedAt": 1796656603419
 }
