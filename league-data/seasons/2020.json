@@ -2322,7 +2322,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Rocky Mountain ATV/MC, KTM, WPS",
+        "raceTeam": "Rocky Mountain WPS KTM",
         "manufacturer": "KTM",
         "hometown": "",
         "nationality": "US",
@@ -2462,7 +2462,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "HEP motorsports, Suzuki",
+        "raceTeam": "HEP Motorsports Suzuki, Mayhem Wheels, Thor. Redline Oil",
         "manufacturer": "Suzuki",
         "hometown": "ca",
         "nationality": "US",
@@ -2567,6 +2567,25 @@
         "hometown": "Rochester, MN",
         "nationality": "US",
         "nationalityRegion": "US-MN",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "e4d57da4-455a-48b9-b955-860d0dc67f10",
+        "name": "Carlen Gardner",
+        "number": "69",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "BWR -LTEC-SSI-FLY- Honda",
+        "manufacturer": "Honda",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -40896,9 +40915,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796673380091,
+    "kaiserFantasyAthletes": 1796673461653,
     "kaiserFantasyTeams": 1796673380092,
     "kaiserFantasyScores": 1796673398681
   },
-  "savedAt": 1796673399114
+  "savedAt": 1796673462408
 }
