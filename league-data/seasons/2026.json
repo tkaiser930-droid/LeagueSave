@@ -148012,7 +148012,7 @@
         "location": "Ottawa",
         "country": "CA",
         "region": "CA-ON",
-        "eventType": "Stage 2",
+        "eventType": "Stage 3",
         "eventTypeDetail": ""
       },
       {
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674103144,
+    "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674103192
+  "savedAt": 1796674109777
 }
