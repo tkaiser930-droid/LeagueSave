@@ -58855,8 +58855,8 @@
         "name": "Fox Raceway National",
         "series": "SMX",
         "round": 18,
-        "date": "2025-05-29",
-        "endDate": "2025-05-29",
+        "date": "2025-05-24",
+        "endDate": "2025-05-24",
         "location": "Pala",
         "country": "US",
         "region": "US-CA",
@@ -59545,8 +59545,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796509125653,
+    "kaiserFantasySchedule": 1796604743436,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796525316271
+  "savedAt": 1796604743482
 }
