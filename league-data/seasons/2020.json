@@ -532,7 +532,7 @@
         "hometown": "Avignon, France",
         "nationality": "FR",
         "nationalityRegion": "FR-PAC",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -19701,9 +19701,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796658754776,
+    "kaiserFantasyAthletes": 1796658775140,
     "kaiserFantasyTeams": 1796658754777,
     "kaiserFantasyScores": 1796658723956
   },
-  "savedAt": 1796658758435
+  "savedAt": 1796658775457
 }
