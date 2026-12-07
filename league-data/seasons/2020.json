@@ -2289,6 +2289,63 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "1308dbf2-7503-46af-8dba-4b710e4ea5b0",
+        "name": "Kyle Cunningham",
+        "number": "44",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "HEP Motorsports Suzuki",
+        "manufacturer": "Suzuki",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "2cb3c65e-b5e0-42c0-a295-82436b1c4d5b",
+        "name": "Benny Bloss",
+        "number": "50",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Rock River Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "",
+        "nationality": "US",
+        "nationalityRegion": "US-MO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "f8cd6bbb-3ae0-476a-8228-fc65fd57a7e1",
+        "name": "Alex Ray",
+        "number": "61",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "SGB_Racing, Maxxis, Babbitts Kawasaki",
+        "manufacturer": "Kawasaki",
+        "hometown": "tn",
+        "nationality": "US",
+        "nationalityRegion": "US-TN",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -31069,9 +31126,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660654572,
+    "kaiserFantasyAthletes": 1796660711365,
     "kaiserFantasyTeams": 1796660654573,
     "kaiserFantasyScores": 1796660630653
   },
-  "savedAt": 1796660659598
+  "savedAt": 1796660711881
 }
