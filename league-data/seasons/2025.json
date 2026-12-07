@@ -2656,7 +2656,7 @@
       {
         "id": "65e4593b-eec9-4e4c-a9f1-d7b9eff0e416",
         "name": "Mitchell Oldenburg",
-        "number": "85",
+        "number": "49",
         "class": "250",
         "raceTeam": "Liqui Moly Beta Factory Racing",
         "manufacturer": "Beta",
@@ -115812,10 +115812,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620487292,
+    "kaiserFantasyAthletes": 1796620528342,
     "kaiserFantasyTeams": 1796620265138,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796620323791
   },
-  "savedAt": 1796620489124
+  "savedAt": 1796620531695
 }
