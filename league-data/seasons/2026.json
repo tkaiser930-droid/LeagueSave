@@ -148006,9 +148006,9 @@
         "id": "aa29f76d-25d7-4174-a505-bf6bf2412887",
         "name": "Sand Del Lee MX",
         "series": "Triple Crown Series",
-        "round": 5,
-        "date": "2026-07-18",
-        "endDate": "2026-07-18",
+        "round": 6,
+        "date": "2026-07-19",
+        "endDate": "2026-07-19",
         "location": "Ottawa",
         "country": "CA",
         "region": "CA-ON",
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674056640,
+    "kaiserFantasySchedule": 1796674071409,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674056699
+  "savedAt": 1796674071465
 }
