@@ -2346,6 +2346,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "133cd241-426c-4b5b-97db-1e9c19a7b7a5",
+        "name": "Ryan Breece",
+        "number": "71",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "HEP Suzuki",
+        "manufacturer": "Suzuki",
+        "hometown": "ID",
+        "nationality": "US",
+        "nationalityRegion": "US-ID",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -32082,9 +32101,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660711365,
+    "kaiserFantasyAthletes": 1796660755853,
     "kaiserFantasyTeams": 1796660711366,
     "kaiserFantasyScores": 1796660722781
   },
-  "savedAt": 1796660723140
+  "savedAt": 1796660756405
 }
