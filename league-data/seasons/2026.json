@@ -2161,7 +2161,7 @@
         "raceTeam": "Triumph Factory Racing",
         "manufacturer": "Triumph",
         "nationality": "ES",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "ES-CT",
@@ -144663,10 +144663,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796613453315,
+    "kaiserFantasyAthletes": 1796613463514,
     "kaiserFantasyTeams": 1796613453316,
     "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796613468186
+  "savedAt": 1796613475345
 }
