@@ -14342,16 +14342,16 @@
       },
       {
         "id": "1b799b43-07a9-48c2-80e4-087f9fffdf35",
-        "name": "Seattle",
+        "name": "Salt Lake City 2",
         "series": "SMX",
-        "round": 11,
-        "date": "2020-03-20",
-        "endDate": "2020-03-20",
-        "location": "Lumen Field",
+        "round": 12,
+        "date": "2020-06-03",
+        "endDate": "2020-06-03",
+        "location": "Rice-Eccles Stadium",
         "country": "US",
-        "region": "US-WA",
+        "region": "US-UT",
         "eventType": "Supercross",
-        "eventTypeDetail": "West"
+        "eventTypeDetail": "East"
       },
       {
         "id": "80184140-96e1-45f7-948a-c08dd5595af7",
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657625226,
+    "kaiserFantasySchedule": 1796657700566,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657625294
+  "savedAt": 1796657700613
 }
