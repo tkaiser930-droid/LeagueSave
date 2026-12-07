@@ -1852,15 +1852,11 @@
       {
         "id": "a3cbe2ca-f956-425a-941a-12f755d0ed65",
         "name": "Hunter Lawrence",
-        "number": "96",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "35"
-        },
+        "number": "35",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Factory Connection Geico Honda racing team",
         "manufacturer": "Honda",
         "hometown": "",
@@ -27786,9 +27782,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659762443,
+    "kaiserFantasyAthletes": 1796659785136,
     "kaiserFantasyTeams": 1796659762444,
     "kaiserFantasyScores": 1796659647342
   },
-  "savedAt": 1796659767696
+  "savedAt": 1796659785560
 }
