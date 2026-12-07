@@ -6308,6 +6308,67 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "ebdcd516-b3e2-4510-a5f3-be53ec3eeb3b",
+        "name": "Barend Du Toit",
+        "number": "104",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "gauteng",
+        "nationality": "ZA",
+        "nationalityRegion": "ZA-GP",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "a512cba1-ad86-46c1-a6c1-fac746e74e50",
+        "name": "Ashton Bloxom",
+        "number": "274",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "274"
+        },
+        "raceTeam": "The McGinley Clinic Privateer Support Program",
+        "manufacturer": "Honda",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "3248e47c-081f-46fb-9a7e-14e0c5fb37ce",
+        "name": "Jayce Cannon",
+        "number": "919",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Jayce Cannon Racing",
+        "manufacturer": "GasGas",
+        "hometown": "ut",
+        "nationality": "US",
+        "nationalityRegion": "US-UT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -131612,10 +131673,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621234262,
+    "kaiserFantasyAthletes": 1796621366279,
     "kaiserFantasyTeams": 1796621234264,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621252130
   },
-  "savedAt": 1796621253838
+  "savedAt": 1796621371461
 }
