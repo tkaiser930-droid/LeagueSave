@@ -181342,9 +181342,9 @@
         "id": "896ad57d-166c-4792-9db7-f1df6a923a84",
         "name": "Portugal",
         "series": "MotoGP",
-        "round": 17,
-        "date": "2026-10-01",
-        "endDate": "2026-10-03",
+        "round": 20,
+        "date": "2026-11-20",
+        "endDate": "2026-11-22",
         "location": "Portimao",
         "country": "PT",
         "region": "PT-08",
@@ -182280,8 +182280,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687606790,
+    "kaiserFantasySchedule": 1796687630333,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687606846
+  "savedAt": 1796687630389
 }
