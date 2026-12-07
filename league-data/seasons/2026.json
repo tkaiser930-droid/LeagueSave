@@ -148025,7 +148025,7 @@
         "location": "Moncton",
         "country": "CA",
         "region": "CA-NB",
-        "eventType": "Stage 3",
+        "eventType": "Stage 2",
         "eventTypeDetail": ""
       },
       {
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674046464,
+    "kaiserFantasySchedule": 1796674056640,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674046503
+  "savedAt": 1796674056699
 }
