@@ -584,14 +584,10 @@
         "id": "4d5620da-ee69-4baa-94b4-39e25d2afd16",
         "name": "Justin Cooper",
         "number": "32",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "32"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy Star Racing Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "",
@@ -12502,9 +12498,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656555579,
+    "kaiserFantasyAthletes": 1796656571052,
     "kaiserFantasyTeams": 1796656555580,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656559670
+  "savedAt": 1796656571281
 }
