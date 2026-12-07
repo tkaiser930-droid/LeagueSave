@@ -1549,15 +1549,11 @@
       {
         "id": "07ae37bb-e06e-41b2-aa57-9ea94492e633",
         "name": "Jordon Smith",
-        "number": "31",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "54"
-        },
+        "number": "54",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy Pro Circuit Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "",
@@ -29720,9 +29716,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660146972,
+    "kaiserFantasyAthletes": 1796660208602,
     "kaiserFantasyTeams": 1796660146973,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660152162
+  "savedAt": 1796660209059
 }
