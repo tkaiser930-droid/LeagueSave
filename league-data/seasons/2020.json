@@ -1193,7 +1193,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "Gas Monkey Energy/AJE Motorsports/Law Tigers",
-        "manufacturer": "Husqvarna",
+        "manufacturer": "KTM",
         "hometown": "switzerland",
         "nationality": "CH",
         "nationalityRegion": "",
@@ -1387,6 +1387,25 @@
         "hometown": "grand est",
         "nationality": "FR",
         "nationalityRegion": "FR-GES",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "8c35f6b7-fffe-4a67-9d61-b6aa6c4e20f8",
+        "name": "Lorenzo Camporese",
+        "number": "284",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "GAERNE, SCOTT, SHOEI, LC384, OVEN GLOVES",
+        "manufacturer": "Kawasaki",
+        "hometown": "",
+        "nationality": "IT",
+        "nationalityRegion": "IT-VEN",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -16777,9 +16796,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796658398002,
+    "kaiserFantasyAthletes": 1796658488102,
     "kaiserFantasyTeams": 1796658398002,
     "kaiserFantasyScores": 1796658449534
   },
-  "savedAt": 1796658449975
+  "savedAt": 1796658488395
 }
