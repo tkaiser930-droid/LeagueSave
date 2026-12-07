@@ -33,7 +33,7 @@
         "raceTeam": "Aprilia Racing",
         "manufacturer": "Aprilia",
         "nationality": "IT",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "IT-EMR",
@@ -73,7 +73,7 @@
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
         "nationality": "ES",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "ES-MC",
@@ -180441,10 +180441,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796686105771,
+    "kaiserFantasyAthletes": 1796686254409,
     "kaiserFantasyTeams": 1796686105772,
     "kaiserFantasySchedule": 1796686010098,
     "kaiserFantasyScores": 1796686181165
   },
-  "savedAt": 1796686182901
+  "savedAt": 1796686261884
 }
