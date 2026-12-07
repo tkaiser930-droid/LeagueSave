@@ -14225,14 +14225,14 @@
       },
       {
         "id": "b5c0bb0c-ed03-4247-b357-3b5beb3075cf",
-        "name": "San Diego",
+        "name": "St Louis",
         "series": "SMX",
         "round": 2,
-        "date": "2020-01-16",
-        "endDate": "2020-01-16",
-        "location": "Snapdragon Stadium",
+        "date": "2020-01-11",
+        "endDate": "2020-01-11",
+        "location": "The Dome at America's Center",
         "country": "US",
-        "region": "US-CA",
+        "region": "US-MO",
         "eventType": "Supercross",
         "eventTypeDetail": "West"
       },
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657095299,
+    "kaiserFantasySchedule": 1796657124933,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657095360
+  "savedAt": 1796657124990
 }
