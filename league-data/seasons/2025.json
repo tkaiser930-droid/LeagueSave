@@ -1496,7 +1496,7 @@
       {
         "id": "c5418e6a-fd55-4408-b718-c086ce0cbc1e",
         "name": "Chase Sexton",
-        "number": "1",
+        "number": "4",
         "class": "450",
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
@@ -1636,7 +1636,7 @@
       {
         "id": "266dc0ce-8fc7-4c3a-abe0-cb7b97003c25",
         "name": "Jett Lawrence",
-        "number": "18",
+        "number": "1",
         "class": "450",
         "raceTeam": "Team Honda HRC Progressive",
         "manufacturer": "Honda",
@@ -3857,7 +3857,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "",
+        "raceTeam": "Team Honda HRC Progressive",
         "manufacturer": "Honda",
         "hometown": "",
         "nationality": "GB",
@@ -106524,10 +106524,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796618568197,
+    "kaiserFantasyAthletes": 1796618834478,
     "kaiserFantasyTeams": 1796618452922,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796618543916
   },
-  "savedAt": 1796618738933
+  "savedAt": 1796618837689
 }
