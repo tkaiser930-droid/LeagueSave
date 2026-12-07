@@ -14305,7 +14305,7 @@
         "id": "0a327e95-836d-4e36-9fb8-c4e27494768f",
         "name": "Arlington",
         "series": "SMX",
-        "round": 7,
+        "round": 8,
         "date": "2020-02-22",
         "endDate": "2020-02-22",
         "location": "AT&T Stadium",
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657486409,
+    "kaiserFantasySchedule": 1796657497354,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657486479
+  "savedAt": 1796657497415
 }
