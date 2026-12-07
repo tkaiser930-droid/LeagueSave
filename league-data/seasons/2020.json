@@ -888,15 +888,11 @@
       {
         "id": "ad9c25b4-00c7-471b-aad3-432fe882d74d",
         "name": "Colt Nichols",
-        "number": "45",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "13"
-        },
+        "number": "13",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy/Star Racing Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "",
@@ -12506,9 +12502,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656542408,
+    "kaiserFantasyAthletes": 1796656555579,
     "kaiserFantasyTeams": 1796656542408,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656546460
+  "savedAt": 1796656555776
 }
