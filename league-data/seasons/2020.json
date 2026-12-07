@@ -674,15 +674,11 @@
       {
         "id": "0f27cc19-35c0-4e92-a74c-240d425e61b8",
         "name": "Christian Craig",
-        "number": "28",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "62"
-        },
+        "number": "62",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "GEICO Honda",
         "manufacturer": "Honda",
         "hometown": "",
@@ -12482,9 +12478,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656633621,
+    "kaiserFantasyAthletes": 1796656650018,
     "kaiserFantasyTeams": 1796656633621,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656636677
+  "savedAt": 1796656650223
 }
