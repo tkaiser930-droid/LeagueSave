@@ -147980,9 +147980,9 @@
         "id": "0041b9a0-8b71-439b-bbaf-9d3a09b0c1f1",
         "name": "Gopher Dunes MX",
         "series": "Triple Crown Series",
-        "round": 3,
-        "date": "2026-07-04",
-        "endDate": "2026-07-04",
+        "round": 4,
+        "date": "2026-07-05",
+        "endDate": "2026-07-05",
         "location": "Coutland",
         "country": "CA",
         "region": "CA-ON",
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674004364,
+    "kaiserFantasySchedule": 1796674021800,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674004404
+  "savedAt": 1796674021857
 }
