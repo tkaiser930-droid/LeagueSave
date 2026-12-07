@@ -2003,7 +2003,7 @@
         "hometown": "",
         "nationality": "DE",
         "nationalityRegion": "DE-TH",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -33055,9 +33055,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660881944,
+    "kaiserFantasyAthletes": 1796660892187,
     "kaiserFantasyTeams": 1796660881945,
     "kaiserFantasyScores": 1796660825411
   },
-  "savedAt": 1796660887474
+  "savedAt": 1796660892720
 }
