@@ -2445,7 +2445,8 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {},
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "d81c92cd-b097-484e-bca3-814edefdd378",
@@ -3254,10 +3255,14 @@
         "number": "55",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "55"
+        },
         "raceTeam": "Independent / Privateer",
-        "manufacturer": "Honda",
+        "manufacturer": "Yamaha",
         "hometown": "Rochester, MN",
         "nationality": "US",
         "nationalityRegion": "US-MN",
@@ -3342,8 +3347,12 @@
         "number": "35",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "35"
+        },
         "raceTeam": "Privateer / Independent",
         "manufacturer": "Yamaha",
         "hometown": "Ubly, MI",
@@ -3525,8 +3534,12 @@
         "number": "82",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "82"
+        },
         "raceTeam": "Maxim Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "Paris, TX",
@@ -4027,7 +4040,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "",
+        "raceTeam": "Red Bull Ducati Factory Racing MXGP",
         "manufacturer": "Ducati",
         "hometown": "sicily, italy",
         "nationality": "IT",
@@ -85058,10 +85071,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796612044266,
+    "kaiserFantasyAthletes": 1796617267157,
     "kaiserFantasyTeams": 1796612044267,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796612074716
   },
-  "savedAt": 1796612075265
+  "savedAt": 1796617269664
 }
