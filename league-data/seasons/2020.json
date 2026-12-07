@@ -2595,6 +2595,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "022ca185-2b9f-41fd-9053-7617cd7c7cb8",
+        "name": "Mason Kerr",
+        "number": "597",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Sportland 2, Team Carey, Tom Zont Racing, Rasmussen Group, Cox Concrete, JDog Salvage, Legacy Racewear, Hickman Installations, ZMA Race Products, Traction MX, Ryno Power, No Toil, Real Ink Graphics, MX Tech Suspension, Advanced Electric Inc.",
+        "manufacturer": "Kawasaki",
+        "hometown": "ia",
+        "nationality": "US",
+        "nationalityRegion": "US-IA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -43739,9 +43758,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796673597370,
+    "kaiserFantasyAthletes": 1796673669855,
     "kaiserFantasyTeams": 1796673597371,
     "kaiserFantasyScores": 1796673614199
   },
-  "savedAt": 1796673614618
+  "savedAt": 1796673670626
 }
