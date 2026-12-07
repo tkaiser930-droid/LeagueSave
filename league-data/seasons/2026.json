@@ -181303,9 +181303,9 @@
         "id": "f5def383-ae08-4d23-b7c9-7c854f3086f0",
         "name": "Great Britain",
         "series": "MotoGP",
-        "round": 13,
-        "date": "2026-08-13",
-        "endDate": "2026-08-15",
+        "round": 12,
+        "date": "2026-08-07",
+        "endDate": "2026-08-09",
         "location": "Silverstone",
         "country": "GB",
         "region": "GB-ENG",
@@ -182293,8 +182293,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687368921,
+    "kaiserFantasySchedule": 1796687393416,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687369023
+  "savedAt": 1796687393452
 }
