@@ -6486,7 +6486,7 @@
         "raceTeam": "",
         "manufacturer": "GasGas",
         "hometown": "Santa Cruz de la Sierra, Bolivia",
-        "nationality": "",
+        "nationality": "BO",
         "nationalityRegion": "",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -144663,10 +144663,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796613567126,
+    "kaiserFantasyAthletes": 1796613603224,
     "kaiserFantasyTeams": 1796613567127,
     "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796613579263
+  "savedAt": 1796613608211
 }
