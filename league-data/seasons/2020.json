@@ -2253,7 +2253,7 @@
       },
       {
         "id": "2c271857-ec71-4051-8a20-d3655db73993",
-        "name": "Fredrik Noren",
+        "name": "Freddie Noren",
         "number": "31",
         "primarySeries": "450",
         "class": "450",
@@ -2262,8 +2262,8 @@
         "raceTeam": "JGR/Yoshimura/Suzuki Factory Racing",
         "manufacturer": "Suzuki",
         "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "SE",
+        "nationalityRegion": "SE-O",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -30092,9 +30092,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660491552,
+    "kaiserFantasyAthletes": 1796660536101,
     "kaiserFantasyTeams": 1796660491553,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660495914
+  "savedAt": 1796660536585
 }
