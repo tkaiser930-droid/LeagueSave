@@ -58958,9 +58958,9 @@
         "id": "1caf5cf1-0ac2-4a74-b065-efdcf023ac7f",
         "name": "Budds Creek National",
         "series": "SMX",
-        "round": 27,
-        "date": "2025-08-21",
-        "endDate": "2025-08-21",
+        "round": 28,
+        "date": "2025-08-23",
+        "endDate": "2025-08-23",
         "location": "Mechanicsville",
         "country": "US",
         "region": "US-MD",
@@ -59532,8 +59532,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604924097,
+    "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604924145
+  "savedAt": 1796604937390
 }
