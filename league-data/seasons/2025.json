@@ -5876,6 +5876,25 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "d875b0d2-278e-43cd-9bc4-f35b810005d9",
+        "name": "Konnor Visger",
+        "number": "299",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "US 27 Motorsports",
+        "manufacturer": "Beta",
+        "hometown": "mi",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -93959,10 +93978,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796617679387,
+    "kaiserFantasyAthletes": 1796617749485,
     "kaiserFantasyTeams": 1796617608360,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796617630061
   },
-  "savedAt": 1796617680832
+  "savedAt": 1796617752306
 }
