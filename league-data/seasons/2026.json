@@ -177425,9 +177425,9 @@
         "id": "4ec25362-f8eb-4e2a-ab33-431f16d2bbd0",
         "name": "Brazil",
         "series": "MotoGP",
-        "round": 3,
-        "date": "2026-04-02",
-        "endDate": "2026-04-04",
+        "round": 2,
+        "date": "2026-03-20",
+        "endDate": "2026-03-22",
         "location": "Goiania",
         "country": "BR",
         "region": "BR-GO",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796684967130,
+    "kaiserFantasySchedule": 1796685819374,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685783962
+  "savedAt": 1796685819441
 }
