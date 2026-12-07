@@ -4883,7 +4883,7 @@
         "raceTeam": "RWR ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "russia",
-        "nationality": "",
+        "nationality": "RU",
         "nationalityRegion": "",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -115855,10 +115855,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620628897,
+    "kaiserFantasyAthletes": 1796620668586,
     "kaiserFantasyTeams": 1796620628899,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796620323791
   },
-  "savedAt": 1796620639305
+  "savedAt": 1796620672480
 }
