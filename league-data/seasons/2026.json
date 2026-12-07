@@ -181278,8 +181278,8 @@
         "name": "Germany",
         "series": "MotoGP",
         "round": 11,
-        "date": "2026-07-09",
-        "endDate": "2026-07-11",
+        "date": "2026-07-10",
+        "endDate": "2026-07-12",
         "location": "Sachsenring",
         "country": "DE",
         "region": "DE-SN",
@@ -182293,8 +182293,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687333514,
+    "kaiserFantasySchedule": 1796687368921,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687333566
+  "savedAt": 1796687369023
 }
