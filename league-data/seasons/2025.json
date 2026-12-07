@@ -58894,8 +58894,8 @@
         "name": "High Point National",
         "series": "SMX",
         "round": 21,
-        "date": "2025-06-19",
-        "endDate": "2025-06-19",
+        "date": "2025-06-14",
+        "endDate": "2025-06-14",
         "location": "Mount Morris",
         "country": "US",
         "region": "US-PA",
@@ -59545,8 +59545,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604779684,
+    "kaiserFantasySchedule": 1796604794568,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604779748
+  "savedAt": 1796604794621
 }
