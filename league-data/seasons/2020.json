@@ -1296,8 +1296,12 @@
         "number": "88",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "88"
+        },
         "raceTeam": "Team PR-MX Just1 Wossner Pelletier Kawasaki",
         "manufacturer": "Kawasaki",
         "hometown": "oh",
@@ -2362,7 +2366,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "HEP Suzuki",
+        "raceTeam": "HEP Motorsports Suzuki",
         "manufacturer": "Suzuki",
         "hometown": "ID",
         "nationality": "US",
@@ -41826,9 +41830,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796673461653,
+    "kaiserFantasyAthletes": 1796673539330,
     "kaiserFantasyTeams": 1796673461654,
     "kaiserFantasyScores": 1796673485201
   },
-  "savedAt": 1796673485602
+  "savedAt": 1796673540064
 }
