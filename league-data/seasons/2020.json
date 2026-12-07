@@ -1578,14 +1578,10 @@
         "id": "8e6ac974-f7c6-4dc9-8f51-a3cf2a8696ea",
         "name": "R.J. Hampshire",
         "number": "24",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "24"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Rockstar Energy Husqvarna Factory Racing",
         "manufacturer": "Husqvarna",
         "hometown": "",
@@ -29728,9 +29724,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660099884,
+    "kaiserFantasyAthletes": 1796660135655,
     "kaiserFantasyTeams": 1796659863858,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660100209
+  "savedAt": 1796660136201
 }
