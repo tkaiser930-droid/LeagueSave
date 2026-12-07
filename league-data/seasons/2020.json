@@ -1119,15 +1119,11 @@
       {
         "id": "e9719f0a-de78-447f-8195-cdbaec3f6cef",
         "name": "Jerry Robin",
-        "number": "77",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "67"
-        },
+        "number": "67",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Fcc Motosports",
         "manufacturer": "Husqvarna",
         "hometown": "MN",
@@ -13691,9 +13687,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656951077,
+    "kaiserFantasyAthletes": 1796656965417,
     "kaiserFantasyTeams": 1796656951077,
     "kaiserFantasyScores": 1796656719507
   },
-  "savedAt": 1796656954916
+  "savedAt": 1796656965634
 }
