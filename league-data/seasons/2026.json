@@ -110,7 +110,7 @@
         "name": "Ai Ogura",
         "number": "79",
         "class": "MotoGP",
-        "raceTeam": "Trackhouse MotoGP Team",
+        "raceTeam": "Superfile Trackhouse MotoGP Team",
         "manufacturer": "Aprilia",
         "nationality": "JP",
         "pointsLeader": false,
@@ -176639,10 +176639,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796685280332,
+    "kaiserFantasyAthletes": 1796685363504,
     "kaiserFantasyTeams": 1796685280334,
     "kaiserFantasySchedule": 1796684967130,
     "kaiserFantasyScores": 1796681430966
   },
-  "savedAt": 1796685295492
+  "savedAt": 1796685371374
 }
