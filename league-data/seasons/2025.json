@@ -4907,6 +4907,44 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "cbdea910-38a0-4fc5-bf1a-03520b5ddcb7",
+        "name": "Wyatt Mattson",
+        "number": "279",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Dream Chasers Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "040d0c4e-e391-4558-abef-86fbc3d0c350",
+        "name": "Blake Gardner",
+        "number": "401",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Nich Cycling, Wilson powersports Yamaha",
+        "manufacturer": "Husqvarna",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -61417,10 +61455,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796607835923,
+    "kaiserFantasyAthletes": 1796607903222,
     "kaiserFantasyTeams": 1796607835924,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796607695063
   },
-  "savedAt": 1796607842837
+  "savedAt": 1796607904772
 }
