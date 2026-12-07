@@ -181394,9 +181394,9 @@
         "id": "0f121220-a081-4231-81ef-04048a347e1e",
         "name": "Valencia",
         "series": "MotoGP",
-        "round": 22,
-        "date": "2026-11-26",
-        "endDate": "2026-11-28",
+        "round": 21,
+        "date": "2026-11-27",
+        "endDate": "2026-11-29",
         "location": "Valencia",
         "country": "ES",
         "region": "ES-VC",
@@ -182267,8 +182267,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687639537,
+    "kaiserFantasySchedule": 1796687653433,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687639669
+  "savedAt": 1796687654504
 }
