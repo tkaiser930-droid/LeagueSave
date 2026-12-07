@@ -485,14 +485,10 @@
         "id": "76c88ca7-6347-41f3-ba8f-99ba0b1e555a",
         "name": "Shane McElrath",
         "number": "12",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "12"
-        },
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy/STAR Racing/Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "",
@@ -12510,9 +12506,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656520987,
+    "kaiserFantasyAthletes": 1796656542408,
     "kaiserFantasyTeams": 1796656520987,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656524262
+  "savedAt": 1796656542597
 }
