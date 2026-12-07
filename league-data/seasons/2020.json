@@ -1076,12 +1076,8 @@
         "number": "258",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [
-          "450"
-        ],
-        "secondaryNumbers": {
-          "450": "83"
-        },
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "MXS, SGB Racing",
         "manufacturer": "Kawasaki",
         "hometown": "",
@@ -13683,9 +13679,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656981693,
+    "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796656981693,
     "kaiserFantasyScores": 1796656719507
   },
-  "savedAt": 1796656984723
+  "savedAt": 1796657008156
 }
