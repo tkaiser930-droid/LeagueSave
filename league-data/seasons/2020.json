@@ -14576,16 +14576,16 @@
       },
       {
         "id": "a40fff49-e6bb-4b87-9d49-1437b58cb51e",
-        "name": "Houston",
+        "name": "San Diego",
         "series": "SMX",
         "eventType": "Supercross",
         "eventTypeDetail": "West",
-        "round": 4,
+        "round": 6,
         "date": "2020-01-31",
         "endDate": "2020-01-31",
-        "location": "NRG Stadium",
+        "location": "Petco Park",
         "country": "US",
-        "region": "US-TX"
+        "region": "US-CA"
       },
       {
         "id": "a1c03673-e178-4b08-8756-3f25010430a5",
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657231487,
+    "kaiserFantasySchedule": 1796657271120,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657231550
+  "savedAt": 1796657271172
 }
