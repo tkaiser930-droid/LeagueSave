@@ -6847,7 +6847,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "",
-        "manufacturer": "",
+        "manufacturer": "Husqvarna",
         "hometown": "on",
         "nationality": "CA",
         "nationalityRegion": "CA-ON",
@@ -148924,10 +148924,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796674816942,
+    "kaiserFantasyAthletes": 1796674847194,
     "kaiserFantasyTeams": 1796674816943,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674846764
+  "savedAt": 1796674853906
 }
