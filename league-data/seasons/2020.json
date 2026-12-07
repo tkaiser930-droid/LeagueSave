@@ -1383,7 +1383,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "Lmx-Racing",
-        "manufacturer": "Kawasaki",
+        "manufacturer": "KTM",
         "hometown": "grand est",
         "nationality": "FR",
         "nationalityRegion": "FR-GES",
@@ -1425,6 +1425,29 @@
         "hometown": "kyushu",
         "nationality": "JP",
         "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "7637e462-4d3e-47a3-bd97-4872aa0eb9ca",
+        "name": "Bryson Gardner",
+        "number": "837",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "837"
+        },
+        "raceTeam": "BWR Engines, LTech, SSI Decals, MX Athletics, Racetech, Bolt Hardware, Lazerstar Lights, Honda Powersports, Rekluse motorsports, Pro Circuit, Lucas Oil, Hoosier Tire, Mika Metals, Dt1 Filters, Works Connection, Acerbis, Ride Engeneering, Dirttricks, Moto Seat, Evan Powersport, Faster USA, Fly Racing, Gaerne, Hungry to win, CP Caprrillo, Freeport Honda, Tubliss, OGIO, Slime Products, Renegade fuel, Slo Painting, Shamrock racing, Flow Vision",
+        "manufacturer": "Honda",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -19678,9 +19701,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796658700604,
+    "kaiserFantasyAthletes": 1796658754776,
     "kaiserFantasyTeams": 1796658700604,
     "kaiserFantasyScores": 1796658723956
   },
-  "savedAt": 1796658724170
+  "savedAt": 1796658755085
 }
