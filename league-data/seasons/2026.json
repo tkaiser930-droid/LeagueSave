@@ -5913,6 +5913,42 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "60239e5e-9104-4097-a777-371fe66e2f53",
+        "name": "Deegan VanVreede",
+        "number": "819",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "wi",
+        "nationality": "US",
+        "nationalityRegion": "US-WI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "a53d23bd-cf27-4fb4-9657-70469f04af0a",
+        "name": "Axel Neff",
+        "number": "959",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Suzuki",
+        "hometown": "pa",
+        "nationality": "US",
+        "nationalityRegion": "US-PA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -128466,10 +128502,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796602474787,
+    "kaiserFantasyAthletes": 1796602560213,
     "kaiserFantasyTeams": 1796602474788,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796602493449
   },
-  "savedAt": 1796602495986
+  "savedAt": 1796602564387
 }
