@@ -621,15 +621,11 @@
       {
         "id": "4a283c58-175f-47d4-a1b9-fe22c45c19dd",
         "name": "Derek Drake",
-        "number": "80",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "57"
-        },
+        "number": "57",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Troy Lee Designs- Red Bull- KTM",
         "manufacturer": "KTM",
         "hometown": "ca",
@@ -12490,9 +12486,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656603213,
+    "kaiserFantasyAthletes": 1796656617988,
     "kaiserFantasyTeams": 1796656603213,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656606003
+  "savedAt": 1796656618232
 }
