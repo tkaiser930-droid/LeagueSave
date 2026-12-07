@@ -970,7 +970,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Allsouth, munn racing, race tech",
+        "raceTeam": "Allsouth, munn racing, Ronnie Prado company, fly racing, race tech",
         "manufacturer": "KTM",
         "hometown": "tx",
         "nationality": "US",
@@ -990,8 +990,8 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "FXR/Chaparral/Honda",
-        "manufacturer": "Honda",
+        "raceTeam": "Gas Monkey Energy/AJE Motorsports/Law Tigers",
+        "manufacturer": "Husqvarna",
         "hometown": "FL",
         "nationality": "US",
         "nationalityRegion": "US-FL",
@@ -1150,8 +1150,8 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Fxr/Chaparral Honda",
-        "manufacturer": "Honda",
+        "raceTeam": "Fcc Motosports",
+        "manufacturer": "Husqvarna",
         "hometown": "MN",
         "nationality": "US",
         "nationalityRegion": "US-MN",
@@ -1739,7 +1739,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "EBR Performance Altus Motorsports KTM Tucker Power Sports",
+        "raceTeam": "Reynard Raceway, EBR Team",
         "manufacturer": "KTM",
         "hometown": "ks",
         "nationality": "US",
@@ -25854,9 +25854,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659399182,
+    "kaiserFantasyAthletes": 1796659563917,
     "kaiserFantasyTeams": 1796659399183,
     "kaiserFantasyScores": 1796659513886
   },
-  "savedAt": 1796659514176
+  "savedAt": 1796659564336
 }
