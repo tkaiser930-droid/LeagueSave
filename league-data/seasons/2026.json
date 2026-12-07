@@ -143669,9 +143669,9 @@
         "id": "f95a8edc-bec2-4f7e-816f-29930fec0e86",
         "name": "Argentina",
         "series": "MXGP",
-        "round": 2,
-        "date": "2026-03-13",
-        "endDate": "2026-03-14",
+        "round": 1,
+        "date": "2026-03-07",
+        "endDate": "2026-03-08",
         "location": "Bariloche",
         "country": "AR",
         "region": "AR-RNE",
@@ -144269,8 +144269,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796603977428,
     "kaiserFantasyTeams": 1796603559680,
-    "kaiserFantasySchedule": 1796537844739,
+    "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796603980156
+  "savedAt": 1796612302358
 }
