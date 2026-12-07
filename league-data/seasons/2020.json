@@ -959,15 +959,11 @@
       {
         "id": "91a74d3a-1ec1-46ed-8807-57860a62c0f2",
         "name": "Justin Starling",
-        "number": "122",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "56"
-        },
+        "number": "56",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Gas Monkey Energy/AJE Motorsports/Law Tigers",
         "manufacturer": "Husqvarna",
         "hometown": "FL",
@@ -13695,9 +13691,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656930952,
+    "kaiserFantasyAthletes": 1796656951077,
     "kaiserFantasyTeams": 1796656930952,
     "kaiserFantasyScores": 1796656719507
   },
-  "savedAt": 1796656934952
+  "savedAt": 1796656951306
 }
