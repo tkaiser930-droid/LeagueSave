@@ -6175,6 +6175,63 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "aee14654-0877-413a-a633-a27ca56893da",
+        "name": "Bryson Raymond",
+        "number": "239",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Raymond Racing",
+        "manufacturer": "GasGas",
+        "hometown": "ga",
+        "nationality": "US",
+        "nationalityRegion": "US-GA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "415ecebf-ee3d-442f-98d9-c31aa99bffde",
+        "name": "Carson Mainquist",
+        "number": "191",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "70fb812b-378d-4f78-a9a5-70280dd520fb",
+        "name": "Kason Little",
+        "number": "991",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -122827,10 +122884,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620791642,
+    "kaiserFantasyAthletes": 1796620940946,
     "kaiserFantasyTeams": 1796620791644,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796620857867
   },
-  "savedAt": 1796620858943
+  "savedAt": 1796620945577
 }
