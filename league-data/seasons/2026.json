@@ -181342,9 +181342,9 @@
         "id": "bc64938b-15b2-4174-93bd-6c1a9299f4c4",
         "name": "Aragon",
         "series": "MotoGP",
-        "round": 16,
-        "date": "2026-09-17",
-        "endDate": "2026-09-19",
+        "round": 13,
+        "date": "2026-08-28",
+        "endDate": "2026-08-30",
         "location": "Aragon",
         "country": "ES",
         "region": "ES-AR",
@@ -182293,8 +182293,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687393416,
+    "kaiserFantasySchedule": 1796687417519,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687393452
+  "savedAt": 1796687417555
 }
