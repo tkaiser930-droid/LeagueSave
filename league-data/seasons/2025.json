@@ -2617,7 +2617,7 @@
       {
         "id": "709bc391-ec6a-406f-9a38-a68e2ff885ed",
         "name": "Brodie Connolly",
-        "number": "144",
+        "number": "788",
         "class": "250",
         "raceTeam": "Quadlock Honda",
         "manufacturer": "Honda",
@@ -2631,7 +2631,8 @@
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {},
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "2ade5bae-e74d-4f82-875f-e4e2d8598e3b",
@@ -6383,6 +6384,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "6d5322cf-cc63-43f8-97a3-d46d7753d3b4",
+        "name": "Mathys Boisrame",
+        "number": "472",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "fougeres, france",
+        "nationality": "FR",
+        "nationalityRegion": "FR-BRE",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "16c85848-b4b2-4289-8a7b-c001799420ae",
+        "name": "Kade Johnson",
+        "number": "903",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Monster Energy Team Green Kawasaki",
+        "manufacturer": "Yamaha",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -133417,10 +133456,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621544884,
+    "kaiserFantasyAthletes": 1796621573056,
     "kaiserFantasyTeams": 1796621366281,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621390941
   },
-  "savedAt": 1796621544927
+  "savedAt": 1796621578250
 }
