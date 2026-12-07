@@ -20,7 +20,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "10a08446-d44c-4a9b-bfc7-63220bf5f51e",
@@ -37,7 +38,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "efb7892d-8647-4172-8943-9e9fd6c4850d",
@@ -54,7 +56,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "d075d513-878a-4816-ace5-738f26705047",
@@ -71,7 +74,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "65e301bc-f81c-4370-9e9b-8c3589827996",
@@ -88,7 +92,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "59f29205-0740-435b-8463-8901479a32ab",
@@ -105,7 +110,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "c509d9b2-1967-4e45-83d2-b89ea4bf4bff",
@@ -122,7 +128,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "6b9275c8-3522-4a41-a499-d555584408c1",
@@ -139,7 +146,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "d89864ca-d3b6-4cec-9cab-b639046cd0dc",
@@ -156,7 +164,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "df21f332-5695-402b-bf8a-df39449ec5d8",
@@ -173,7 +182,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "ab68214e-0c0e-4d31-aa6f-97438b850acd",
@@ -190,7 +200,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "ad863628-27a8-4f8a-9f6a-e09040abb3d0",
@@ -207,7 +218,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "02f56a94-5060-4b4b-9b3c-6c4d7a69a6b8",
@@ -224,7 +236,8 @@
         "primarySeries": "F1",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "d9e29118-b482-4b26-bcb2-c36beb7650d1",
@@ -241,7 +254,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "77aadd20-4631-4dc3-b558-9f570d58d45f",
@@ -258,7 +272,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "c32bf306-6006-44e8-ab0f-d1f426f3d93c",
@@ -275,7 +290,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "48f1d949-ca07-42f1-8f0d-de3b46a334a8",
@@ -292,7 +308,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "84396996-aa8b-44ac-a2d9-d9ba54bbdd3d",
@@ -309,7 +326,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "e3bb0439-4300-4c03-9bae-98644b0e0d8f",
@@ -326,7 +344,8 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
-        "seriesArchived": false
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "9922e0dd-e40c-409d-9c38-6a81ee958e85",
@@ -342,7 +361,9 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "d2f02ae2-b879-4922-afcb-114f3bb5837c",
@@ -358,7 +379,9 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       },
       {
         "id": "78394c3b-b223-4f24-ba09-91ba349d1bd6",
@@ -374,7 +397,9 @@
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false
+        "reigningWorldChampion": false,
+        "seriesArchived": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -16769,9 +16794,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399708659,
     "kaiserFantasySchedule": 1795657988559,
-    "kaiserFantasyAthletes": 1795659186152,
+    "kaiserFantasyAthletes": 1796680932680,
     "kaiserFantasyTeams": 1795659186152,
     "kaiserFantasyScores": 1795659544075
   },
-  "savedAt": 1795659544480
+  "savedAt": 1796680932700
 }
