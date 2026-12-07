@@ -2822,7 +2822,7 @@
         "nationalityRegion": "US-WY",
         "pointsLeader": false,
         "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
+        "reigningTripleCrownChampion": true,
         "reigningWorldChampion": false,
         "seriesArchived": false,
         "reigningMXONChampion": false,
@@ -148924,10 +148924,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796674767613,
+    "kaiserFantasyAthletes": 1796674781808,
     "kaiserFantasyTeams": 1796674767614,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674787650
+  "savedAt": 1796674794854
 }
