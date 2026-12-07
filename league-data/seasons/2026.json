@@ -8398,6 +8398,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "f2f073de-eef3-4934-b13c-1985b3d5bbaf",
+        "name": "Aaron Caballero",
+        "number": "413",
+        "primarySeries": "CAN 450",
+        "class": "CAN 450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Yamaha",
+        "hometown": "ny",
+        "nationality": "US",
+        "nationalityRegion": "US-NY",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -164788,10 +164807,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796679858141,
+    "kaiserFantasyAthletes": 1796679956693,
     "kaiserFantasyTeams": 1796679858143,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796679886539
   },
-  "savedAt": 1796679887509
+  "savedAt": 1796679963162
 }
