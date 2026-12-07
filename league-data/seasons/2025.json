@@ -775,7 +775,7 @@
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
         "nationality": "FR",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "FR-PAC",
@@ -59530,10 +59530,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796525028653,
+    "kaiserFantasyAthletes": 1796604970285,
     "kaiserFantasyTeams": 1796525028654,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604937390
+  "savedAt": 1796604971737
 }
