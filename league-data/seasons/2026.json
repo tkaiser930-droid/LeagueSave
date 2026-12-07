@@ -2338,7 +2338,7 @@
         "name": "Ryder Malinoski",
         "number": "431",
         "class": "250",
-        "raceTeam": "ClubMX Yamaha",
+        "raceTeam": "RWR ClubMX Yamaha",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "nationalityRegion": "US-MN",
@@ -2349,7 +2349,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "759347ee-1c19-4f83-8e3e-6fb596a127ee",
@@ -6109,6 +6111,60 @@
         "hometown": "in",
         "nationality": "US",
         "nationalityRegion": "US-IN",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "8448e1ca-59d5-4be5-b5c4-3517aa5a2490",
+        "name": "Austin Schafer",
+        "number": "236",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "sc",
+        "nationality": "US",
+        "nationalityRegion": "US-SC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "2203b2a2-268b-465e-9528-51c3d90a1d98",
+        "name": "Thor Powell",
+        "number": "335",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "GasGas",
+        "hometown": "hawaii",
+        "nationality": "US",
+        "nationalityRegion": "US-HI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
+      },
+      {
+        "id": "85289af0-f991-496b-ab26-f5c49575688a",
+        "name": "Will Canaguier",
+        "number": "708",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Kawasaki",
+        "hometown": "pa",
+        "nationality": "US",
+        "nationalityRegion": "US-PA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -137235,10 +137291,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796603057467,
+    "kaiserFantasyAthletes": 1796603307115,
     "kaiserFantasyTeams": 1796603057468,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796603148227
   },
-  "savedAt": 1796603149383
+  "savedAt": 1796603311601
 }
