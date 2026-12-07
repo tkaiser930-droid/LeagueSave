@@ -5924,25 +5924,6 @@
         "reigningMXONChampion": false
       },
       {
-        "id": "bce31993-3b0c-454d-bea4-631e133571e0",
-        "name": "Vincent Luhovey",
-        "number": "437",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "Privateer / Independent",
-        "manufacturer": "Kawasaki",
-        "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "reigningMXONChampion": false
-      },
-      {
         "id": "6e0fd78f-88c0-4126-9f49-37d93c46dced",
         "name": "Ashton Arruda",
         "number": "181",
@@ -101164,10 +101145,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796618169151,
+    "kaiserFantasyAthletes": 1796618234629,
     "kaiserFantasyTeams": 1796618169153,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796618181166
   },
-  "savedAt": 1796618185130
+  "savedAt": 1796618237570
 }
