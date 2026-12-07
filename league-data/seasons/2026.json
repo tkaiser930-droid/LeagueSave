@@ -148019,9 +148019,9 @@
         "id": "84bfb89d-0b91-4eed-ab97-8650c5553a0f",
         "name": "Riverglade MX",
         "series": "Triple Crown Series",
-        "round": 6,
-        "date": "2026-07-25",
-        "endDate": "2026-07-25",
+        "round": 5,
+        "date": "2026-07-12",
+        "endDate": "2026-07-12",
         "location": "Moncton",
         "country": "CA",
         "region": "CA-NB",
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674021800,
+    "kaiserFantasySchedule": 1796674046464,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674021857
+  "savedAt": 1796674046503
 }
