@@ -5505,6 +5505,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "5d0e28ea-c8b2-4614-a01c-461ae4286235",
+        "name": "Eddie Norred",
+        "number": "588",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Trinity Motorsports",
+        "manufacturer": "Kawasaki",
+        "hometown": "il",
+        "nationality": "US",
+        "nationalityRegion": "US-IL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -75981,10 +76000,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796610638510,
+    "kaiserFantasyAthletes": 1796610715735,
     "kaiserFantasyTeams": 1796610638511,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796610652221
   },
-  "savedAt": 1796610653174
+  "savedAt": 1796610717944
 }
