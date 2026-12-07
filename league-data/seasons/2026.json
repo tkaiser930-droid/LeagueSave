@@ -181160,9 +181160,9 @@
         "id": "448befa7-41ba-43ec-928f-37fb56fdd629",
         "name": "Qatar",
         "series": "MotoGP",
-        "round": 2,
-        "date": "2026-03-12",
-        "endDate": "2026-03-14",
+        "round": 19,
+        "date": "2026-11-06",
+        "endDate": "2026-11-08",
         "location": "Lusail",
         "country": "QA",
         "region": "QA-ZA",
@@ -182280,8 +182280,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687578162,
+    "kaiserFantasySchedule": 1796687606790,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687578211
+  "savedAt": 1796687606846
 }
