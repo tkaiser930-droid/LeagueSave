@@ -7288,7 +7288,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "",
-        "manufacturer": "",
+        "manufacturer": "KTM",
         "hometown": "on",
         "nationality": "CA",
         "nationalityRegion": "CA-ON",
@@ -148924,10 +148924,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796674781808,
+    "kaiserFantasyAthletes": 1796674816942,
     "kaiserFantasyTeams": 1796674816943,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674832114
+  "savedAt": 1796674832169
 }
