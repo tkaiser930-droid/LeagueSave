@@ -1680,9 +1680,9 @@
       {
         "id": "1b735478-5199-4a17-bb66-7add6f442659",
         "name": "Kayden Minear",
-        "number": "99",
+        "number": "106",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "AU",
         "pointsLeader": false,
@@ -1693,7 +1693,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6688af60-d87f-4bda-afbf-56ce94983e0c",
@@ -3593,8 +3595,8 @@
         "secondaryNumbers": {
           "450": "188"
         },
-        "raceTeam": "Partzilla Rokit Racing",
-        "manufacturer": "Kawasaki",
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "GasGas",
         "hometown": "Danville, VA",
         "nationality": "US",
         "nationalityRegion": "US-VA",
@@ -6044,6 +6046,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "4fc54cef-3b37-4267-bb95-e0e66ef07909",
+        "name": "Bronson McClure",
+        "number": "352",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Gizmo Racing Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "co",
+        "nationality": "US",
+        "nationalityRegion": "US-CO",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "cf2700e2-d8cb-49b3-a9d1-535606c91dbd",
+        "name": "Hayes Edwards",
+        "number": "245",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "EBR SPR RACING",
+        "manufacturer": "Yamaha",
+        "hometown": "tx",
+        "nationality": "US",
+        "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -112313,10 +112353,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620142094,
+    "kaiserFantasyAthletes": 1796620265137,
     "kaiserFantasyTeams": 1796620142095,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796619716050
   },
-  "savedAt": 1796620151873
+  "savedAt": 1796620268505
 }
