@@ -181313,19 +181313,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "d6e4061f-0a26-4bda-956d-08d5fba50089",
-        "name": "Austria",
-        "series": "MotoGP",
-        "round": 15,
-        "date": "2026-09-18",
-        "endDate": "2026-09-20",
-        "location": "Spielberg",
-        "country": "AT",
-        "region": "AT-6",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "d15e4ad4-f30f-467e-a278-f81b8c13f963",
         "name": "San Marino",
         "series": "MotoGP",
@@ -182293,8 +182280,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687468509,
+    "kaiserFantasySchedule": 1796687481118,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687468601
+  "savedAt": 1796687481174
 }
