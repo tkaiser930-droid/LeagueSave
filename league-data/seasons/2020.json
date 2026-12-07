@@ -2511,6 +2511,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "706050f2-50cc-44f4-ab1f-ead8b7bc8c54",
+        "name": "Daniel Herrlein",
+        "number": "393",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "TZR, EVS, Oneal, Arai, Hoosier, 100%, Decal Works",
+        "manufacturer": "KTM",
+        "hometown": "oh",
+        "nationality": "US",
+        "nationalityRegion": "US-OH",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -37976,9 +37995,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796673018479,
+    "kaiserFantasyAthletes": 1796673199175,
     "kaiserFantasyTeams": 1796673018480,
     "kaiserFantasyScores": 1796673039229
   },
-  "savedAt": 1796673039431
+  "savedAt": 1796673199862
 }
