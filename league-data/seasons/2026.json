@@ -177490,9 +177490,9 @@
         "id": "5c4f9345-ced0-4ab8-af64-8bc654413ae1",
         "name": "Italy",
         "series": "MotoGP",
-        "round": 8,
-        "date": "2026-05-28",
-        "endDate": "2026-05-30",
+        "round": 7,
+        "date": "2026-05-29",
+        "endDate": "2026-05-31",
         "location": "Mugello",
         "country": "IT",
         "region": "IT-TOS",
@@ -178545,8 +178545,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796685779796,
     "kaiserFantasyTeams": 1796685418530,
-    "kaiserFantasySchedule": 1796685958776,
+    "kaiserFantasySchedule": 1796686010098,
     "kaiserFantasyScores": 1796685498646
   },
-  "savedAt": 1796685958807
+  "savedAt": 1796686010185
 }
