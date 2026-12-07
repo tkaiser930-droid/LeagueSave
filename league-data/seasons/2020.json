@@ -978,15 +978,11 @@
       {
         "id": "242d2f58-c9bd-4c2c-9e97-c055752ea1cf",
         "name": "Kevin Moranz",
-        "number": "91",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "77"
-        },
+        "number": "77",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Team TPJ/FLY Racing , Monarch Heavy Haul, Letko Cycles, Karcher, EBC Breaks, DSC Construction, Bike Graphix, Mika Metals, FMF, Pirelli, FCR, Team Carey, FLO Motorsports, TZR, TLR Coatings, Moto Seat, Works Connection, Alpinestars, Oakley, Acerbic, OGIO, Pivot Works, Race Tech, Decker Suspension, Yoho, TMI Corp, Moto & Ink, Hoyt Trucking,",
         "manufacturer": "KTM",
         "hometown": "",
@@ -13687,9 +13683,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656965417,
+    "kaiserFantasyAthletes": 1796656981693,
     "kaiserFantasyTeams": 1796656965417,
     "kaiserFantasyScores": 1796656719507
   },
-  "savedAt": 1796656969161
+  "savedAt": 1796656981955
 }
