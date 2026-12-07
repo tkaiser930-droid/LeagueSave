@@ -14251,14 +14251,14 @@
       },
       {
         "id": "8f306974-bcb8-4625-80ac-9b85cfd64823",
-        "name": "San Antonio",
+        "name": "Oakland",
         "series": "SMX",
-        "round": 4,
-        "date": "2020-01-30",
-        "endDate": "2020-01-30",
-        "location": "Alamodome",
+        "round": 5,
+        "date": "2020-02-01",
+        "endDate": "2020-02-01",
+        "location": "RingCentral Coliseum",
         "country": "US",
-        "region": "US-TX",
+        "region": "US-CA",
         "eventType": "Supercross",
         "eventTypeDetail": "West"
       },
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657144855,
+    "kaiserFantasySchedule": 1796657203638,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657144898
+  "savedAt": 1796657203677
 }
