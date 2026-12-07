@@ -181316,9 +181316,9 @@
         "id": "d6e4061f-0a26-4bda-956d-08d5fba50089",
         "name": "Austria",
         "series": "MotoGP",
-        "round": 14,
-        "date": "2026-08-27",
-        "endDate": "2026-08-29",
+        "round": 15,
+        "date": "2026-09-18",
+        "endDate": "2026-09-20",
         "location": "Spielberg",
         "country": "AT",
         "region": "AT-6",
@@ -182293,8 +182293,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687445811,
+    "kaiserFantasySchedule": 1796687468509,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687445846
+  "savedAt": 1796687468601
 }
