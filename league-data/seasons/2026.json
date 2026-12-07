@@ -6430,7 +6430,7 @@
         "manufacturer": "Husqvarna",
         "hometown": "Alphen, Netherlands",
         "nationality": "NL",
-        "nationalityRegion": "",
+        "nationalityRegion": "NL-ZH",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -144663,10 +144663,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796613463514,
+    "kaiserFantasyAthletes": 1796613567126,
     "kaiserFantasyTeams": 1796613463516,
     "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796613489150
+  "savedAt": 1796613572048
 }
