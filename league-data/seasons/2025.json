@@ -6004,6 +6004,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "ca85081d-e92d-422c-a39f-cdc2be435e1c",
+        "name": "Thomas Welch",
+        "number": "376",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Welch Racing",
+        "manufacturer": "Kawasaki",
+        "hometown": "md",
+        "nationality": "US",
+        "nationalityRegion": "US-MD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "66e759fb-6cd9-494c-be6c-8c627883a842",
+        "name": "Austin Cozadd",
+        "number": "512",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "McGinley Clinic Privateer Support Program",
+        "manufacturer": "Yamaha",
+        "hometown": "al",
+        "nationality": "US",
+        "nationalityRegion": "US-AL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -102919,10 +102957,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796618364690,
+    "kaiserFantasyAthletes": 1796618452921,
     "kaiserFantasyTeams": 1796618234630,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796618302590
   },
-  "savedAt": 1796618366313
+  "savedAt": 1796618457173
 }
