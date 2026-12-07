@@ -5330,6 +5330,63 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "7f85a9ce-29ff-443d-8bdf-0c8cdb6ee6b7",
+        "name": "Dare DeMartile",
+        "number": "202",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Beta",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "ef4c40c1-d8a1-4532-aa5d-262cf71f7ee2",
+        "name": "Bryson Gardner",
+        "number": "837",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Beta",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "ba32fa7c-12d3-4614-9039-cd5d2f06881e",
+        "name": "Clayton Tucker",
+        "number": "153",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "PMX Racing Lainer USA Beta",
+        "manufacturer": "Beta",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -70532,10 +70589,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796609671124,
+    "kaiserFantasyAthletes": 1796610117969,
     "kaiserFantasyTeams": 1796609671125,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796609756139
   },
-  "savedAt": 1796609756725
+  "savedAt": 1796610119985
 }
