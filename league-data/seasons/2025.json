@@ -6232,6 +6232,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "6318e629-5b70-4620-a6f4-c9bb08465094",
+        "name": "Jadyn Serles",
+        "number": "951",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Yamaha",
+        "hometown": "wa",
+        "nationality": "US",
+        "nationalityRegion": "US-WA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -126346,10 +126365,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620940946,
+    "kaiserFantasyAthletes": 1796621059584,
     "kaiserFantasyTeams": 1796620940948,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796620997946
   },
-  "savedAt": 1796620998642
+  "savedAt": 1796621064903
 }
