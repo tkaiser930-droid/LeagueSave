@@ -3868,7 +3868,7 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "",
+        "raceTeam": "Williams racing",
         "manufacturer": "Honda",
         "hometown": "",
         "nationality": "US",
@@ -4209,7 +4209,7 @@
           "250": "79"
         },
         "raceTeam": "Privateer / Independent",
-        "manufacturer": "Yamaha",
+        "manufacturer": "Kawasaki",
         "hometown": "OR",
         "nationality": "US",
         "nationalityRegion": "US-OR",
@@ -5018,10 +5018,14 @@
         "number": "401",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "401"
+        },
         "raceTeam": "Nich Cycling, Wilson powersports Yamaha",
-        "manufacturer": "Husqvarna",
+        "manufacturer": "Yamaha",
         "hometown": "ca",
         "nationality": "US",
         "nationalityRegion": "US-CA",
@@ -88592,10 +88596,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796617267157,
+    "kaiserFantasyAthletes": 1796617423477,
     "kaiserFantasyTeams": 1796617267158,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796617362381
   },
-  "savedAt": 1796617362933
+  "savedAt": 1796617426100
 }
