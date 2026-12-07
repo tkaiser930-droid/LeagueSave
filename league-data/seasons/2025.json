@@ -4073,7 +4073,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "Next Level Racing",
-        "manufacturer": "Yamaha",
+        "manufacturer": "Husqvarna",
         "hometown": "california",
         "nationality": "US",
         "nationalityRegion": "US-CA",
@@ -61417,10 +61417,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796607669874,
+    "kaiserFantasyAthletes": 1796607835923,
     "kaiserFantasyTeams": 1796607669875,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796607695063
   },
-  "savedAt": 1796607695758
+  "savedAt": 1796607837419
 }
