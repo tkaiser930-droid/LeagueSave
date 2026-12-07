@@ -181391,19 +181391,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "cf0382d4-2b0a-410b-b82a-7d58c0d54ba1",
-        "name": "Australia",
-        "series": "MotoGP",
-        "round": 21,
-        "date": "2026-11-12",
-        "endDate": "2026-11-14",
-        "location": "Adelaide",
-        "country": "AU",
-        "region": "AU-SA",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "0f121220-a081-4231-81ef-04048a347e1e",
         "name": "Valencia",
         "series": "MotoGP",
@@ -182280,8 +182267,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687630333,
+    "kaiserFantasySchedule": 1796687639537,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687630389
+  "savedAt": 1796687639669
 }
