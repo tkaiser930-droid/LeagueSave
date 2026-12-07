@@ -58942,19 +58942,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "a0a62016-13f4-4fe5-8e61-91748ef0ce99",
-        "name": "Washougal National",
-        "series": "SMX",
-        "round": 25,
-        "date": "2025-07-24",
-        "endDate": "2025-07-24",
-        "location": "Washougal",
-        "country": "US",
-        "region": "US-WA",
-        "eventType": "Motocross",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "aff6c5c9-330e-46d7-ac9b-e0ad266cbe89",
         "name": "Unadilla National",
         "series": "SMX",
@@ -59545,8 +59532,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604827718,
+    "kaiserFantasySchedule": 1796604852175,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604827770
+  "savedAt": 1796604852224
 }
