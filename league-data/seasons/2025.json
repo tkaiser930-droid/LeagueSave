@@ -1966,9 +1966,9 @@
       {
         "id": "f4828a36-44d5-4b01-9585-eb5f38f93844",
         "name": "Caden Dudney",
-        "number": "82",
+        "number": "400",
         "class": "250",
-        "raceTeam": "Monster Energy Star Racing Yamaha",
+        "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
         "pointsLeader": false,
@@ -1979,7 +1979,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "bba8f5a8-9453-4621-9619-e1441d746d6e",
@@ -136908,10 +136910,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621573056,
+    "kaiserFantasyAthletes": 1796621730790,
     "kaiserFantasyTeams": 1796621573058,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621665448
   },
-  "savedAt": 1796621666236
+  "savedAt": 1796621736402
 }
