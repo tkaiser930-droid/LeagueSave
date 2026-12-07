@@ -14403,7 +14403,7 @@
         "country": "US",
         "region": "US-UT",
         "eventType": "Supercross",
-        "eventTypeDetail": "West"
+        "eventTypeDetail": "East"
       },
       {
         "id": "cbd9da5a-9015-4e28-a2bd-d613bb244df7",
@@ -14604,10 +14604,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657796979,
+    "kaiserFantasySchedule": 1796657859679,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657797024
+  "savedAt": 1796657859738
 }
