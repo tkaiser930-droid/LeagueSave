@@ -11849,11 +11849,11 @@
       },
       {
         "id": "cbd9da5a-9015-4e28-a2bd-d613bb244df7",
-        "name": "Salt Lake City",
+        "name": "Salt Lake City 7",
         "series": "SMX",
         "round": 17,
-        "date": "2020-05-15",
-        "endDate": "2020-05-15",
+        "date": "2020-06-21",
+        "endDate": "2020-06-21",
         "location": "Rice-Eccles Stadium",
         "country": "US",
         "region": "US-UT",
@@ -12059,10 +12059,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796327782798,
+    "kaiserFantasySchedule": 1796656006116,
     "kaiserFantasyAthletes": 1796655718122,
     "kaiserFantasyTeams": 1796329594136,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796655913802
+  "savedAt": 1796656006161
 }
