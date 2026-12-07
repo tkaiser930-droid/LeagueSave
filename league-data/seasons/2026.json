@@ -181381,9 +181381,9 @@
         "id": "b8cdbe5e-9f9e-4c58-abfa-3bff41bcd59c",
         "name": "Indonesia",
         "series": "MotoGP",
-        "round": 20,
-        "date": "2026-10-29",
-        "endDate": "2026-10-31",
+        "round": 17,
+        "date": "2026-10-09",
+        "endDate": "2026-10-11",
         "location": "Mandalika",
         "country": "ID",
         "region": "ID-NB",
@@ -182280,8 +182280,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687508091,
+    "kaiserFantasySchedule": 1796687544618,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687508123
+  "savedAt": 1796687544702
 }
