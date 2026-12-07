@@ -2434,7 +2434,7 @@
         "number": "417",
         "class": "450",
         "raceTeam": "ISRT Kawasaki",
-        "manufacturer": "Kawasaki",
+        "manufacturer": "Honda",
         "nationality": "NO",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -85058,10 +85058,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796612031998,
+    "kaiserFantasyAthletes": 1796612044266,
     "kaiserFantasyTeams": 1796611809185,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796611954409
   },
-  "savedAt": 1796612033447
+  "savedAt": 1796612046771
 }
