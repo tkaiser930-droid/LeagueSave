@@ -2413,6 +2413,25 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "02d44dae-86b3-42af-ae68-7c9bde53495f",
+        "name": "Jason Clermont",
+        "number": "817",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "TBD",
+        "manufacturer": "Kawasaki",
+        "hometown": "loire-atlantique",
+        "nationality": "FR",
+        "nationalityRegion": "FR-PDL",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -35016,9 +35035,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796672555804,
+    "kaiserFantasyAthletes": 1796672713003,
     "kaiserFantasyTeams": 1796672128142,
     "kaiserFantasyScores": 1796672167564
   },
-  "savedAt": 1796672556198
+  "savedAt": 1796672713648
 }
