@@ -148033,8 +148033,8 @@
         "name": "MX Deschambault",
         "series": "Triple Crown Series",
         "round": 7,
-        "date": "2026-08-01",
-        "endDate": "2026-08-01",
+        "date": "2026-07-26",
+        "endDate": "2026-07-26",
         "location": "Deschambault",
         "country": "CA",
         "region": "CA-QC",
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674071409,
+    "kaiserFantasySchedule": 1796674093320,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674071465
+  "savedAt": 1796674093377
 }
