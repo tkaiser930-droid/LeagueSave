@@ -6095,6 +6095,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "5f353a21-34cd-4d7d-b6e0-6c683e966898",
+        "name": "Nicholas Hunt",
+        "number": "369",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Werks Triumph Racing",
+        "manufacturer": "Triumph",
+        "hometown": "in",
+        "nationality": "US",
+        "nationalityRegion": "US-IN",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -135538,10 +135556,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796602981200,
+    "kaiserFantasyAthletes": 1796603057467,
     "kaiserFantasyTeams": 1796602981201,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796603008067
   },
-  "savedAt": 1796603008781
+  "savedAt": 1796603061830
 }
