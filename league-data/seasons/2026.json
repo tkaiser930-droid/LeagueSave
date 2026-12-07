@@ -6335,7 +6335,7 @@
         "manufacturer": "Kawasaki",
         "hometown": "boxtel, netherlands",
         "nationality": "NL",
-        "nationalityRegion": "",
+        "nationalityRegion": "NL-NB",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -144663,10 +144663,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796613156688,
+    "kaiserFantasyAthletes": 1796613178356,
     "kaiserFantasyTeams": 1796613156689,
     "kaiserFantasySchedule": 1796612301864,
     "kaiserFantasyScores": 1796603650072
   },
-  "savedAt": 1796613168052
+  "savedAt": 1796613183318
 }
