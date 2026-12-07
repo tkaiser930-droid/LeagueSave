@@ -106493,6 +106493,19 @@
         "location": "Protective Stadium",
         "country": "US",
         "region": "US-AL"
+      },
+      {
+        "id": "6aedc0f6-dc28-4c87-94ee-96ae6777a44d",
+        "name": "St Louis",
+        "series": "SMX",
+        "eventType": "SMX",
+        "eventTypeDetail": "",
+        "round": 30,
+        "date": "2025-09-13",
+        "endDate": "2025-09-13",
+        "location": "The Dome at America's Center",
+        "country": "US",
+        "region": "US-MO"
       }
     ]
   },
@@ -106500,8 +106513,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796618568197,
     "kaiserFantasyTeams": 1796618452922,
-    "kaiserFantasySchedule": 1796618641159,
+    "kaiserFantasySchedule": 1796618690918,
     "kaiserFantasyScores": 1796618543916
   },
-  "savedAt": 1796618641234
+  "savedAt": 1796618690916
 }
