@@ -7419,7 +7419,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "",
-        "manufacturer": "",
+        "manufacturer": "Honda",
         "hometown": "mb",
         "nationality": "CA",
         "nationalityRegion": "CA-MB",
@@ -154139,10 +154139,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796675373328,
+    "kaiserFantasyAthletes": 1796675465754,
     "kaiserFantasyTeams": 1796675373330,
     "kaiserFantasySchedule": 1796674109733,
     "kaiserFantasyScores": 1796675393327
   },
-  "savedAt": 1796675395208
+  "savedAt": 1796675471270
 }
