@@ -3091,8 +3091,12 @@
         "number": "316",
         "class": "250",
         "primarySeries": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "316"
+        },
         "raceTeam": "",
         "manufacturer": "Honda",
         "nationality": "US",
@@ -3102,7 +3106,8 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "e664cb2d-9fb7-4c6d-9333-0967e932006e",
@@ -4078,10 +4083,14 @@
         "number": "667",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "667"
+        },
         "raceTeam": "Independent / Privateer",
-        "manufacturer": "Yamaha",
+        "manufacturer": "Husqvarna",
         "hometown": "Strömnäsbruk, Sweden",
         "nationality": "SE",
         "nationalityRegion": "",
@@ -5821,6 +5830,44 @@
         "hometown": "mi",
         "nationality": "US",
         "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "464b3bfe-db45-4978-8e6c-22665cba31c7",
+        "name": "Ashton Oudman",
+        "number": "480",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Carls Towing, M9 suspension backed Yamaha",
+        "manufacturer": "Yamaha",
+        "hometown": "wa",
+        "nationality": "US",
+        "nationalityRegion": "US-WA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "b2373641-99dd-4233-a89c-b0b6df773ab6",
+        "name": "Jackson Gray",
+        "number": "420",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "The McGinley Clinic Privateer Support Program",
+        "manufacturer": "Triumph",
+        "hometown": "ga",
+        "nationality": "US",
+        "nationalityRegion": "US-GA",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -92144,10 +92191,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796617514940,
+    "kaiserFantasyAthletes": 1796617608359,
     "kaiserFantasyTeams": 1796617514941,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796617526959
   },
-  "savedAt": 1796617533336
+  "savedAt": 1796617611072
 }
