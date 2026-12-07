@@ -2007,7 +2007,7 @@
         "hometown": "",
         "nationality": "DE",
         "nationalityRegion": "DE-TH",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
@@ -2322,8 +2322,8 @@
         "class": "450",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Rock River Yamaha",
-        "manufacturer": "Yamaha",
+        "raceTeam": "Rocky Mountain ATV/MC, KTM, WPS",
+        "manufacturer": "KTM",
         "hometown": "",
         "nationality": "US",
         "nationalityRegion": "US-MO",
@@ -2525,6 +2525,48 @@
         "hometown": "oh",
         "nationality": "US",
         "nationalityRegion": "US-OH",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "0bf98d63-87b3-4aea-9161-57f018de2f98",
+        "name": "Ryan Sipes",
+        "number": "91",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Red Bull, Leatt, KTM",
+        "manufacturer": "KTM",
+        "hometown": "ky",
+        "nationality": "US",
+        "nationalityRegion": "US-KY",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "e2a5f83a-03ce-4b6a-bafe-eb9edfa1a2e2",
+        "name": "Henry Miller",
+        "number": "53",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "48"
+        },
+        "raceTeam": "Stussy construction, FXR, Owens locker plant, Paul mundt, 6D, EKS goggles, Forma boots, Twin Air, EVS, Dirt Tricks, Works Connection, Hoosier Tires, Rekluse, Guts seats, Defy graphics, Cycra, TJ’s cycles, TM design works, Odi, Blud Lubricants",
+        "manufacturer": "KTM",
+        "hometown": "Rochester, MN",
+        "nationality": "US",
+        "nationalityRegion": "US-MN",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -38947,9 +38989,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796673199175,
+    "kaiserFantasyAthletes": 1796673271944,
     "kaiserFantasyTeams": 1796673199177,
     "kaiserFantasyScores": 1796673208176
   },
-  "savedAt": 1796673210615
+  "savedAt": 1796673272654
 }
