@@ -147964,19 +147964,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "ef2eefc8-c518-421a-96c0-58ee652a9cd3",
-        "name": "Wild Rose MX",
-        "series": "Triple Crown Series",
-        "round": 1,
-        "date": "2026-06-13",
-        "endDate": "2026-06-13",
-        "location": "Calgary",
-        "country": "CA",
-        "region": "CA-AB",
-        "eventType": "Stage 1",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "c8486786-1b93-4e95-b8c7-40a399584519",
         "name": "Prarie Hill MX",
         "series": "Triple Crown Series",
@@ -148307,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796612301864,
+    "kaiserFantasySchedule": 1796673940367,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796660568639
+  "savedAt": 1796673940425
 }
