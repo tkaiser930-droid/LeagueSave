@@ -106506,6 +106506,19 @@
         "location": "The Dome at America's Center",
         "country": "US",
         "region": "US-MO"
+      },
+      {
+        "id": "046b6a01-67fa-47df-a745-a197642779a2",
+        "name": "Las Vegas",
+        "series": "SMX",
+        "eventType": "SMX",
+        "eventTypeDetail": "",
+        "round": 31,
+        "date": "2025-09-20",
+        "endDate": "2025-09-20",
+        "location": "The Strip at Las Vegas Motor Speedway",
+        "country": "US",
+        "region": "US-NV"
       }
     ]
   },
@@ -106513,8 +106526,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796618568197,
     "kaiserFantasyTeams": 1796618452922,
-    "kaiserFantasySchedule": 1796618690918,
+    "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796618543916
   },
-  "savedAt": 1796618690916
+  "savedAt": 1796618738933
 }
