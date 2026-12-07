@@ -148046,8 +148046,8 @@
         "name": "Walton MX",
         "series": "Triple Crown Series",
         "round": 8,
-        "date": "2026-08-15",
-        "endDate": "2026-08-15",
+        "date": "2026-08-16",
+        "endDate": "2026-08-16",
         "location": "Walton",
         "country": "CA",
         "region": "CA-ON",
@@ -148294,8 +148294,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796660568459,
     "kaiserFantasyTeams": 1796613705761,
-    "kaiserFantasySchedule": 1796674093320,
+    "kaiserFantasySchedule": 1796674103144,
     "kaiserFantasyScores": 1796613805466
   },
-  "savedAt": 1796674093377
+  "savedAt": 1796674103192
 }
