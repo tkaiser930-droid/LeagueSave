@@ -5590,25 +5590,6 @@
         "reigningMXONChampion": false
       },
       {
-        "id": "ff84a350-a7c0-4f41-8109-da1f7e3cdbe0",
-        "name": "Cornelius Tøndel",
-        "number": "417",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
-        "raceTeam": "",
-        "manufacturer": "Honda",
-        "hometown": "",
-        "nationality": "",
-        "nationalityRegion": "",
-        "pointsLeader": false,
-        "reigningSMXChampion": false,
-        "reigningTripleCrownChampion": false,
-        "reigningWorldChampion": false,
-        "reigningMXONChampion": false
-      },
-      {
         "id": "bce01bdd-c41a-4314-a0fc-5de9c01607aa",
         "name": "Josh Toth",
         "number": "206",
@@ -85065,10 +85046,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796611706203,
+    "kaiserFantasyAthletes": 1796611809184,
     "kaiserFantasyTeams": 1796611706204,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796611779897
   },
-  "savedAt": 1796611780487
+  "savedAt": 1796611811691
 }
