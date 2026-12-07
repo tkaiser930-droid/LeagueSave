@@ -1210,7 +1210,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Nuclear blast, Rockwell, Yamaha",
+        "raceTeam": "team solitaire, nuclear blast, rockwell, yamaha motor corp., mxculture, leatt, arai, ravencrest tactical, techonedesigns, flo motorsports, dunlop, guts racing, odi, maximausa, profilter, rekluse_motorsports, tmdesignworks, motool, sampson racing radios, acerbis, ride engineering, puppy luv toys, fcpracing, bloxmotox, racetech engines, dirtbikesforpresident, alteredind, worksconnection, rjerky_",
         "manufacturer": "Yamaha",
         "hometown": "",
         "nationality": "US",
@@ -1411,7 +1411,7 @@
         "secondarySeries": [],
         "secondaryNumbers": {},
         "raceTeam": "Cheyenneharmon.com/Maxim Honda, A+telecom/Integrity parking management/O’ne",
-        "manufacturer": "Honda",
+        "manufacturer": "Kawasaki",
         "hometown": "tx",
         "nationality": "US",
         "nationalityRegion": "US-TX",
@@ -1843,6 +1843,29 @@
         "hometown": "tx",
         "nationality": "US",
         "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "a3cbe2ca-f956-425a-941a-12f755d0ed65",
+        "name": "Hunter Lawrence",
+        "number": "96",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "35"
+        },
+        "raceTeam": "Factory Connection Geico Honda racing team",
+        "manufacturer": "Honda",
+        "hometown": "",
+        "nationality": "AU",
+        "nationalityRegion": "AU-QLD",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -27763,9 +27786,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659735194,
+    "kaiserFantasyAthletes": 1796659762443,
     "kaiserFantasyTeams": 1796659735195,
     "kaiserFantasyScores": 1796659647342
   },
-  "savedAt": 1796659740760
+  "savedAt": 1796659762888
 }
