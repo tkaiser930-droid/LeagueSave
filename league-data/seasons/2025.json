@@ -106353,16 +106353,16 @@
       },
       {
         "id": "f4da7f5d-22fb-448d-a801-4a240ae7a51f",
-        "name": "Columbus",
+        "name": "Charlotte",
         "series": "SMX",
         "eventType": "SMX",
         "eventTypeDetail": "",
         "round": 29,
-        "date": "2025-09-12",
-        "endDate": "2025-09-12",
-        "location": "Historic Crew Stadium",
+        "date": "2025-09-06",
+        "endDate": "2025-09-06",
+        "location": "zMAX Dragway",
         "country": "US",
-        "region": "US-OH"
+        "region": "US-NC"
       },
       {
         "id": "fd6790ae-82a7-4f9f-a283-1c9957709ac1",
@@ -106500,8 +106500,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796618568197,
     "kaiserFantasyTeams": 1796618452922,
-    "kaiserFantasySchedule": 1796604937341,
+    "kaiserFantasySchedule": 1796618641159,
     "kaiserFantasyScores": 1796618543916
   },
-  "savedAt": 1796618570202
+  "savedAt": 1796618641234
 }
