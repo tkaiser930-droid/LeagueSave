@@ -526,15 +526,11 @@
       {
         "id": "8573165f-0213-49a8-8a2e-64d04715a304",
         "name": "Dylan Ferrandis",
-        "number": "14",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "1W"
-        },
+        "number": "1W",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Monster Energy/Star Racing/Yamaha",
         "manufacturer": "Yamaha",
         "hometown": "Avignon, France",
@@ -12514,9 +12510,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656438021,
+    "kaiserFantasyAthletes": 1796656453895,
     "kaiserFantasyTeams": 1796656438021,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656441325
+  "savedAt": 1796656454103
 }
