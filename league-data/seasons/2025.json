@@ -2957,7 +2957,7 @@
         "reigningWorldChampion": false,
         "seriesArchived": false,
         "secondaryNumbers": {
-          "450": "83"
+          "450": "148"
         },
         "hometown": "",
         "reigningMXONChampion": false
@@ -3294,8 +3294,12 @@
         "number": "483",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "483"
+        },
         "raceTeam": "Life of a Privateer",
         "manufacturer": "Yamaha",
         "hometown": "Vineland, NJ",
@@ -4673,8 +4677,12 @@
         "number": "489",
         "primarySeries": "250",
         "class": "250",
-        "secondarySeries": [],
-        "secondaryNumbers": {},
+        "secondarySeries": [
+          "450"
+        ],
+        "secondaryNumbers": {
+          "450": "489"
+        },
         "raceTeam": "Independent / Privateer",
         "manufacturer": "Kawasaki",
         "hometown": "NJ",
@@ -5538,6 +5546,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "939e40b5-5653-411b-98ac-ec14dfb68284",
+        "name": "Trevin Nelson",
+        "number": "112",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Nelson Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "nc",
+        "nationality": "US",
+        "nationalityRegion": "US-NC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "5b9003d4-2541-4baf-a5ab-98f9a393b9dd",
+        "name": "Jeffrey Walker",
+        "number": "841",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Walker Motorsports",
+        "manufacturer": "KTM",
+        "hometown": "mi",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -77770,10 +77816,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796611152188,
+    "kaiserFantasyAthletes": 1796611404554,
     "kaiserFantasyTeams": 1796610715736,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796610727641
   },
-  "savedAt": 1796611153581
+  "savedAt": 1796611407059
 }
