@@ -1496,7 +1496,7 @@
       {
         "id": "c5418e6a-fd55-4408-b718-c086ce0cbc1e",
         "name": "Chase Sexton",
-        "number": "4",
+        "number": "1",
         "class": "450",
         "raceTeam": "Red Bull KTM Factory Racing",
         "manufacturer": "KTM",
@@ -66998,10 +66998,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796609001928,
+    "kaiserFantasyAthletes": 1796609011844,
     "kaiserFantasyTeams": 1796608910906,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796608889202
   },
-  "savedAt": 1796609002994
+  "savedAt": 1796609013755
 }
