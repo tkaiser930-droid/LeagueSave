@@ -58881,8 +58881,8 @@
         "name": "Thunder Valley National",
         "series": "SMX",
         "round": 20,
-        "date": "2025-06-12",
-        "endDate": "2025-06-12",
+        "date": "2025-06-07",
+        "endDate": "2025-06-07",
         "location": "Lakewood",
         "country": "US",
         "region": "US-CO",
@@ -59545,8 +59545,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604765094,
+    "kaiserFantasySchedule": 1796604779684,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604765156
+  "savedAt": 1796604779748
 }
