@@ -11839,8 +11839,8 @@
         "name": "Salt Lake City 6",
         "series": "SMX",
         "round": 16,
-        "date": "2020-05-08",
-        "endDate": "2020-05-08",
+        "date": "2020-06-17",
+        "endDate": "2020-06-17",
         "location": "Rice-Eccles Stadium",
         "country": "US",
         "region": "US-UT",
@@ -12059,10 +12059,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796656081610,
+    "kaiserFantasySchedule": 1796656115349,
     "kaiserFantasyAthletes": 1796655718122,
     "kaiserFantasyTeams": 1796329594136,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656081654
+  "savedAt": 1796656115383
 }
