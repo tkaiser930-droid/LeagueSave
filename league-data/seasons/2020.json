@@ -14318,9 +14318,9 @@
         "id": "54130647-bb17-4274-b950-ed6b948ee707",
         "name": "Daytona",
         "series": "SMX",
-        "round": 9,
-        "date": "2020-03-06",
-        "endDate": "2020-03-06",
+        "round": 10,
+        "date": "2020-03-07",
+        "endDate": "2020-03-07",
         "location": "Daytona International Speedway",
         "country": "US",
         "region": "US-FL",
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657562639,
+    "kaiserFantasySchedule": 1796657591059,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657562724
+  "savedAt": 1796657591102
 }
