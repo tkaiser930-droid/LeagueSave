@@ -181183,19 +181183,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "ec2f542f-91c9-4d6a-a2fd-93aef6f61d4b",
-        "name": "Argentina",
-        "series": "MotoGP",
-        "round": 4,
-        "date": "2026-04-09",
-        "endDate": "2026-04-11",
-        "location": "Buenos Aires",
-        "country": "AR",
-        "region": "AR-CABA",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "1b4f89ba-9a2b-4e96-81eb-0a9807930424",
         "name": "United States",
         "series": "MotoGP",
@@ -182267,8 +182254,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687653433,
+    "kaiserFantasySchedule": 1796687661619,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687654504
+  "savedAt": 1796687664543
 }
