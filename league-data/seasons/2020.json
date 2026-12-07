@@ -902,15 +902,11 @@
       {
         "id": "ecf7d3cc-9a28-4100-97c9-8b50457614be",
         "name": "Lorenzo Locurcio",
-        "number": "50",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "47"
-        },
+        "number": "47",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "TEAM PR-MX",
         "manufacturer": "Kawasaki",
         "hometown": "Valencia, Venezuela",
@@ -13699,9 +13695,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656894674,
+    "kaiserFantasyAthletes": 1796656930952,
     "kaiserFantasyTeams": 1796656894675,
     "kaiserFantasyScores": 1796656719507
   },
-  "savedAt": 1796656897993
+  "savedAt": 1796656931184
 }
