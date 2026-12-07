@@ -6464,6 +6464,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "3220680f-b51a-4617-ae56-7ad88dc0ee27",
+        "name": "Cole Zeller",
+        "number": "539",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Husqvarna",
+        "hometown": "ca",
+        "nationality": "US",
+        "nationalityRegion": "US-CA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -142126,10 +142145,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621906962,
+    "kaiserFantasyAthletes": 1796621980893,
     "kaiserFantasyTeams": 1796621906964,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621931045
   },
-  "savedAt": 1796621931942
+  "savedAt": 1796621986780
 }
