@@ -10,8 +10,8 @@
         "name": "Francesco Bagnaia",
         "number": "63",
         "class": "MotoGP",
-        "raceTeam": "Aprilia Racing",
-        "manufacturer": "Aprilia",
+        "raceTeam": "Ducati Lenovo Team",
+        "manufacturer": "Ducati",
         "nationality": "IT",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -21,7 +21,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "6a835e2f-35e9-4f77-b7c8-e86f6a292f10",
@@ -39,7 +41,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "aa0a297c-04a3-4dd6-bcd6-59a36d8a86d1",
@@ -49,7 +53,7 @@
         "raceTeam": "Ducati Lenovo Team",
         "manufacturer": "Ducati",
         "nationality": "ES",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": true,
         "nationalityRegion": "ES-CT",
@@ -57,15 +61,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "5ecfc4cb-649a-4aaf-8172-12ac849f4f79",
         "name": "Pedro Acosta",
         "number": "37",
         "class": "MotoGP",
-        "raceTeam": "Ducati Lenovo Team",
-        "manufacturer": "Ducati",
+        "raceTeam": "Red Bull KTM Factory Racing",
+        "manufacturer": "KTM",
         "nationality": "ES",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -75,15 +81,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "2fa4cef2-4873-4dab-afe2-aeb7970d9ee7",
         "name": "Jorge Martin",
         "number": "89",
         "class": "MotoGP",
-        "raceTeam": "Monster Energy Yamaha MotoGP",
-        "manufacturer": "Yamaha",
+        "raceTeam": "Aprilia Racing",
+        "manufacturer": "Aprilia",
         "nationality": "ES",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -93,15 +101,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "1f6e921e-1087-48fa-9bef-8ef6dac4fa38",
         "name": "Ai Ogura",
         "number": "79",
         "class": "MotoGP",
-        "raceTeam": "Monster Energy Yamaha MotoGP",
-        "manufacturer": "Yamaha",
+        "raceTeam": "Trackhouse MotoGP Team",
+        "manufacturer": "Aprilia",
         "nationality": "JP",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -111,15 +121,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "2ae6b714-86b2-4fec-a734-30af8d784385",
         "name": "Joan Mir",
         "number": "36",
         "class": "MotoGP",
-        "raceTeam": "BK8 Gresini Racing MotoGP",
-        "manufacturer": "Ducati",
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
         "nationality": "ES",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -129,7 +141,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "2d31a12f-33db-44a0-9663-c49e9a92e1a1",
@@ -154,8 +168,8 @@
         "name": "Alex Marquez",
         "number": "73",
         "class": "MotoGP",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
+        "raceTeam": "BK8 Gresini Racing MotoGP",
+        "manufacturer": "Ducati",
         "nationality": "ES",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -165,15 +179,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "31dbb2c0-e083-41db-82fd-7115841f3f09",
         "name": "Fabio DI Giannantonio",
         "number": "49",
         "class": "MotoGP",
-        "raceTeam": "Red Bull KTM Factory Racing",
-        "manufacturer": "KTM",
+        "raceTeam": "Pertamina Enduro VR46 Racing Team",
+        "manufacturer": "Ducati",
         "nationality": "IT",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -183,15 +199,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "1e4dbb13-dac2-454d-8015-57aceb6b49bf",
         "name": "Fabio Quartararo",
         "number": "20",
         "class": "MotoGP",
-        "raceTeam": "Honda HRC Castrol",
-        "manufacturer": "Honda",
+        "raceTeam": "Monster Energy Yamaha MotoGP Team",
+        "manufacturer": "Yamaha",
         "nationality": "FR",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -201,14 +219,16 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "f3d8f8bf-f380-4490-9330-5f5740156e41",
         "name": "Diogo Moreira",
         "number": "11",
         "class": "MotoGP",
-        "raceTeam": "Honda HRC Castrol",
+        "raceTeam": "Pro Honda LCR",
         "manufacturer": "Honda",
         "nationality": "BR",
         "pointsLeader": false,
@@ -219,7 +239,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "769784ce-9d80-4be8-af94-1be5c0578e48",
@@ -237,7 +259,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "14f1802a-ea0c-4e0b-95e5-a9a503d27523",
@@ -262,7 +286,7 @@
         "name": "Raul Fernandez",
         "number": "25",
         "class": "MotoGP",
-        "raceTeam": "Superfile Trackhouse MotoGP Team",
+        "raceTeam": "Trackhouse MotoGP Team",
         "manufacturer": "Aprilia",
         "nationality": "ES",
         "pointsLeader": false,
@@ -273,15 +297,17 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "278a5a8b-83cd-459f-9685-a789aad07892",
         "name": "Enea Bastianini",
         "number": "23",
         "class": "MotoGP",
-        "raceTeam": "Superfile Trackhouse MotoGP Team",
-        "manufacturer": "Aprilia",
+        "raceTeam": "Red Bull KTM Tech3",
+        "manufacturer": "KTM",
         "nationality": "IT",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -291,7 +317,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "c311372d-c940-4f10-bbb0-c8d62114a1e4",
@@ -316,8 +344,8 @@
         "name": "Luca Marini",
         "number": "10",
         "class": "MotoGP",
-        "raceTeam": "Red Bull KTM Tech3",
-        "manufacturer": "KTM",
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
         "nationality": "IT",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -327,7 +355,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "f4d5f88a-2e98-44a5-8b1d-69d56cb51999",
@@ -381,7 +411,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "f8397e58-c2ff-456d-a90b-6688d84ac646",
@@ -8820,6 +8852,120 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "68dd21a4-ef11-42d6-bf60-d0a120329489",
+        "name": "Brad Binder",
+        "number": "33",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Red Bull KTM Factory Racing",
+        "manufacturer": "KTM",
+        "hometown": "gauteng",
+        "nationality": "ZA",
+        "nationalityRegion": "ZA-GP",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "4f96b082-0992-49cf-ad51-a863281e9201",
+        "name": "Franco Morbidelli",
+        "number": "21",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Pertamina Enduro VR46 Racing Team",
+        "manufacturer": "Ducati",
+        "hometown": "marche",
+        "nationality": "IT",
+        "nationalityRegion": "IT-MAR",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "998e60e6-677c-4f35-b1fc-d53ef5625d9f",
+        "name": "Jack Miller",
+        "number": "43",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Prima Pramac Yamaha MotoGP",
+        "manufacturer": "Yamaha",
+        "hometown": "queensland",
+        "nationality": "AU",
+        "nationalityRegion": "AU-QLD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "dbec0523-6eea-4516-901c-3425e331423d",
+        "name": "Alex Rins",
+        "number": "42",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Monster Energy Yamaha MotoGP Team",
+        "manufacturer": "Yamaha",
+        "hometown": "catalonia",
+        "nationality": "ES",
+        "nationalityRegion": "ES-CT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "11599a4c-1c43-438d-9129-e35d92a62ebc",
+        "name": "Maverick Viñales",
+        "number": "12",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Red Bull KTM Tech3",
+        "manufacturer": "KTM",
+        "hometown": "catalonia",
+        "nationality": "ES",
+        "nationalityRegion": "ES-CT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "1f95791a-5d61-42c1-8ce9-24b3e44dc1ab",
+        "name": "Michele Pirro",
+        "number": "51",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "BK8 Gresini Racing MotoGP",
+        "manufacturer": "Ducati",
+        "hometown": "apulia",
+        "nationality": "IT",
+        "nationalityRegion": "IT-PUG",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -176493,10 +176639,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796681625676,
+    "kaiserFantasyAthletes": 1796685280332,
     "kaiserFantasyTeams": 1796681342699,
     "kaiserFantasySchedule": 1796684967130,
     "kaiserFantasyScores": 1796681430966
   },
-  "savedAt": 1796684967167
+  "savedAt": 1796685288056
 }
