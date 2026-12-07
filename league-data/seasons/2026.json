@@ -8972,6 +8972,44 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "36d9dc87-5326-4714-8c1d-ffd79bb37f7b",
+        "name": "Augusto Fernandez",
+        "number": "47",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Yamaha Factory Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "balearic islands",
+        "nationality": "ES",
+        "nationalityRegion": "ES-IB",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "f5bf6f60-de44-4615-9f4a-3c5ba1425ee0",
+        "name": "Lorenzo Savadori",
+        "number": "32",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Aprilia Racing",
+        "manufacturer": "Aprilia",
+        "hometown": "emilia-romagna",
+        "nationality": "IT",
+        "nationalityRegion": "IT-EMR",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -182253,10 +182291,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796686254409,
+    "kaiserFantasyAthletes": 1796686987235,
     "kaiserFantasyTeams": 1796686254410,
     "kaiserFantasySchedule": 1796686010098,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796686326702
+  "savedAt": 1796686994963
 }
