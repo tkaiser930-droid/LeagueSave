@@ -58906,9 +58906,9 @@
         "id": "589f9f25-0309-4fbe-89f1-c4c63ba7db3d",
         "name": "Redbud National",
         "series": "SMX",
-        "round": 22,
-        "date": "2025-07-03",
-        "endDate": "2025-07-03",
+        "round": 23,
+        "date": "2025-07-05",
+        "endDate": "2025-07-05",
         "location": "Buchanan",
         "country": "US",
         "region": "US-MI",
@@ -59545,8 +59545,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604815058,
+    "kaiserFantasySchedule": 1796604827718,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604815191
+  "savedAt": 1796604827770
 }
