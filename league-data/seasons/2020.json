@@ -465,15 +465,11 @@
       {
         "id": "0ed3fefe-3905-4784-a492-06c0fe2fe304",
         "name": "Chase Sexton",
-        "number": "4",
-        "primarySeries": "450",
-        "class": "450",
-        "secondarySeries": [
-          "250"
-        ],
-        "secondaryNumbers": {
-          "250": "1E"
-        },
+        "number": "1E",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
         "raceTeam": "Geico Honda",
         "manufacturer": "Honda",
         "hometown": "",
@@ -12518,9 +12514,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796656191256,
-    "kaiserFantasyAthletes": 1796656396600,
+    "kaiserFantasyAthletes": 1796656438021,
     "kaiserFantasyTeams": 1796656396601,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656400680
+  "savedAt": 1796656438251
 }
