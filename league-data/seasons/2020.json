@@ -1793,7 +1793,7 @@
       {
         "id": "68b113ef-52ac-46a8-9776-41766fc0a302",
         "name": "Grant Harlan",
-        "number": "67",
+        "number": "349",
         "primarySeries": "450",
         "class": "450",
         "secondarySeries": [
@@ -29716,9 +29716,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796660208602,
+    "kaiserFantasyAthletes": 1796660218439,
     "kaiserFantasyTeams": 1796660208603,
     "kaiserFantasyScores": 1796659877561
   },
-  "savedAt": 1796660213667
+  "savedAt": 1796660218947
 }
