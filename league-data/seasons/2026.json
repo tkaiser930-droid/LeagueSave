@@ -8981,7 +8981,7 @@
         "class": "MotoGP",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "Monster Energy Yamaha Factory Racing",
+        "raceTeam": "Monster Energy Yamaha MotoGP Team",
         "manufacturer": "Yamaha",
         "hometown": "balearic islands",
         "nationality": "ES",
@@ -182291,10 +182291,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796687027473,
+    "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
     "kaiserFantasySchedule": 1796686010098,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687059546
+  "savedAt": 1796687059575
 }
