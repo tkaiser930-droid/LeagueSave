@@ -14290,14 +14290,14 @@
       },
       {
         "id": "cdc7cb7b-f19c-4b8d-816c-48d8a0a8d545",
-        "name": "Detroit",
+        "name": "Atlanta",
         "series": "SMX",
-        "round": 7,
-        "date": "2020-02-20",
-        "endDate": "2020-02-20",
-        "location": "Ford Field",
+        "round": 9,
+        "date": "2020-02-29",
+        "endDate": "2020-02-29",
+        "location": "Mercedes Benz Stadium",
         "country": "US",
-        "region": "US-MI",
+        "region": "US-GA",
         "eventType": "Supercross",
         "eventTypeDetail": "East"
       },
@@ -14617,10 +14617,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657497354,
+    "kaiserFantasySchedule": 1796657562639,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657497415
+  "savedAt": 1796657562724
 }
