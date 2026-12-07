@@ -2822,9 +2822,9 @@
       {
         "id": "b8466000-0372-4c09-8979-ab8f5c4cf24d",
         "name": "Jalek Swoll",
-        "number": "56",
+        "number": "22",
         "class": "250",
-        "raceTeam": "Triumph Factory Racing",
+        "raceTeam": "5.11 Triumph Racing Factory Team",
         "manufacturer": "Triumph",
         "nationality": "US",
         "pointsLeader": false,
@@ -3147,7 +3147,7 @@
         "primarySeries": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "",
+        "raceTeam": "Independent / Privateer",
         "manufacturer": "KTM",
         "nationality": "US",
         "nationalityRegion": "US-FL",
@@ -3156,7 +3156,8 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "hometown": ""
       },
       {
         "id": "d786cd63-4322-4344-8c8a-c95304c20146",
@@ -3571,7 +3572,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "The Dirt Legal DBD Racing WMR KTM",
+        "raceTeam": "The Dirt Legal DBDRacing WMR KTM Team",
         "manufacturer": "KTM",
         "hometown": "Eagle, MI",
         "nationality": "US",
@@ -6086,6 +6087,48 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "ed66575a-0359-4372-be29-4ec0289c2e7d",
+        "name": "Reid Taylor",
+        "number": "186",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Privateer / Independent",
+        "manufacturer": "Yamaha",
+        "hometown": "• New South Wales, Australia",
+        "nationality": "AU",
+        "nationalityRegion": "AU-NSW",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "a83d6420-946f-40fe-91e2-94d710f0c084",
+        "name": "Aidan Dickens",
+        "number": "151",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [
+          "250"
+        ],
+        "secondaryNumbers": {
+          "250": "151"
+        },
+        "raceTeam": "Bon Air Exteriors Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "va",
+        "nationality": "US",
+        "nationalityRegion": "US-VA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -115812,10 +115855,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796620528342,
+    "kaiserFantasyAthletes": 1796620628897,
     "kaiserFantasyTeams": 1796620528343,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796620323791
   },
-  "savedAt": 1796620537417
+  "savedAt": 1796620633425
 }
