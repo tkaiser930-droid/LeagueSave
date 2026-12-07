@@ -2011,7 +2011,7 @@
         "raceTeam": "Monster Energy Yamaha Star Racing",
         "manufacturer": "Yamaha",
         "nationality": "US",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": true,
         "reigningWorldChampion": false,
         "nationalityRegion": "US-CA",
@@ -63189,10 +63189,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796608303168,
+    "kaiserFantasyAthletes": 1796608405944,
     "kaiserFantasyTeams": 1796607903223,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796607916231
   },
-  "savedAt": 1796608304111
+  "savedAt": 1796608407717
 }
