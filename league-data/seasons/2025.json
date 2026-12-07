@@ -58868,8 +58868,8 @@
         "name": "Hangtown Classic",
         "series": "SMX",
         "round": 19,
-        "date": "2025-06-05",
-        "endDate": "2025-06-05",
+        "date": "2025-05-31",
+        "endDate": "2025-05-31",
         "location": "Sacramento",
         "country": "US",
         "region": "US-CA",
@@ -59545,8 +59545,8 @@
     "kaiserFantasyDraftSettings": 1795399526096,
     "kaiserFantasyAthletes": 1796525028653,
     "kaiserFantasyTeams": 1796525028654,
-    "kaiserFantasySchedule": 1796604743436,
+    "kaiserFantasySchedule": 1796604765094,
     "kaiserFantasyScores": 1796525315611
   },
-  "savedAt": 1796604743482
+  "savedAt": 1796604765156
 }
