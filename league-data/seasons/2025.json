@@ -5216,6 +5216,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "6cdc9053-2000-4d01-98f7-1fd67e8c9068",
+        "name": "Gavin Brough",
+        "number": "670",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Grassroots MX",
+        "manufacturer": "Honda",
+        "hometown": "ut",
+        "nationality": "US",
+        "nationalityRegion": "US-UT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -65209,10 +65228,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796608747119,
+    "kaiserFantasyAthletes": 1796608880718,
     "kaiserFantasyTeams": 1796608747121,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796608769472
   },
-  "savedAt": 1796608770467
+  "savedAt": 1796608882500
 }
