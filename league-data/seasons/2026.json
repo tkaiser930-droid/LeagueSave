@@ -175350,8 +175350,8 @@
         "name": "Thailand",
         "series": "MotoGP",
         "round": 1,
-        "date": "2026-03-05",
-        "endDate": "2026-03-07",
+        "date": "2026-02-27",
+        "endDate": "2026-03-01",
         "location": "Buriram",
         "country": "TH",
         "region": "TH-31",
@@ -176495,8 +176495,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796681625676,
     "kaiserFantasyTeams": 1796681342699,
-    "kaiserFantasySchedule": 1796674109733,
+    "kaiserFantasySchedule": 1796684967130,
     "kaiserFantasyScores": 1796681430966
   },
-  "savedAt": 1796681629506
+  "savedAt": 1796684967167
 }
