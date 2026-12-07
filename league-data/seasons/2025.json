@@ -5807,6 +5807,25 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "f4388716-9861-46a0-b42a-49cb860eb3ee",
+        "name": "Christopher Blackmer",
+        "number": "573",
+        "primarySeries": "450",
+        "class": "450",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "CCR Racing",
+        "manufacturer": "Yamaha",
+        "hometown": "mi",
+        "nationality": "US",
+        "nationalityRegion": "US-MI",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -90361,10 +90380,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796617423477,
+    "kaiserFantasyAthletes": 1796617514940,
     "kaiserFantasyTeams": 1796617423479,
     "kaiserFantasySchedule": 1796604937341,
     "kaiserFantasyScores": 1796617440315
   },
-  "savedAt": 1796617440532
+  "savedAt": 1796617517792
 }
