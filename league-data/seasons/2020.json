@@ -14368,16 +14368,16 @@
       },
       {
         "id": "1b31ffe7-25dd-4ff8-8718-7b1a885f4f24",
-        "name": "Baltimore",
+        "name": "Salt Lake City 4",
         "series": "SMX",
-        "round": 13,
-        "date": "2020-04-10",
-        "endDate": "2020-04-10",
-        "location": "M&T Bank Stadium",
+        "round": 14,
+        "date": "2020-06-10",
+        "endDate": "2020-06-10",
+        "location": "Rice-Eccles Stadium",
         "country": "US",
-        "region": "US-MD",
+        "region": "US-UT",
         "eventType": "Supercross",
-        "eventTypeDetail": "East"
+        "eventTypeDetail": "West"
       },
       {
         "id": "98cbf6b5-7920-4f95-a9cc-2953aba1bf5b",
@@ -14604,10 +14604,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796657868333,
+    "kaiserFantasySchedule": 1796657940151,
     "kaiserFantasyAthletes": 1796657007945,
     "kaiserFantasyTeams": 1796657007945,
     "kaiserFantasyScores": 1796657031094
   },
-  "savedAt": 1796657868397
+  "savedAt": 1796657940210
 }
