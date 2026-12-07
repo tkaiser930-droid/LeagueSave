@@ -2701,10 +2701,10 @@
       {
         "id": "aa42c08e-7535-4ae5-8f71-d1020d6b199e",
         "name": "Landon Gibson",
-        "number": "88",
+        "number": "723",
         "class": "250",
-        "raceTeam": "Triumph Factory Racing",
-        "manufacturer": "Triumph",
+        "raceTeam": "Rockstar Energy Husqvarna Factory Racing",
+        "manufacturer": "Husqvarna",
         "nationality": "US",
         "pointsLeader": false,
         "reigningSMXChampion": false,
@@ -2714,7 +2714,9 @@
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {},
+        "hometown": ""
       },
       {
         "id": "9275d2bd-ae2d-4d3d-8efb-f2e5e28d0c9d",
@@ -6419,6 +6421,44 @@
         "hometown": "tx",
         "nationality": "US",
         "nationalityRegion": "US-TX",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "7bc5775b-6429-4c99-a8e6-18210d16c6bc",
+        "name": "Gavin Betts",
+        "number": "373",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "MX6 Racing Kawasaki",
+        "manufacturer": "Yamaha",
+        "hometown": "ny",
+        "nationality": "US",
+        "nationalityRegion": "US-NY",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "927fca5e-748a-41b4-aa9f-89942c84988b",
+        "name": "Cole Pranger",
+        "number": "613",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "GasGas",
+        "hometown": "ON",
+        "nationality": "CA",
+        "nationalityRegion": "CA-ON",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -140362,10 +140402,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399526096,
-    "kaiserFantasyAthletes": 1796621730790,
+    "kaiserFantasyAthletes": 1796621906962,
     "kaiserFantasyTeams": 1796621730792,
     "kaiserFantasySchedule": 1796618738874,
     "kaiserFantasyScores": 1796621815196
   },
-  "savedAt": 1796621815940
+  "savedAt": 1796621912776
 }
