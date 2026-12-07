@@ -228,7 +228,7 @@
         "name": "Diogo Moreira",
         "number": "11",
         "class": "MotoGP",
-        "raceTeam": "Pro Honda LCR",
+        "raceTeam": "Castrol Honda LCR",
         "manufacturer": "Honda",
         "nationality": "BR",
         "pointsLeader": false,
@@ -176639,10 +176639,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796685380692,
+    "kaiserFantasyAthletes": 1796685418528,
     "kaiserFantasyTeams": 1796685380693,
     "kaiserFantasySchedule": 1796684967130,
     "kaiserFantasyScores": 1796681430966
   },
-  "savedAt": 1796685402227
+  "savedAt": 1796685426012
 }
