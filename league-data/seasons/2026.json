@@ -6169,6 +6169,24 @@
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false
+      },
+      {
+        "id": "d6c55309-5c24-45ab-a0c3-57ec397e8670",
+        "name": "Bryson Raymond",
+        "number": "239",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Raymond Racing",
+        "manufacturer": "GasGas",
+        "hometown": "ga",
+        "nationality": "US",
+        "nationalityRegion": "US-GA",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -139015,10 +139033,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796603307115,
+    "kaiserFantasyAthletes": 1796603397116,
     "kaiserFantasyTeams": 1796603307117,
     "kaiserFantasySchedule": 1796537844739,
     "kaiserFantasyScores": 1796603325346
   },
-  "savedAt": 1796603327483
+  "savedAt": 1796603401733
 }
