@@ -11836,14 +11836,14 @@
       },
       {
         "id": "518c45d3-3a71-4894-983d-71587511978e",
-        "name": "Denver",
+        "name": "Salt Lake City 6",
         "series": "SMX",
         "round": 16,
         "date": "2020-05-08",
         "endDate": "2020-05-08",
-        "location": "Empower Field at Mile High",
+        "location": "Rice-Eccles Stadium",
         "country": "US",
-        "region": "US-CO",
+        "region": "US-UT",
         "eventType": "Supercross",
         "eventTypeDetail": "West"
       },
@@ -12059,10 +12059,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
-    "kaiserFantasySchedule": 1796656006116,
+    "kaiserFantasySchedule": 1796656081610,
     "kaiserFantasyAthletes": 1796655718122,
     "kaiserFantasyTeams": 1796329594136,
     "kaiserFantasyScores": 1796329636525
   },
-  "savedAt": 1796656006161
+  "savedAt": 1796656081654
 }
