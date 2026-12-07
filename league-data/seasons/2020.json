@@ -1450,7 +1450,7 @@
         "class": "250",
         "secondarySeries": [],
         "secondaryNumbers": {},
-        "raceTeam": "GAERNE, SCOTT, SHOEI, LC384, OVEN GLOVES",
+        "raceTeam": "GAERNE, SHOEI, LC384, NLAB, DUNLOP, SEVEN",
         "manufacturer": "Kawasaki",
         "hometown": "",
         "nationality": "IT",
@@ -1862,6 +1862,25 @@
         "hometown": "",
         "nationality": "AU",
         "nationalityRegion": "AU-QLD",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "06595665-b6de-4909-be73-bedc287478e3",
+        "name": "Geran Stapleton",
+        "number": "914",
+        "primarySeries": "250",
+        "class": "250",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "TBD",
+        "manufacturer": "Honda",
+        "hometown": "victoria",
+        "nationality": "AU",
+        "nationalityRegion": "AU-VIC",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -28737,9 +28756,9 @@
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399719748,
     "kaiserFantasySchedule": 1796657940151,
-    "kaiserFantasyAthletes": 1796659785136,
+    "kaiserFantasyAthletes": 1796659863857,
     "kaiserFantasyTeams": 1796659785137,
     "kaiserFantasyScores": 1796659798997
   },
-  "savedAt": 1796659799652
+  "savedAt": 1796659864317
 }
