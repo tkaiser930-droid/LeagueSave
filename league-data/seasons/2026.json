@@ -181355,9 +181355,9 @@
         "id": "38fd92ee-9646-40c4-a82f-f528d42a777d",
         "name": "Japan",
         "series": "MotoGP",
-        "round": 18,
-        "date": "2026-10-15",
-        "endDate": "2026-10-17",
+        "round": 16,
+        "date": "2026-10-02",
+        "endDate": "2026-10-04",
         "location": "Motegi",
         "country": "JP",
         "region": "JP-09",
@@ -182280,8 +182280,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796687052230,
     "kaiserFantasyTeams": 1796687052232,
-    "kaiserFantasySchedule": 1796687481118,
+    "kaiserFantasySchedule": 1796687508091,
     "kaiserFantasyScores": 1796686325273
   },
-  "savedAt": 1796687481174
+  "savedAt": 1796687508123
 }
