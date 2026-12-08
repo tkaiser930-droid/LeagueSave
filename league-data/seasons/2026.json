@@ -53,7 +53,7 @@
         "raceTeam": "Ducati Lenovo Team",
         "manufacturer": "Ducati",
         "nationality": "ES",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": true,
         "nationalityRegion": "ES-CT",
@@ -9103,6 +9103,25 @@
         "hometown": "chibe, japan",
         "nationality": "JP",
         "nationalityRegion": "JP-12",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "c8299ca2-ba2a-4fcf-a806-aa2110ff362c",
+        "name": "Somkiat Chantra",
+        "number": "15",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
+        "hometown": "Chonburi",
+        "nationality": "TH",
+        "nationalityRegion": "TH-20",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -204879,10 +204898,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796690135295,
+    "kaiserFantasyAthletes": 1796690308199,
     "kaiserFantasyTeams": 1796690135296,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796690232434
   },
-  "savedAt": 1796690234114
+  "savedAt": 1796690316823
 }
