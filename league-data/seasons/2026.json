@@ -9102,7 +9102,7 @@
         "manufacturer": "Honda",
         "hometown": "chibe, japan",
         "nationality": "JP",
-        "nationalityRegion": "",
+        "nationalityRegion": "JP-12",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -202981,10 +202981,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796690098102,
+    "kaiserFantasyAthletes": 1796690135295,
     "kaiserFantasyTeams": 1796690098104,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796689973377
   },
-  "savedAt": 1796690115754
+  "savedAt": 1796690143380
 }
