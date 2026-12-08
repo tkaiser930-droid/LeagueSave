@@ -33,7 +33,7 @@
         "raceTeam": "Aprilia Racing",
         "manufacturer": "Aprilia",
         "nationality": "IT",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "IT-EMR",
@@ -9065,6 +9065,25 @@
         "hometown": "valencian community",
         "nationality": "ES",
         "nationalityRegion": "ES-VC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "dfcd835b-c12b-4d8b-819f-4b81f8e6ba24",
+        "name": "Pol Espargaro",
+        "number": "44",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Red Bull KTM Tech3",
+        "manufacturer": "KTM",
+        "hometown": "catalonia",
+        "nationality": "ES",
+        "nationalityRegion": "ES-CT",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -197250,10 +197269,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796689424986,
+    "kaiserFantasyAthletes": 1796689619206,
     "kaiserFantasyTeams": 1796689424987,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796689505818
   },
-  "savedAt": 1796689508511
+  "savedAt": 1796689627289
 }
