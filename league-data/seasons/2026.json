@@ -53,7 +53,7 @@
         "raceTeam": "Ducati Lenovo Team",
         "manufacturer": "Ducati",
         "nationality": "ES",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": true,
         "nationalityRegion": "ES-CT",
@@ -93,7 +93,7 @@
         "raceTeam": "Aprilia Racing",
         "manufacturer": "Aprilia",
         "nationality": "ES",
-        "pointsLeader": true,
+        "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "ES-MD",
@@ -9141,6 +9141,25 @@
         "hometown": "catalonia",
         "nationality": "ES",
         "nationalityRegion": "ES-CT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "2db8e404-b66e-484d-866a-6129b6a65b08",
+        "name": "Jake Dixon",
+        "number": "96",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
+        "hometown": "england",
+        "nationality": "GB",
+        "nationalityRegion": "GB-ENG",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -210396,10 +210415,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796690474015,
+    "kaiserFantasyAthletes": 1796690784216,
     "kaiserFantasyTeams": 1796690474016,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796690689902
   },
-  "savedAt": 1796690691213
+  "savedAt": 1796690793039
 }
