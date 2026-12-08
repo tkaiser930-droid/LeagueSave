@@ -215070,8 +215070,8 @@
         "name": "Sardegna",
         "series": "MXGP",
         "round": 4,
-        "date": "2026-04-03",
-        "endDate": "2026-04-04",
+        "date": "2026-04-11",
+        "endDate": "2026-04-12",
         "location": "Riola Sardo",
         "country": "IT",
         "region": "IT-SAR",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693056877,
+    "kaiserFantasySchedule": 1796693080867,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693056894
+  "savedAt": 1796693080893
 }
