@@ -215122,8 +215122,8 @@
         "name": "Portugal",
         "series": "MXGP",
         "round": 10,
-        "date": "2026-05-22",
-        "endDate": "2026-05-23",
+        "date": "2026-06-27",
+        "endDate": "2026-06-28",
         "location": "Agueda",
         "country": "PT",
         "region": "PT-01",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693394186,
+    "kaiserFantasySchedule": 1796693408450,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693394215
+  "savedAt": 1796693408488
 }
