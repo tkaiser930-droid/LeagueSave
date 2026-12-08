@@ -189923,6 +189923,19 @@
         "location": "Thunder Ridge Nature Arena",
         "country": "US",
         "region": "US-MO"
+      },
+      {
+        "id": "68ed2171-8a15-4898-ab22-b5519ee8fc44",
+        "name": "Hungary",
+        "series": "MotoGP",
+        "eventType": "Grand Prix",
+        "eventTypeDetail": "",
+        "round": 8,
+        "date": "2026-06-05",
+        "endDate": "2026-06-07",
+        "location": "Balaton",
+        "country": "HU",
+        "region": "HU-19"
       }
     ]
   },
@@ -189930,8 +189943,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796688704382,
     "kaiserFantasyTeams": 1796688704384,
-    "kaiserFantasySchedule": 1796687661619,
+    "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796688782813
   },
-  "savedAt": 1796688785219
+  "savedAt": 1796688958812
 }
