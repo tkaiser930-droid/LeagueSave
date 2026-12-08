@@ -215160,9 +215160,9 @@
         "id": "e04d2f04-734e-408d-b8f2-bb67af126f4b",
         "name": "Germany",
         "series": "MXGP",
-        "round": 11,
-        "date": "2026-06-19",
-        "endDate": "2026-06-20",
+        "round": 7,
+        "date": "2026-05-30",
+        "endDate": "2026-05-31",
         "location": "Teutschenthal",
         "country": "DE",
         "region": "DE-ST",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693279235,
+    "kaiserFantasySchedule": 1796693306116,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693279312
+  "savedAt": 1796693306139
 }
