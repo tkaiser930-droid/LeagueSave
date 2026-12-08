@@ -9707,8 +9707,8 @@
         "raceTeam": "",
         "manufacturer": "Husqvarna",
         "hometown": "Östergötland",
-        "nationality": "",
-        "nationalityRegion": "",
+        "nationality": "SE",
+        "nationalityRegion": "SE-E",
         "pointsLeader": false,
         "reigningSMXChampion": false,
         "reigningTripleCrownChampion": false,
@@ -234121,10 +234121,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796696595838,
+    "kaiserFantasyAthletes": 1796696832158,
     "kaiserFantasyTeams": 1796696595841,
     "kaiserFantasySchedule": 1796693770578,
     "kaiserFantasyScores": 1796696769702
   },
-  "savedAt": 1796696771718
+  "savedAt": 1796696844017
 }
