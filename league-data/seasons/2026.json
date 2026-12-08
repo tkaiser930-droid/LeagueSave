@@ -9089,6 +9089,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "fc400eca-8a0a-4b19-9578-29309e2af1e9",
+        "name": "Takaaki Nakagami",
+        "number": "30",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
+        "hometown": "chibe, japan",
+        "nationality": "JP",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -202962,10 +202981,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796690012124,
+    "kaiserFantasyAthletes": 1796690098102,
     "kaiserFantasyTeams": 1796690012125,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796689973377
   },
-  "savedAt": 1796690029204
+  "savedAt": 1796690106176
 }
