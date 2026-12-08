@@ -240887,19 +240887,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "b36c1412-048e-44af-a690-8ba4a06a20ce",
-        "name": "MXON",
-        "series": "MXON",
-        "round": 1,
-        "date": "2026-10-09",
-        "endDate": "2026-10-10",
-        "location": "Assen",
-        "country": "NL",
-        "region": "NL-DR",
-        "eventType": "",
-        "eventTypeDetail": ""
-      },
-      {
         "id": "c8486786-1b93-4e95-b8c7-40a399584519",
         "name": "Prarie Hill MX",
         "series": "Triple Crown Series",
@@ -241230,8 +241217,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796697923804,
     "kaiserFantasyTeams": 1796697325951,
-    "kaiserFantasySchedule": 1796693770578,
+    "kaiserFantasySchedule": 1796697968751,
     "kaiserFantasyScores": 1796697489250
   },
-  "savedAt": 1796697930523
+  "savedAt": 1796697968807
 }
