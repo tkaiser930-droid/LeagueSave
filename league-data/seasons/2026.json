@@ -215080,14 +215080,14 @@
       },
       {
         "id": "5593ce17-d4c8-47d5-95ff-dfe8dfe5617f",
-        "name": "Spain",
+        "name": "South Africa",
         "series": "MXGP",
-        "round": 5,
+        "round": 11,
         "date": "2026-04-17",
         "endDate": "2026-04-18",
-        "location": "TBA",
-        "country": "ES",
-        "region": "",
+        "location": "Johannesburg",
+        "country": "ZA",
+        "region": "ZA-GP",
         "eventType": "Grand Prix",
         "eventTypeDetail": ""
       },
@@ -215617,8 +215617,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693677404,
+    "kaiserFantasySchedule": 1796693745341,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693678111
+  "savedAt": 1796693745411
 }
