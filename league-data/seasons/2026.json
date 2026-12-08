@@ -215265,8 +215265,8 @@
         "name": "Australia",
         "series": "MXGP",
         "round": 19,
-        "date": "2026-09-18",
-        "endDate": "2026-09-19",
+        "date": "2026-09-19",
+        "endDate": "2026-09-20",
         "location": "Darwin",
         "country": "AU",
         "region": "AU-NT",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693520270,
+    "kaiserFantasySchedule": 1796693551964,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693520289
+  "savedAt": 1796693552005
 }
