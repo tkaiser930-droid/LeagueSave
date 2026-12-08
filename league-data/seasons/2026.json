@@ -215083,8 +215083,8 @@
         "name": "South Africa",
         "series": "MXGP",
         "round": 11,
-        "date": "2026-04-17",
-        "endDate": "2026-04-18",
+        "date": "2026-07-04",
+        "endDate": "2026-07-05",
         "location": "Johannesburg",
         "country": "ZA",
         "region": "ZA-GP",
@@ -215617,8 +215617,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693745341,
+    "kaiserFantasySchedule": 1796693770578,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693745411
+  "savedAt": 1796693770595
 }
