@@ -53,7 +53,7 @@
         "raceTeam": "Ducati Lenovo Team",
         "manufacturer": "Ducati",
         "nationality": "ES",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": true,
         "nationalityRegion": "ES-CT",
@@ -202962,10 +202962,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796689619206,
+    "kaiserFantasyAthletes": 1796690012124,
     "kaiserFantasyTeams": 1796689619207,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796689973377
   },
-  "savedAt": 1796689975211
+  "savedAt": 1796690020429
 }
