@@ -93,7 +93,7 @@
         "raceTeam": "Aprilia Racing",
         "manufacturer": "Aprilia",
         "nationality": "ES",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "ES-MD",
@@ -195524,10 +195524,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796689044708,
+    "kaiserFantasyAthletes": 1796689424986,
     "kaiserFantasyTeams": 1796689044709,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796689353551
   },
-  "savedAt": 1796689354813
+  "savedAt": 1796689433008
 }
