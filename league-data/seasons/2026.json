@@ -215030,9 +215030,9 @@
         "id": "72c0549f-9131-4079-9dc5-5403e10b108f",
         "name": "Andalucia",
         "series": "MXGP",
-        "round": 1,
-        "date": "2026-02-27",
-        "endDate": "2026-02-28",
+        "round": 2,
+        "date": "2026-03-21",
+        "endDate": "2026-03-22",
         "location": "Almonte",
         "country": "ES",
         "region": "ES-AN",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796688958703,
+    "kaiserFantasySchedule": 1796692974979,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796692728626
+  "savedAt": 1796692975022
 }
