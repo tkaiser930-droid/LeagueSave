@@ -215108,9 +215108,9 @@
         "id": "b5ffdc99-a6bf-4479-a51a-91c08e3aa72f",
         "name": "China",
         "series": "MXGP",
-        "round": 7,
-        "date": "2026-05-01",
-        "endDate": "2026-05-02",
+        "round": 18,
+        "date": "2026-09-12",
+        "endDate": "2026-09-13",
         "location": "Shanghai",
         "country": "CN",
         "region": "CN-SH",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693482658,
+    "kaiserFantasySchedule": 1796693520270,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693482916
+  "savedAt": 1796693520289
 }
