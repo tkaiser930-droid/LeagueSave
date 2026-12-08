@@ -2365,7 +2365,7 @@
         "nationality": "DE",
         "pointsLeader": false,
         "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
+        "reigningWorldChampion": true,
         "nationalityRegion": "DE-BY",
         "primarySeries": "MX2",
         "secondarySeries": [],
@@ -215641,10 +215641,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796691635010,
+    "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796690784217,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796691081750
   },
-  "savedAt": 1796691639731
+  "savedAt": 1796691672723
 }
