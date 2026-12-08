@@ -215226,8 +215226,8 @@
         "name": "Netherlands",
         "series": "MXGP",
         "round": 16,
-        "date": "2026-08-21",
-        "endDate": "2026-08-22",
+        "date": "2026-08-22",
+        "endDate": "2026-08-23",
         "location": "Arnhem",
         "country": "NL",
         "region": "NL-GE",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693569454,
+    "kaiserFantasySchedule": 1796693588041,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693570617
+  "savedAt": 1796693588064
 }
