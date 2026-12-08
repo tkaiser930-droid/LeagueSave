@@ -215213,8 +215213,8 @@
         "name": "Sweden",
         "series": "MXGP",
         "round": 15,
-        "date": "2026-08-14",
-        "endDate": "2026-08-15",
+        "date": "2026-08-15",
+        "endDate": "2026-08-16",
         "location": "Uddevalla",
         "country": "SE",
         "region": "SE-O",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693588041,
+    "kaiserFantasySchedule": 1796693616323,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693588064
+  "savedAt": 1796693616342
 }
