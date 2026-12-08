@@ -215056,9 +215056,9 @@
         "id": "4b6c1fa5-8da3-4204-9b51-964a09210fd3",
         "name": "Italy",
         "series": "MXGP",
-        "round": 3,
-        "date": "2026-03-27",
-        "endDate": "2026-03-28",
+        "round": 9,
+        "date": "2026-06-20",
+        "endDate": "2026-06-21",
         "location": "Montevarchi",
         "country": "IT",
         "region": "IT-TOS",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693080867,
+    "kaiserFantasySchedule": 1796693121081,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693080893
+  "savedAt": 1796693122321
 }
