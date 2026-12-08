@@ -9051,6 +9051,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "25e0e9fa-ceb3-4eee-86cc-1946907182d0",
+        "name": "Iker Lecuona",
+        "number": "27",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "BK8 Gresini Racing MotoGP",
+        "manufacturer": "Ducati",
+        "hometown": "valencian community",
+        "nationality": "ES",
+        "nationalityRegion": "ES-VC",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -189941,10 +189960,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796688704382,
+    "kaiserFantasyAthletes": 1796689044708,
     "kaiserFantasyTeams": 1796688704384,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796688782813
   },
-  "savedAt": 1796688958812
+  "savedAt": 1796689052402
 }
