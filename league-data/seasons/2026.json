@@ -217784,7 +217784,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 10,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "63988c65-f3f0-4cd2-8406-f0d0957b7427",
@@ -217800,12 +217800,12 @@
         "nationality": "ZA",
         "nationalityRegion": "ZA-GP",
         "riderSecondarySeries": [],
-        "riderPointsLeaderAtScoring": false,
+        "riderPointsLeaderAtScoring": true,
         "riderSMXChampionAtScoring": false,
         "riderTripleCrownChampionAtScoring": false,
         "riderWorldChampionAtScoring": false,
         "riderMXONChampionAtScoring": false,
-        "riderNumberPlateBackgroundAtScoring": "#000000",
+        "riderNumberPlateBackgroundAtScoring": "#E60012",
         "riderNumberPlateInkAtScoring": "#FFFFFF",
         "riderTeamColorAtScoring": "#111111",
         "riderTeamAccentAtScoring": "#111111",
@@ -217827,7 +217827,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 9,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "08a51d56-345e-445f-b745-af7022b85df8",
@@ -217870,7 +217870,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 8,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "cfc4ee83-7077-4a79-9ac2-e576e3afb822",
@@ -217886,13 +217886,13 @@
         "nationality": "DE",
         "nationalityRegion": "DE-BY",
         "riderSecondarySeries": [],
-        "riderPointsLeaderAtScoring": true,
+        "riderPointsLeaderAtScoring": false,
         "riderSMXChampionAtScoring": false,
         "riderTripleCrownChampionAtScoring": false,
         "riderWorldChampionAtScoring": true,
         "riderMXONChampionAtScoring": false,
-        "riderNumberPlateBackgroundAtScoring": "#E60012",
-        "riderNumberPlateInkAtScoring": "#FFFFFF",
+        "riderNumberPlateBackgroundAtScoring": "#000000",
+        "riderNumberPlateInkAtScoring": "#F2D16B",
         "riderTeamColorAtScoring": "#FF6600",
         "riderTeamAccentAtScoring": "#FF6600",
         "riderManufacturerColorAtScoring": "#FF6600",
@@ -217913,7 +217913,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 7,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "339530b8-8e31-40e8-ad4d-7f44ef8b3697",
@@ -217956,7 +217956,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 6,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "7f8eb45d-0b05-4d2d-9278-ebd355d883e5",
@@ -217999,7 +217999,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 5,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "9757464c-c4e4-4045-82be-bc2210f3f43d",
@@ -218042,7 +218042,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 4,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "2c12efba-f1ef-4d1f-9197-bcedbfb887f8",
@@ -218085,7 +218085,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 3,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "598991bd-2fb8-482c-9837-8e6883aae452",
@@ -218128,7 +218128,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 2,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "5265b66d-5142-4fed-99f0-b806f4cbad83",
@@ -218171,7 +218171,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 1,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "28ef79e4-758a-439b-bba4-cfa2f4159646",
@@ -218214,7 +218214,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "a663c9d8-71f1-4a08-8af2-736586ca9d29",
@@ -218257,7 +218257,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "f3cf5af1-3ca3-4179-816e-716e033e43e0",
@@ -218300,7 +218300,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "98f9539b-b129-440a-91b7-a03d347a5fa9",
@@ -218343,7 +218343,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "c4d892f6-d497-43a7-b385-c0cfb6091f69",
@@ -218386,7 +218386,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "ab675c30-d00f-4592-871c-a13d1ca2807e",
@@ -218429,7 +218429,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "ef1eb583-01ae-4d24-9617-cc3a117514ce",
@@ -218472,7 +218472,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "cb870837-6630-4837-a792-c5e899e54dd0",
@@ -218515,7 +218515,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "f71e9bd3-9a2c-4f68-9614-44d49c51fc22",
@@ -218558,7 +218558,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "9d1a1db2-444a-4a76-a89d-ea6c78d6a748",
@@ -218601,7 +218601,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "946955bf-67f6-4e4f-9453-e11b1179b733",
@@ -218644,7 +218644,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "d0cffe1b-e178-4681-9d75-43436fb68d41",
@@ -218687,7 +218687,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "ccdbb942-b308-41b7-8cf6-05eff9160e2c",
@@ -218730,7 +218730,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "28b538d0-0272-4ad5-b827-62e205d47beb",
@@ -218773,7 +218773,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "b563304f-555b-4c7c-8247-2f4dbff1e608",
@@ -218816,7 +218816,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "f28e8b7c-7ccc-4366-a70b-aab18af1c03d",
@@ -218859,7 +218859,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "afbaf22a-21e3-4afe-8d2a-906aed9ddee1",
@@ -218902,7 +218902,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "36956d25-1a3a-446e-aa7e-40f551cf89c3",
@@ -218945,7 +218945,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "2d56867f-3ca4-4642-948d-c2af3c1dbb64",
@@ -218988,7 +218988,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       },
       {
         "id": "088ebdf5-e30c-451d-bab9-429d00aeb559",
@@ -219031,7 +219031,7 @@
         "eventDate": "2026-03-28",
         "round": 3,
         "points": 0,
-        "recordedAt": "2026-12-08T01:57:36.113Z"
+        "recordedAt": "2026-12-08T01:59:36.599Z"
       }
     ],
     "kaiserFantasyTrades": [],
@@ -220401,7 +220401,7 @@
     "kaiserFantasyAthletes": 1796695152038,
     "kaiserFantasyTeams": 1796695152041,
     "kaiserFantasySchedule": 1796693770578,
-    "kaiserFantasyScores": 1796695056113
+    "kaiserFantasyScores": 1796695176600
   },
-  "savedAt": 1796695172356
+  "savedAt": 1796695184618
 }
