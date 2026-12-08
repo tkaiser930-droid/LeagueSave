@@ -215443,19 +215443,6 @@
         "region": "US-WA"
       },
       {
-        "id": "6b06b8b0-72ae-48e3-9c39-bb4223f6a315",
-        "name": "Great Britain",
-        "series": "MXGP",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "round": 13,
-        "date": "2026-07-18",
-        "endDate": "2026-07-19",
-        "location": "Foxhills",
-        "country": "GB",
-        "region": "GB-ENG"
-      },
-      {
         "id": "469fdc5d-5536-4f53-9993-2e116330c6c8",
         "name": "MXON",
         "series": "MXON",
@@ -215630,8 +215617,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693665879,
+    "kaiserFantasySchedule": 1796693677404,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693667732
+  "savedAt": 1796693678111
 }
