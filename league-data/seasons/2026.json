@@ -215147,9 +215147,9 @@
         "id": "d87131ff-89a8-49cd-93df-55a8f958ac80",
         "name": "Latvia",
         "series": "MXGP",
-        "round": 10,
-        "date": "2026-06-12",
-        "endDate": "2026-06-13",
+        "round": 8,
+        "date": "2026-06-06",
+        "endDate": "2026-06-07",
         "location": "Kegums",
         "country": "LV",
         "region": "LV-067",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693306116,
+    "kaiserFantasySchedule": 1796693333112,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693306139
+  "savedAt": 1796693333131
 }
