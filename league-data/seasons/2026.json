@@ -215174,8 +215174,8 @@
         "name": "Great Britain",
         "series": "MXGP",
         "round": 12,
-        "date": "2026-06-26",
-        "endDate": "2026-06-27",
+        "date": "2026-07-18",
+        "endDate": "2026-07-19",
         "location": "Foxhills",
         "country": "GB",
         "region": "GB-ENG",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693408450,
+    "kaiserFantasySchedule": 1796693482658,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693408488
+  "savedAt": 1796693482916
 }
