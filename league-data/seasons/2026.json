@@ -215187,8 +215187,8 @@
         "name": "Czech Republic",
         "series": "MXGP",
         "round": 13,
-        "date": "2026-07-24",
-        "endDate": "2026-07-25",
+        "date": "2026-07-25",
+        "endDate": "2026-07-26",
         "location": "Loket",
         "country": "CZ",
         "region": "CZ-41",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693639430,
+    "kaiserFantasySchedule": 1796693660562,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693639455
+  "savedAt": 1796693660616
 }
