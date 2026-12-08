@@ -215239,8 +215239,8 @@
         "name": "Turkiye",
         "series": "MXGP",
         "round": 17,
-        "date": "2026-09-04",
-        "endDate": "2026-09-05",
+        "date": "2026-09-05",
+        "endDate": "2026-09-06",
         "location": "Afyonkarahisar",
         "country": "TR",
         "region": "TR-03",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693551964,
+    "kaiserFantasySchedule": 1796693569454,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693552005
+  "savedAt": 1796693570617
 }
