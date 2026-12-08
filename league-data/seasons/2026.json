@@ -215095,9 +215095,9 @@
         "id": "8f69b574-7fcb-4da5-a266-f098700ec6e3",
         "name": "Trentino",
         "series": "MXGP",
-        "round": 6,
-        "date": "2026-04-24",
-        "endDate": "2026-04-25",
+        "round": 5,
+        "date": "2026-04-18",
+        "endDate": "2026-04-19",
         "location": "Pietramurata",
         "country": "IT",
         "region": "IT-TAA",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693121081,
+    "kaiserFantasySchedule": 1796693156379,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693122321
+  "savedAt": 1796693156408
 }
