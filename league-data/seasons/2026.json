@@ -9032,6 +9032,25 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "a3b17b33-dd22-4721-a7a5-60b82ea18fdf",
+        "name": "Cal Crutchlow",
+        "number": "35",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Castrol Honda LCR",
+        "manufacturer": "Honda",
+        "hometown": "england",
+        "nationality": "GB",
+        "nationalityRegion": "GB-ENG",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -188011,10 +188030,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796688340191,
+    "kaiserFantasyAthletes": 1796688704382,
     "kaiserFantasyTeams": 1796688148626,
     "kaiserFantasySchedule": 1796687661619,
     "kaiserFantasyScores": 1796688571394
   },
-  "savedAt": 1796688573012
+  "savedAt": 1796688712414
 }
