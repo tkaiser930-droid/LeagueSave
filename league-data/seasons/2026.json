@@ -215200,8 +215200,8 @@
         "name": "Flanders",
         "series": "MXGP",
         "round": 14,
-        "date": "2026-07-31",
-        "endDate": "2026-08-01",
+        "date": "2026-08-01",
+        "endDate": "2026-08-02",
         "location": "Lommel",
         "country": "BE",
         "region": "BE-VLI",
@@ -215643,8 +215643,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693616323,
+    "kaiserFantasySchedule": 1796693639430,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693616342
+  "savedAt": 1796693639455
 }
