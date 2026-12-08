@@ -2231,7 +2231,7 @@
         "raceTeam": "Triumph Factory Racing",
         "manufacturer": "Triumph",
         "nationality": "ZA",
-        "pointsLeader": false,
+        "pointsLeader": true,
         "reigningSMXChampion": false,
         "reigningWorldChampion": false,
         "nationalityRegion": "ZA-GP",
@@ -220398,10 +220398,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796695016645,
+    "kaiserFantasyAthletes": 1796695104036,
     "kaiserFantasyTeams": 1796695016649,
     "kaiserFantasySchedule": 1796693770578,
     "kaiserFantasyScores": 1796695056113
   },
-  "savedAt": 1796695058811
+  "savedAt": 1796695114622
 }
