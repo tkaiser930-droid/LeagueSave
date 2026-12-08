@@ -9012,6 +9012,25 @@
         "reigningWorldChampion": false,
         "reigningMXONChampion": false,
         "seriesArchived": false
+      },
+      {
+        "id": "4ac1ceb0-a222-4d27-8952-37353ada8b1b",
+        "name": "Jonas Folger",
+        "number": "94",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Red Bull KTM Tech3",
+        "manufacturer": "KTM",
+        "hometown": "bavaria",
+        "nationality": "DE",
+        "nationalityRegion": "DE-BY",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -184238,10 +184257,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796687857942,
+    "kaiserFantasyAthletes": 1796688148624,
     "kaiserFantasyTeams": 1796687052232,
     "kaiserFantasySchedule": 1796687661619,
     "kaiserFantasyScores": 1796687983977
   },
-  "savedAt": 1796687985715
+  "savedAt": 1796688156429
 }
