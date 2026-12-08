@@ -9127,6 +9127,25 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "a385fe99-8039-4e95-9fcc-b65a88c22f2a",
+        "name": "Aleix Espargaro",
+        "number": "41",
+        "primarySeries": "MotoGP",
+        "class": "MotoGP",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "Honda HRC Castrol",
+        "manufacturer": "Honda",
+        "hometown": "catalonia",
+        "nationality": "ES",
+        "nationalityRegion": "ES-CT",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -206796,10 +206815,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796690308199,
+    "kaiserFantasyAthletes": 1796690474015,
     "kaiserFantasyTeams": 1796690308200,
     "kaiserFantasySchedule": 1796688958703,
     "kaiserFantasyScores": 1796690393371
   },
-  "savedAt": 1796690394913
+  "savedAt": 1796690482553
 }
