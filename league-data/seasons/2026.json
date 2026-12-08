@@ -215248,19 +215248,6 @@
         "eventTypeDetail": ""
       },
       {
-        "id": "c3df8710-1a57-4428-b664-3e873a7266cc",
-        "name": "TBA",
-        "series": "MXGP",
-        "round": 18,
-        "date": "2026-09-11",
-        "endDate": "2026-09-12",
-        "location": "TBA",
-        "eventType": "Grand Prix",
-        "eventTypeDetail": "",
-        "country": "AF",
-        "region": ""
-      },
-      {
         "id": "9757046b-091b-4bdc-b6ba-5f2441b04efc",
         "name": "Australia",
         "series": "MXGP",
@@ -215643,8 +215630,8 @@
     "kaiserFantasyDraftSettings": 1795399465173,
     "kaiserFantasyAthletes": 1796691663817,
     "kaiserFantasyTeams": 1796691663819,
-    "kaiserFantasySchedule": 1796693660562,
+    "kaiserFantasySchedule": 1796693665879,
     "kaiserFantasyScores": 1796692726653
   },
-  "savedAt": 1796693660616
+  "savedAt": 1796693667732
 }
