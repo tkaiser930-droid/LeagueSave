@@ -2159,13 +2159,14 @@
         "nationality": "NL",
         "pointsLeader": false,
         "reigningSMXChampion": false,
-        "reigningWorldChampion": true,
+        "reigningWorldChampion": false,
         "nationalityRegion": "NL-NB",
         "primarySeries": "MXGP",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "cbb1b2d2-c5bd-46b1-9cd6-72a0a5fd3bc9",
@@ -275577,10 +275578,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796785942914,
+    "kaiserFantasyAthletes": 1796786083605,
     "kaiserFantasyTeams": 1796785224074,
     "kaiserFantasySchedule": 1796697968751,
     "kaiserFantasyScores": 1796785462392
   },
-  "savedAt": 1796785951562
+  "savedAt": 1796786100178
 }
