@@ -10411,6 +10411,63 @@
         "reigningTripleCrownChampion": false,
         "reigningWorldChampion": false,
         "reigningMXONChampion": false
+      },
+      {
+        "id": "88bfb4a2-7736-4f35-98e4-67950b167dae",
+        "name": "Junior Bal",
+        "number": "717",
+        "primarySeries": "MX2",
+        "class": "MX2",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Husqvarna",
+        "hometown": "Oost-Vlaanderen",
+        "nationality": "BE",
+        "nationalityRegion": "BE-VOV",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "ed21ad2e-b3ee-4d30-b29b-ec7bd23c862b",
+        "name": "Sven Dijk",
+        "number": "880",
+        "primarySeries": "MX2",
+        "class": "MX2",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "Honda",
+        "hometown": "netherlands",
+        "nationality": "NL",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
+      },
+      {
+        "id": "fd27430b-0196-438c-859b-3c57dc1dae0b",
+        "name": "Damian Zdunek",
+        "number": "731",
+        "primarySeries": "MX2",
+        "class": "MX2",
+        "secondarySeries": [],
+        "secondaryNumbers": {},
+        "raceTeam": "",
+        "manufacturer": "KTM",
+        "hometown": "Poland",
+        "nationality": "PL",
+        "nationalityRegion": "",
+        "pointsLeader": false,
+        "reigningSMXChampion": false,
+        "reigningTripleCrownChampion": false,
+        "reigningWorldChampion": false,
+        "reigningMXONChampion": false
       }
     ],
     "kaiserFantasyTeams": [],
@@ -266201,10 +266258,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796783129238,
+    "kaiserFantasyAthletes": 1796783850864,
     "kaiserFantasyTeams": 1796783129242,
     "kaiserFantasySchedule": 1796697968751,
     "kaiserFantasyScores": 1796783671821
   },
-  "savedAt": 1796783673788
+  "savedAt": 1796783865669
 }
