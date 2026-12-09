@@ -2141,13 +2141,14 @@
         "nationality": "FR",
         "pointsLeader": false,
         "reigningSMXChampion": false,
-        "reigningWorldChampion": false,
+        "reigningWorldChampion": true,
         "nationalityRegion": "FR-GES",
         "primarySeries": "MXGP",
         "secondarySeries": [],
         "reigningTripleCrownChampion": false,
         "seriesArchived": false,
-        "reigningMXONChampion": false
+        "reigningMXONChampion": false,
+        "secondaryNumbers": {}
       },
       {
         "id": "7ccb8c87-cff0-4aa3-a8f8-d562d973c80c",
@@ -275578,10 +275579,10 @@
   },
   "keyUpdatedAt": {
     "kaiserFantasyDraftSettings": 1795399465173,
-    "kaiserFantasyAthletes": 1796786083605,
+    "kaiserFantasyAthletes": 1796786107841,
     "kaiserFantasyTeams": 1796786083608,
     "kaiserFantasySchedule": 1796697968751,
     "kaiserFantasyScores": 1796785462392
   },
-  "savedAt": 1796786124108
+  "savedAt": 1796786134991
 }
